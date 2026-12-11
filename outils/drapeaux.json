@@ -43,5 +43,11 @@
  "Kurdistan": "iq-kr",
  "Écosse": "gb-sct",
  "Pays de Galles": "gb-wls",
- "Angleterre": "gb-eng"
+ "Angleterre": "gb-eng",
+ "Congo belge": "hist-congo-belge",
+ "Empire russe": "hist-empire-russe",
+ "URSS": "hist-urss",
+ "Bretagne": "hist-bretagne",
+ "Occitanie": "hist-occitanie",
+ "Asturies": "hist-asturies"
 }

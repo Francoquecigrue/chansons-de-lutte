@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#0066cc" d="M0 0h640v480H0z"/><g fill="#f7d116">
+<path d="M300 60h40v360h-40z"/><path d="M220 140h200v40H220z"/>
+<path d="M300 60l20-20 20 20zM300 420l20 20 20-20zM220 140l-20 20 20 20zM420 140l20 20-20 20z"/>
+<text x="250" y="300" font-family="serif" font-size="80" font-weight="bold" text-anchor="middle">A</text>
+<text x="390" y="300" font-family="serif" font-size="80" font-weight="bold" text-anchor="middle">Ω</text></g></svg>
