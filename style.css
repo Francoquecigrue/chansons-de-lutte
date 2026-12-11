@@ -37,7 +37,7 @@ button:disabled { opacity: .45; cursor: default; }
 .case-bonus .etiquette { font-size: .6rem; text-transform: uppercase; letter-spacing: .06em; color: var(--rouge); font-weight: 700; }
 .case-bonus .valeur { font-size: .85rem; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
 .case-bonus .sous { font-size: .7rem; color: var(--gris); }
-.case-bonus .drapeau { width: 1.2em; height: .9em; object-fit: cover; margin-right: .25em; vertical-align: -.1em; outline: 1px solid #0002; }
+.case-bonus .drapeau { width: 1.2em; height: .9em; object-fit: cover; object-position: left center; margin-right: .25em; vertical-align: -.1em; outline: 1px solid #0002; }
 .explicite { font-size: .6rem; border: 1px solid currentColor; padding: 0 .2rem; margin-left: .3rem; vertical-align: middle; }
 .actions { display: flex; justify-content: space-between; align-items: center; padding: .4rem .6rem; border-top: 1px solid #eee; }
 .actions button { padding: .2rem .6rem; font-size: .85rem; }

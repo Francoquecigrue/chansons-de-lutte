@@ -341,7 +341,7 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
   border: 0.3mm solid #b3261e; border-radius: 1.5mm; padding: 0.8mm 1mm; background: #fbeceb; }}
 .verso .etiquette {{ font-size: 2.1mm; text-transform: uppercase; letter-spacing: 0.3mm; color: #b3261e; font-weight: 700; }}
 .verso .valeur {{ font-size: 3.2mm; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }}
-.verso .drapeau {{ width: 4.4mm; height: 3.3mm; object-fit: cover; margin-right: 1mm; vertical-align: -0.4mm; outline: 0.1mm solid #0003; }}
+.verso .drapeau {{ width: 4.4mm; height: 3.3mm; object-fit: cover; object-position: left center; margin-right: 1mm; vertical-align: -0.4mm; outline: 0.1mm solid #0003; }}
 .verso .sous .drapeau {{ width: 3.2mm; height: 2.4mm; margin-right: 0.7mm; vertical-align: -0.2mm; }}
 .verso .icone {{ width: 2.3mm; height: 2.3mm; margin-right: 0.5mm; vertical-align: -0.3mm; }}
 .verso .sous {{ font-size: 2.4mm; color: #555; line-height: 1.1; }}
