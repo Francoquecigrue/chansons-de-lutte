@@ -221,7 +221,7 @@ def recto(c, svg):
     return f"""<div class="carte recto">
   <div class="marque">{T['marque']}</div>
   {svg_inline(svg)}
-  <div class="bas">{'<span class="tardive">' + SABLIER + T['tardive'] + '</span>' if c['version_tardive'] else ''}<span class="num">{T['num']} {c['num']}</span></div>
+  <div class="bas">{'<span class="tardive">' + SABLIER + T['tardive'] + '</span>' if c['version_tardive'] else ''}</div>
 </div>"""
 
 
@@ -284,11 +284,11 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .carte {{ position: relative; width: {CARTE}mm; height: {CARTE}mm; overflow: hidden; break-after: page;
   padding: {FOND_PERDU + SECURITE}mm; background: #fff; }}
 .carte:last-child {{ break-after: auto; }}
-.recto {{ display: flex; flex-direction: column; align-items: center; justify-content: space-between; background: #b3261e; color: #fff; }}
+.recto {{ display: flex; flex-direction: column; align-items: center; justify-content: space-between; background: #fff; color: #b3261e; }}
 .recto .marque {{ font-size: 4mm; letter-spacing: 0.5mm; text-transform: uppercase; font-weight: 700; }}
-.recto .qr {{ width: {QR_MM}mm; height: {QR_MM}mm; background: #fff; border-radius: 2mm; }}
+.recto .qr {{ width: {QR_MM}mm; height: {QR_MM}mm; }}
 .recto .bas {{ display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 1mm; font-size: 3mm; min-height: 9mm; }}
-.recto .tardive {{ display: inline-flex; align-items: center; gap: 1mm; font-weight: 700; background: #fff; color: #b3261e;
+.recto .tardive {{ display: inline-flex; align-items: center; gap: 1mm; font-weight: 700; background: #fff; color: #b3261e; border: 0.3mm solid #b3261e;
   border-radius: 3mm; padding: 0.6mm 2.2mm; font-size: 3mm; }}
 .sablier {{ width: 3.6mm; height: 3.6mm; }}
 .verso .version {{ font-size: 2.6mm; color: #555; }}

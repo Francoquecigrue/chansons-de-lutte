@@ -96,7 +96,7 @@ Repris du modèle de production fourni :
 - carte de 94 × 94 mm fond perdu compris (2 mm), soit **90 × 90 mm après découpe** ;
 - zone utile 86 × 86 mm (2 mm de marge de sécurité à l'intérieur du trait de coupe) ;
 - coin haut gauche de chaque carte (fond perdu compris) : x = 13, 113, 213 mm ; y = 23, 128, 233, 338 mm ;
-- pages impaires = rectos (QR codes), pages paires = versos ; pas de traits de coupe dessinés, comme dans le modèle.
+- pages impaires = rectos (QR codes, sans numéro pour ne pas rendre les cartes identifiables), pages paires = versos ; pas de traits de coupe dessinés, comme dans le modèle.
 
 100 cartes = 9 planches recto verso (18 pages), la dernière avec 4 cartes.
 
