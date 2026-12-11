@@ -9,13 +9,16 @@
   "annee_album": "1990",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Chili",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cl",
   "langue": "espagnol",
   "causes": [
    "révolution",
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Slogan des manifestations de soutien à Salvador Allende, mis en musique trois mois avant le coup d'État de Pinochet. Devenu l'hymne de la résistance chilienne en exil, puis un chant de manif universel.",
   "explicite": false,
   "histoire": [
    "Composée en juin 1973 par Sergio Ortega, avec Quilapayún, à partir d'un slogan scandé dans les manifestations de soutien au gouvernement de l'Unité populaire de Salvador Allende, alors menacé par l'opposition et une partie de l'armée. Trois mois plus tard, le coup d'État du général Pinochet (11 septembre 1973) renverse Allende.",
@@ -35,7 +38,10 @@
   "annee_album": "2022",
   "annee_version": "2022",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
@@ -62,12 +68,15 @@
   "annee_album": "2007",
   "annee_version": "1968",
   "version_tardive": false,
-  "pays": "Espagne (Catalogne)",
+  "lieu": "Catalogne",
+  "pays": "Espagne",
+  "drapeau_lieu": "es-ct",
+  "drapeau_pays": "es",
   "langue": "catalan",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Écrite en catalan sous Franco, qui en réprimait l'usage public. Le pieu auquel tous sont attachés tombera si chacun tire de son côté : une image de l'union contre la dictature.",
   "explicite": false,
   "histoire": [
    "Écrite en catalan par Lluís Llach en 1968, sous la dictature de Franco, qui réprimait l'usage public du catalan. Un vieil homme explique à un enfant que le pieu (« l'estaca ») auquel tous sont attachés tombera si chacun tire de son côté : une métaphore de l'union contre la dictature, assez voilée pour passer en partie la censure.",
@@ -87,7 +96,10 @@
   "annee_album": "2016",
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "révolution"
@@ -112,8 +124,11 @@
   "annee_album": "2013",
   "annee_version": "1960",
   "version_tardive": false,
-  "pays": "Congo (RDC)",
-  "langue": "",
+  "lieu": "Congo belge",
+  "pays": "RD Congo",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cd",
+  "langue": "lingala",
   "causes": [
    "anticolonialisme"
   ],
@@ -140,7 +155,10 @@
   "annee_album": "2012",
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "révolution"
@@ -165,7 +183,10 @@
   "annee_album": "2016",
   "annee_version": "1955",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
@@ -190,7 +211,10 @@
   "annee_album": "2014",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Ukraine",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ua",
   "langue": "français",
   "causes": [
    "anarchisme"
@@ -217,7 +241,10 @@
   "annee_album": "1996",
   "annee_version": "1962",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Italie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
   "langue": "italien",
   "causes": [
    "mouvement ouvrier",
@@ -243,12 +270,15 @@
   "annee_album": "2005",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "antifascisme"
   ],
-  "contexte": "",
+  "contexte": "Écrit à Londres en 1943 par Kessel et Druon pour la France libre. Son air sifflé servait d'indicatif à la BBC ; les paroles étaient parachutées en France occupée.",
   "explicite": false,
   "histoire": [
    "Musique composée à Londres en 1941 par Anna Marly, avec des paroles russes ; paroles françaises écrites en 1943 par Joseph Kessel et Maurice Druon, engagés dans la France libre. Son air sifflé sert d'indicatif à une émission de la BBC destinée à la France occupée.",
@@ -268,7 +298,10 @@
   "annee_album": "1972",
   "annee_version": "1972",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Italie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
@@ -293,7 +326,10 @@
   "annee_album": "2014",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "révolution"
@@ -315,7 +351,10 @@
   "annee_album": "1967",
   "annee_version": "1967",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
@@ -340,7 +379,10 @@
   "annee_album": "2021",
   "annee_version": "2021",
   "version_tardive": true,
-  "pays": "France (Occitanie)",
+  "lieu": "Occitanie",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
   "contexte": "",
@@ -365,7 +407,10 @@
   "annee_album": "1992",
   "annee_version": "1992",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Pologne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "pl",
   "langue": "yiddish",
   "causes": [
    "mouvement ouvrier"
@@ -393,7 +438,10 @@
   "annee_album": "1997",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "yiddish",
   "causes": [],
   "contexte": "",
@@ -419,7 +467,10 @@
   "annee_album": "1991",
   "annee_version": "1991",
   "version_tardive": false,
-  "pays": "Amérique latine",
+  "lieu": "Amérique latine",
+  "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "espagnol",
   "causes": [
    "dictature et répression"
@@ -444,7 +495,10 @@
   "annee_album": "2023",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Palestine",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ps",
   "langue": "suédois",
   "causes": [
    "libération nationale"
@@ -472,7 +526,10 @@
   "annee_album": "2021",
   "annee_version": "2021",
   "version_tardive": true,
-  "pays": "France (Occitanie)",
+  "lieu": "Occitanie",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
   "contexte": "",
@@ -497,7 +554,10 @@
   "annee_album": "2000",
   "annee_version": "2000",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
@@ -522,7 +582,10 @@
   "annee_album": "2010",
   "annee_version": "1960",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Allemagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "de",
   "langue": "allemand",
   "causes": [
    "mouvement ouvrier",
@@ -548,7 +611,10 @@
   "annee_album": "1994",
   "annee_version": "1965",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Cuba",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cu",
   "langue": "espagnol",
   "causes": [
    "révolution"
@@ -573,7 +639,10 @@
   "annee_album": "2020",
   "annee_version": "2020",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "révolution"
@@ -598,7 +667,10 @@
   "annee_album": "1970",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Italie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
   "langue": "italien",
   "causes": [
    "antifascisme"
@@ -623,7 +695,10 @@
   "annee_album": "2010",
   "annee_version": "1985",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [],
   "contexte": "",
@@ -646,7 +721,10 @@
   "annee_album": "1985",
   "annee_version": "1985",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "antifascisme"
@@ -671,7 +749,10 @@
   "annee_album": "2013",
   "annee_version": "1960",
   "version_tardive": false,
-  "pays": "Congo (RDC)",
+  "lieu": "Congo belge",
+  "pays": "RD Congo",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cd",
   "langue": "lingala, français",
   "causes": [
    "anticolonialisme"
@@ -696,7 +777,10 @@
   "annee_album": "2017",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Allemagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "de",
   "langue": "allemand",
   "causes": [
    "antifascisme"
@@ -721,7 +805,10 @@
   "annee_album": "2018",
   "annee_version": "2018",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "féminisme"
@@ -749,12 +836,15 @@
   "annee_album": "1998",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Écrite par Florence Reece, femme d'un mineur syndiqué, pendant la grève sanglante du comté de Harlan (Kentucky). Devenue la chanson syndicale américaine par excellence.",
   "explicite": false,
   "histoire": [
    "Écrite en 1931 par Florence Reece, femme d'un syndicaliste mineur du comté de Harlan (Kentucky), pendant une grève très violente. Après une descente des hommes du shérif, payés par les compagnies minières, dans sa maison, elle écrit les paroles sur un calendrier, sur l'air d'un vieil hymne religieux.",
@@ -774,7 +864,10 @@
   "annee_album": "2009",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "antifascisme"
@@ -798,7 +891,10 @@
   "annee_album": "1957",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "antiracisme"
@@ -823,7 +919,10 @@
   "annee_album": "1997",
   "annee_version": "1955",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "antimilitarisme"
@@ -848,7 +947,10 @@
   "annee_album": "1965",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Cuba",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cu",
   "langue": "espagnol",
   "causes": [
    "révolution"
@@ -873,7 +975,10 @@
   "annee_album": "1981",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
@@ -898,7 +1003,10 @@
   "annee_album": "1967",
   "annee_version": "1967",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "mouvement ouvrier",
@@ -927,7 +1035,10 @@
   "annee_album": "1997",
   "annee_version": "1997",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
@@ -952,7 +1063,10 @@
   "annee_album": "1977",
   "annee_version": "1977",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
@@ -977,7 +1091,10 @@
   "annee_album": "1936",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "anarchisme"
@@ -1002,7 +1119,10 @@
   "annee_album": "2020",
   "annee_version": "2020",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Mexique",
+  "drapeau_lieu": "",
+  "drapeau_pays": "mx",
   "langue": "espagnol",
   "causes": [
    "féminisme"
@@ -1027,7 +1147,10 @@
   "annee_album": "1976",
   "annee_version": "1976",
   "version_tardive": true,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier",
@@ -1053,7 +1176,10 @@
   "annee_album": "1971",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Grèce",
+  "drapeau_lieu": "",
+  "drapeau_pays": "gr",
   "langue": "grec",
   "causes": [
    "dictature et répression"
@@ -1081,7 +1207,10 @@
   "annee_album": "2012",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "International",
+  "lieu": "International",
+  "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "français",
   "causes": [
    "révolution"
@@ -1109,7 +1238,10 @@
   "annee_album": "2016",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "Espagne (Asturies)",
+  "lieu": "Asturies",
+  "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "mouvement ouvrier"
@@ -1134,7 +1266,10 @@
   "annee_album": "2004",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Grèce",
+  "drapeau_lieu": "",
+  "drapeau_pays": "gr",
   "langue": "grec",
   "causes": [
    "antifascisme"
@@ -1159,7 +1294,10 @@
   "annee_album": "1982",
   "annee_version": "1982",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
@@ -1184,7 +1322,10 @@
   "annee_album": "2024",
   "annee_version": "2022",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "antifascisme"
@@ -1209,7 +1350,10 @@
   "annee_album": "2006",
   "annee_version": "1983",
   "version_tardive": false,
-  "pays": "Irlande du Nord",
+  "lieu": "Irlande du Nord",
+  "pays": "Royaume-Uni",
+  "drapeau_lieu": "gb-nir",
+  "drapeau_pays": "gb",
   "langue": "anglais",
   "causes": [
    "dictature et répression"
@@ -1234,7 +1378,10 @@
   "annee_album": "1984",
   "annee_version": "1982",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "antimilitarisme"
@@ -1262,7 +1409,10 @@
   "annee_album": "1994",
   "annee_version": "1994",
   "version_tardive": false,
-  "pays": "Irlande du Nord",
+  "lieu": "Irlande du Nord",
+  "pays": "Royaume-Uni",
+  "drapeau_lieu": "gb-nir",
+  "drapeau_pays": "gb",
   "langue": "anglais",
   "causes": [
    "antimilitarisme"
@@ -1287,7 +1437,10 @@
   "annee_album": "2017",
   "annee_version": "1997",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Italie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
@@ -1312,7 +1465,10 @@
   "annee_album": "2006",
   "annee_version": "1995",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Irlande",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ie",
   "langue": "anglais",
   "causes": [
    "libération nationale"
@@ -1337,7 +1493,10 @@
   "annee_album": "1990",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Chili",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cl",
   "langue": "espagnol",
   "causes": [
    "révolution"
@@ -1362,7 +1521,10 @@
   "annee_album": "2025",
   "annee_version": "2025",
   "version_tardive": false,
+  "lieu": "",
   "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "",
   "causes": [],
   "contexte": "",
@@ -1382,7 +1544,10 @@
   "annee_album": "1971",
   "annee_version": "1971",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Portugal",
+  "drapeau_lieu": "",
+  "drapeau_pays": "pt",
   "langue": "portugais",
   "causes": [
    "dictature et répression"
@@ -1410,7 +1575,10 @@
   "annee_album": "1987",
   "annee_version": "1987",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Afrique du Sud",
+  "drapeau_lieu": "",
+  "drapeau_pays": "za",
   "langue": "anglais, zoulou",
   "causes": [
    "antiracisme"
@@ -1435,7 +1603,10 @@
   "annee_album": "2008",
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Irlande",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ie",
   "langue": "anglais",
   "causes": [
    "libération nationale"
@@ -1460,7 +1631,10 @@
   "annee_album": "2012",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "",
   "causes": [],
   "contexte": "",
@@ -1480,7 +1654,10 @@
   "annee_album": "2012",
   "annee_version": "1989",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Mozambique",
+  "drapeau_lieu": "",
+  "drapeau_pays": "mz",
   "langue": "",
   "causes": [
    "anticolonialisme"
@@ -1508,7 +1685,10 @@
   "annee_album": "1976",
   "annee_version": "1976",
   "version_tardive": false,
-  "pays": "Nigeria",
+  "lieu": "Irlande du Nord",
+  "pays": "Royaume-Uni",
+  "drapeau_lieu": "gb-nir",
+  "drapeau_pays": "gb",
   "langue": "anglais (pidgin)",
   "causes": [
    "dictature et répression"
@@ -1533,7 +1713,10 @@
   "annee_album": "2015",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Algérie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "dz",
   "langue": "",
   "causes": [],
   "contexte": "",
@@ -1553,7 +1736,10 @@
   "annee_album": "2017",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Afrique du Sud",
+  "drapeau_lieu": "",
+  "drapeau_pays": "za",
   "langue": "anglais",
   "causes": [
    "anticolonialisme"
@@ -1581,7 +1767,10 @@
   "annee_album": "2022",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "",
+  "lieu": "",
+  "pays": "Iran",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ir",
   "langue": "persan",
   "causes": [],
   "contexte": "",
@@ -1605,7 +1794,10 @@
   "annee_album": "1992",
   "annee_version": "1992",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Cap-Vert",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cv",
   "langue": "créole capverdien",
   "causes": [
    "exil"
@@ -1633,7 +1825,10 @@
   "annee_album": "1997",
   "annee_version": "1997",
   "version_tardive": false,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "antiracisme"
@@ -1658,7 +1853,10 @@
   "annee_album": "1997",
   "annee_version": "1997",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Nicaragua",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ni",
   "langue": "espagnol",
   "causes": [
    "révolution"
@@ -1683,7 +1881,10 @@
   "annee_album": "1977",
   "annee_version": "1977",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "mouvement ouvrier"
@@ -1708,7 +1909,10 @@
   "annee_album": "1985",
   "annee_version": "1985",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Éthiopie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "et",
   "langue": "anglais",
   "causes": [
    "solidarité"
@@ -1733,7 +1937,10 @@
   "annee_album": "1974",
   "annee_version": "1974",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Pologne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "pl",
   "langue": "",
   "causes": [
    "mouvement ouvrier"
@@ -1758,7 +1965,10 @@
   "annee_album": "2012",
   "annee_version": "2012",
   "version_tardive": true,
-  "pays": "France (Occitanie)",
+  "lieu": "Occitanie",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
   "contexte": "",
@@ -1783,7 +1993,10 @@
   "annee_album": "1970",
   "annee_version": "1970",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [],
   "contexte": "",
@@ -1806,7 +2019,10 @@
   "annee_album": "2011",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "France (La Réunion)",
+  "lieu": "La Réunion",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "créole réunionnais",
   "causes": [],
   "contexte": "",
@@ -1826,7 +2042,10 @@
   "annee_album": "1969",
   "annee_version": "1969",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Uruguay",
+  "drapeau_lieu": "",
+  "drapeau_pays": "uy",
   "langue": "espagnol",
   "causes": [
    "monde paysan"
@@ -1851,7 +2070,10 @@
   "annee_album": "2021",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "anarchisme"
@@ -1876,7 +2098,10 @@
   "annee_album": "2001",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Italie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
@@ -1903,7 +2128,10 @@
   "annee_album": "1997",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Pérou",
+  "drapeau_lieu": "",
+  "drapeau_pays": "pe",
   "langue": "espagnol",
   "causes": [],
   "contexte": "",
@@ -1923,8 +2151,11 @@
   "annee_album": "2007",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "France (Bretagne)",
-  "langue": "",
+  "lieu": "Bretagne",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
+  "langue": "breton",
   "causes": [],
   "contexte": "",
   "explicite": false,
@@ -1943,8 +2174,11 @@
   "annee_album": "1975",
   "annee_version": "1975",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Afrique du Sud",
-  "langue": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "za",
+  "langue": "zoulou",
   "causes": [
    "mouvement ouvrier"
   ],
@@ -1968,7 +2202,10 @@
   "annee_album": "2016",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Espagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "es",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
@@ -1994,8 +2231,11 @@
   "annee_album": "2025",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Italie",
-  "langue": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "it",
+  "langue": "italien",
   "causes": [],
   "contexte": "",
   "explicite": false,
@@ -2014,7 +2254,10 @@
   "annee_album": "1966",
   "annee_version": "1966",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Allemagne",
+  "drapeau_lieu": "",
+  "drapeau_pays": "de",
   "langue": "allemand",
   "causes": [
    "dictature et répression"
@@ -2039,8 +2282,11 @@
   "annee_album": "2012",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Guinée-Bissau",
-  "langue": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "gw",
+  "langue": "créole bissau-guinéen",
   "causes": [],
   "contexte": "",
   "explicite": false,
@@ -2065,7 +2311,10 @@
   "annee_album": "2013",
   "annee_version": "1972",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Angola",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ao",
   "langue": "kimbundu",
   "causes": [
    "anticolonialisme"
@@ -2090,8 +2339,11 @@
   "annee_album": "2024",
   "annee_version": "2024",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Philippines",
-  "langue": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ph",
+  "langue": "tagalog",
   "causes": [],
   "contexte": "",
   "explicite": false,
@@ -2116,7 +2368,10 @@
   "annee_album": "2014",
   "annee_version": "1970",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Brésil",
+  "drapeau_lieu": "",
+  "drapeau_pays": "br",
   "langue": "portugais",
   "causes": [
    "dictature et répression"
@@ -2141,7 +2396,10 @@
   "annee_album": "1989",
   "annee_version": "1989",
   "version_tardive": false,
-  "pays": "URSS",
+  "lieu": "URSS",
+  "pays": "Russie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ru",
   "langue": "russe",
   "causes": [],
   "contexte": "",
@@ -2164,7 +2422,10 @@
   "annee_album": "1991",
   "annee_version": "1991",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Australie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "au",
   "langue": "anglais, yolŋu matha",
   "causes": [
    "peuples autochtones"
@@ -2189,7 +2450,10 @@
   "annee_album": "2026",
   "annee_version": "2026",
   "version_tardive": false,
+  "lieu": "",
   "pays": "",
+  "drapeau_lieu": "",
+  "drapeau_pays": "",
   "langue": "",
   "causes": [],
   "contexte": "",
@@ -2209,7 +2473,10 @@
   "annee_album": "1991",
   "annee_version": "1991",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Corée du Sud",
+  "drapeau_lieu": "",
+  "drapeau_pays": "kr",
   "langue": "coréen",
   "causes": [
    "dictature et répression"
@@ -2237,7 +2504,10 @@
   "annee_album": "1975",
   "annee_version": "1975",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Jamaïque",
+  "drapeau_lieu": "",
+  "drapeau_pays": "jm",
   "langue": "anglais",
   "causes": [
    "antiracisme"
@@ -2262,7 +2532,10 @@
   "annee_album": "2012",
   "annee_version": "",
   "version_tardive": true,
-  "pays": "Kurdistan",
+  "lieu": "Kurdistan",
+  "pays": "Irak",
+  "drapeau_lieu": "iq-kr",
+  "drapeau_pays": "iq",
   "langue": "kurde",
   "causes": [
    "libération nationale"
@@ -2290,7 +2563,10 @@
   "annee_album": "2015",
   "annee_version": "",
   "version_tardive": false,
-  "pays": "France (Corse)",
+  "lieu": "Corse",
+  "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "corse",
   "causes": [
    "langues et peuples minorisés"
@@ -2314,7 +2590,10 @@
   "annee_album": "1993",
   "annee_version": "1993",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Afrique du Sud",
+  "drapeau_lieu": "",
+  "drapeau_pays": "za",
   "langue": "xhosa",
   "causes": [
    "antiracisme"
@@ -2339,7 +2618,10 @@
   "annee_album": "1961",
   "annee_version": "1961",
   "version_tardive": true,
-  "pays": "Empire russe",
+  "lieu": "Empire russe",
+  "pays": "Lituanie",
+  "drapeau_lieu": "",
+  "drapeau_pays": "lt",
   "langue": "yiddish",
   "causes": [
    "mouvement ouvrier"
@@ -2364,7 +2646,10 @@
   "annee_album": "1991",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "États-Unis",
+  "drapeau_lieu": "",
+  "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
@@ -2389,7 +2674,10 @@
   "annee_album": "2004",
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "",
   "pays": "France",
+  "drapeau_lieu": "",
+  "drapeau_pays": "fr",
   "langue": "français",
   "causes": [
    "révolution"
@@ -2414,7 +2702,10 @@
   "annee_album": "2008",
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "",
   "pays": "Philippines",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ph",
   "langue": "tagalog",
   "causes": [
    "dictature et répression",
@@ -2440,7 +2731,10 @@
   "annee_album": "2022",
   "annee_version": "2022",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Iran",
+  "drapeau_lieu": "",
+  "drapeau_pays": "ir",
   "langue": "persan",
   "causes": [
    "dictature et répression",
@@ -2466,7 +2760,10 @@
   "annee_album": "2023",
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Inde",
+  "drapeau_lieu": "",
+  "drapeau_pays": "in",
   "langue": "télougou",
   "causes": [],
   "contexte": "",
@@ -2486,7 +2783,10 @@
   "annee_album": "1989",
   "annee_version": "1989",
   "version_tardive": false,
+  "lieu": "",
   "pays": "Chine",
+  "drapeau_lieu": "",
+  "drapeau_pays": "cn",
   "langue": "mandarin",
   "causes": [
    "dictature et répression"

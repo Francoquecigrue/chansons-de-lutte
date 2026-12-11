@@ -26,6 +26,7 @@ Contenu des QR codes :
 Usage : python3 outils/cartes.py [--base-url URL] [--sans-pdf] [--chrome CHEMIN]
 """
 import argparse
+import base64
 import csv
 import html
 import json
@@ -44,6 +45,22 @@ CSV = RACINE / "data" / "chansons.csv"
 HISTOIRES = RACINE / "data" / "histoires.md"
 DOSSIER_QR = RACINE / "qr"
 DOSSIER_SORTIE = RACINE / "sortie"
+# Textes fixes des cartes, par langue. Pour une autre langue : ajouter une entrée ici,
+# puis des colonnes <champ>_<langue> dans chansons.csv (ex. contexte_en) ; à défaut, le français est repris.
+TEXTES = {
+    "fr": {"marque": "Chansons de lutte", "tardive": "Version tardive", "num": "n°",
+           "album": "date d'album, à vérifier", "ecrite": "écrite en {a} · cette version : {v}",
+           "plus_tard": "cette version a été enregistrée bien plus tard", "lieu": "Lieu", "langue": "Langue"},
+    "en": {"marque": "Protest songs", "tardive": "Later version", "num": "No.",
+           "album": "album date, to be checked", "ecrite": "written in {a} · this version: {v}",
+           "plus_tard": "this version was recorded much later", "lieu": "Place", "langue": "Language"},
+}
+CHAMPS_TRADUITS = ("titre_carte", "lieu", "pays", "langue", "cause", "contexte")
+LANGUE = "fr"
+T = TEXTES[LANGUE]
+DOSSIER_DRAPEAUX = RACINE / "vendor" / "drapeaux"
+# Nom de pays ou de région -> fichier vendor/drapeaux/<code>.svg (flag-icons, licence MIT).
+DRAPEAUX = json.loads((RACINE / "outils" / "drapeaux.json").read_text(encoding="utf-8"))
 
 PAGE_L, PAGE_H = 320, 450  # SRA3, mm
 POS_X = [13, 113, 213]  # coin haut gauche, fond perdu compris
@@ -105,6 +122,11 @@ def lire_chansons():
         sys.exit(f"histoires.md : identifiants absents de chansons.csv : {', '.join(sorted(inconnues))}")
     cartes = []
     for num, r in enumerate(lignes, 1):
+        fr = dict(r)
+        if LANGUE != "fr":
+            for k in CHAMPS_TRADUITS:
+                if (r.get(f"{k}_{LANGUE}") or "").strip():
+                    r[k] = r[f"{k}_{LANGUE}"]
         compo = r["annee_composition"].strip()
         enreg = r.get("annee_enregistrement", "").strip()
         force = r.get("version_tardive", "").strip().lower()
@@ -122,7 +144,10 @@ def lire_chansons():
             "annee_album": r["annee_album"],
             "annee_version": enreg,
             "version_tardive": tardive,
+            "lieu": r.get("lieu", "").strip(),
             "pays": r["pays"],
+            "drapeau_lieu": DRAPEAUX.get(fr.get("lieu", "").strip(), ""),
+            "drapeau_pays": DRAPEAUX.get(fr["pays"], ""),
             "langue": r["langue"],
             "causes": [c for c in r["cause"].split("|") if c],
             "contexte": r["contexte"],
@@ -194,32 +219,59 @@ def svg_inline(svg):
 
 def recto(c, svg):
     return f"""<div class="carte recto">
-  <div class="marque">Chansons de lutte</div>
+  <div class="marque">{T['marque']}</div>
   {svg_inline(svg)}
-  <div class="bas">{'<span class="tardive">' + SABLIER + 'Version tardive</span>' if c['version_tardive'] else ''}<span class="num">n° {c['num']}</span></div>
+  <div class="bas">{'<span class="tardive">' + SABLIER + T['tardive'] + '</span>' if c['version_tardive'] else ''}<span class="num">{T['num']} {c['num']}</span></div>
 </div>"""
+
+
+ICONE_LIEU = ('<svg class="icone" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>')
+ICONE_LANGUE = ('<svg class="icone" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>')
+_cache_drapeaux = {}
+
+
+def drapeau(code):
+    if not code:
+        return ""
+    if code not in _cache_drapeaux:
+        svg = (DOSSIER_DRAPEAUX / f"{code}.svg").read_bytes()
+        _cache_drapeaux[code] = "data:image/svg+xml;base64," + base64.b64encode(svg).decode()
+    return f'<img class="drapeau" src="{_cache_drapeaux[code]}" alt="">'
 
 
 def verso(c):
     e = html.escape
-    lieu = " · ".join(x for x in (c["pays"], c["langue"]) if x)
     if c["annee_source"] != "composition":
-        annee_note = '<div class="alerte">date d\'album, à vérifier</div>'
+        annee_note = f'<div class="alerte">{T["album"]}</div>'
     elif c["annee_version"] and c["annee_version"] != c["annee"]:
-        annee_note = f'<div class="version">écrite en {e(c["annee"])} · cette version : {e(c["annee_version"])}</div>'
+        annee_note = f'<div class="version">{T["ecrite"].format(a=e(c["annee"]), v=e(c["annee_version"]))}</div>'
     elif c["version_tardive"]:
-        annee_note = '<div class="version">cette version a été enregistrée bien plus tard</div>'
+        annee_note = f'<div class="version">{T["plus_tard"]}</div>'
     else:
         annee_note = ""
     causes = " · ".join(c["causes"])
     explicite = '<span class="explicite">E</span>' if c["explicite"] else ""
+    # Lieu et langue : réponses du point bonus, mises en évidence.
+    # Lieu = unité territoriale la plus pertinente, avec le pays actuel en dessous.
+    lieu, pays = c["lieu"], c["pays"]
+    if lieu and pays and lieu != pays:
+        val_lieu = (f'<span class="valeur">{drapeau(c["drapeau_lieu"])}{e(lieu)}</span>'
+                    f'<span class="sous">{drapeau(c["drapeau_pays"])}{e(pays)}</span>')
+    elif lieu or pays:
+        code = c["drapeau_lieu"] if lieu else c["drapeau_pays"]
+        val_lieu = f'<span class="valeur">{drapeau(code)}{e(lieu or pays)}</span>'
+    else:
+        val_lieu = '<span class="valeur">—</span>'
+    bonus = (f'<div class="case-bonus"><span class="etiquette">{ICONE_LIEU}{T["lieu"]}</span>{val_lieu}</div>'
+             f'<div class="case-bonus"><span class="etiquette">{ICONE_LANGUE}{T["langue"]}</span>'
+             f'<span class="valeur">{e(c["langue"]) or "—"}</span></div>')
     return f"""<div class="carte verso">
-  <div class="lieu">{e(lieu)}</div>
   <div class="annee">{e(c['annee'])}</div>{annee_note}
   <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>
   <div class="artistes" style="font-size:{taille_artistes(c['artistes'])}mm">{e(c['artistes'])}</div>
+  <div class="bonus">{bonus}</div>
   <div class="contexte">{e(c['contexte'])}</div>
-  <div class="pied"><span>{e(causes)}</span><span>n° {c['num']}</span></div>
+  <div class="pied"><span>{e(causes)}</span><span>{T['num']} {c['num']}</span></div>
 </div>"""
 
 
@@ -241,12 +293,20 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .sablier {{ width: 3.6mm; height: 3.6mm; }}
 .verso .version {{ font-size: 2.6mm; color: #555; }}
 .verso {{ display: flex; flex-direction: column; align-items: center; text-align: center; }}
-.verso .lieu {{ font-size: 3mm; text-transform: uppercase; letter-spacing: 0.2mm; color: #555; min-height: 3.5mm; }}
-.verso .annee {{ font-size: 17mm; font-weight: 800; line-height: 1; margin: 3mm 0 1mm; color: #b3261e; }}
+.verso .annee {{ font-size: 16mm; font-weight: 800; line-height: 1; margin: 1mm 0 1mm; color: #b3261e; }}
 .verso .alerte {{ font-size: 2.4mm; color: #b3261e; border: 0.2mm solid #b3261e; padding: 0 1mm; }}
 .verso .titre {{ font-weight: 700; margin-top: 3mm; line-height: 1.15; overflow-wrap: anywhere; }}
 .verso .artistes {{ margin-top: 1.5mm; color: #333; line-height: 1.2; overflow-wrap: anywhere; }}
-.verso .contexte {{ font-size: 2.6mm; margin-top: 2.5mm; color: #333; line-height: 1.3; flex: 1; overflow: hidden; }}
+.verso .bonus {{ width: 100%; display: flex; gap: 1.5mm; margin-top: 2.5mm; }}
+.verso .case-bonus {{ flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 0.3mm;
+  border: 0.3mm solid #b3261e; border-radius: 1.5mm; padding: 0.8mm 1mm; background: #fbeceb; }}
+.verso .etiquette {{ font-size: 2.1mm; text-transform: uppercase; letter-spacing: 0.3mm; color: #b3261e; font-weight: 700; }}
+.verso .valeur {{ font-size: 3.2mm; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }}
+.verso .drapeau {{ width: 4.4mm; height: 3.3mm; object-fit: cover; margin-right: 1mm; vertical-align: -0.4mm; outline: 0.1mm solid #0003; }}
+.verso .sous .drapeau {{ width: 3.2mm; height: 2.4mm; margin-right: 0.7mm; vertical-align: -0.2mm; }}
+.verso .icone {{ width: 2.3mm; height: 2.3mm; margin-right: 0.5mm; vertical-align: -0.3mm; }}
+.verso .sous {{ font-size: 2.4mm; color: #555; line-height: 1.1; }}
+.verso .contexte {{ font-size: 3.1mm; margin-top: 2.5mm; color: #333; line-height: 1.3; flex: 1; overflow: hidden; text-align: left; width: 100%; }}
 .verso .pied {{ width: 100%; display: flex; justify-content: space-between; font-size: 2.3mm; color: #777; gap: 2mm; text-align: left; }}
 .explicite {{ display: inline-block; font-size: 2.2mm; border: 0.2mm solid #111; padding: 0 0.6mm; margin-left: 1mm; vertical-align: middle; }}
 .repere {{ outline: 0.1mm solid #0a0; outline-offset: -{FOND_PERDU}mm; }}
@@ -273,8 +333,8 @@ def ordre_impression(cartes, miroir=True):
 def html_cartes(places, svgs, reperes=False):
     """Une carte de 94 x 94 mm par page ; l'imposition sur SRA3 est faite ensuite."""
     morceaux = [recto(c, svgs[c["id"]]) if face == "recto" else verso(c) for c, face, *_ in places]
-    doc = (f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">'
-           f'<title>Chansons de lutte — cartes</title><style>{CSS}</style></head>'
+    doc = (f'<!DOCTYPE html><html lang="{LANGUE}"><head><meta charset="utf-8">'
+           f'<title>{T["marque"]}</title><style>{CSS}</style></head>'
            f'<body>{"".join(morceaux)}</body></html>')
     if reperes:
         doc = doc.replace('class="carte ', 'class="carte repere ')
@@ -343,18 +403,23 @@ def main():
                     help="versos aux mêmes colonnes que les rectos (retournement bord court ou imprimeur qui gère l'imposition)")
     ap.add_argument("--reperes", action="store_true",
                     help="épreuve de contrôle : trait de coupe (vert) et zone utile (bleu) dessinés, NE PAS envoyer à l'impression")
+    ap.add_argument("--langue", choices=sorted(TEXTES), default="fr",
+                    help="langue des cartes ; hors français, produit cartes-<langue>.json et sortie/cartes-<langue>.pdf")
     args = ap.parse_args()
+    global LANGUE, T
+    LANGUE, T = args.langue, TEXTES[args.langue]
+    suffixe = "" if LANGUE == "fr" else f"-{LANGUE}"
 
     cartes = lire_chansons()
     svgs = ecrire_qr(cartes, args.base_url)
-    (RACINE / "cartes.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RACINE / f"cartes{suffixe}.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=1), encoding="utf-8")
 
     DOSSIER_SORTIE.mkdir(exist_ok=True)
-    html_path = DOSSIER_SORTIE / "cartes.html"
+    html_path = DOSSIER_SORTIE / f"cartes{suffixe}.html"
     places = ordre_impression(cartes, miroir=not args.sans_miroir)
     doc = html_cartes(places, svgs, reperes=args.reperes)
     html_path.write_text(doc, encoding="utf-8")
-    rendu_path = DOSSIER_SORTIE / "cartes-rendu.html"
+    rendu_path = DOSSIER_SORTIE / f"cartes{suffixe}-rendu.html"
     rendu_path.write_text(agrandir(doc, RENDU), encoding="utf-8")
     print(f"{len(cartes)} cartes, {len(svgs)} QR codes (niveau H), {html_path.relative_to(RACINE)}")
 
@@ -368,7 +433,7 @@ def main():
     chrome = trouver_chrome(args.chrome)
     if not chrome:
         sys.exit("Chrome/Chromium introuvable : passer --chrome CHEMIN.")
-    pdf = DOSSIER_SORTIE / ("cartes-epreuve.pdf" if args.reperes else "cartes.pdf")
+    pdf = DOSSIER_SORTIE / (f"cartes{suffixe}-epreuve.pdf" if args.reperes else f"cartes{suffixe}.pdf")
     brut = DOSSIER_SORTIE / "cartes-unitaires.pdf"
     faire_pdf(rendu_path, brut, chrome)
     rendu_path.unlink()

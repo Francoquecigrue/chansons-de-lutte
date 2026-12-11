@@ -1,8 +1,15 @@
 # Chansons de lutte
 
-Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'artiste, le pays, la langue et le contexte. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
+Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'interprète, le lieu, la langue et un court contexte. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
 
 Projet indépendant, sans lien avec aucun jeu commercial existant.
+
+## Règles du jeu
+
+- À son tour, un joueur écoute une chanson sans voir la carte, puis la place sur sa ligne du temps : avant, entre ou après ses cartes. On classe l'**année d'écriture**, pas celle de l'enregistrement.
+- Si elle est bien placée, il garde la carte ; sinon, elle est défaussée.
+- **Point bonus** : le joueur trouve à la fois la **langue** et le **lieu** de la chanson. On ne demande ni l'artiste ni le titre, car beaucoup de ces chansons sont peu connues.
+- Le lieu est souple : la carte indique l'unité territoriale la plus pertinente (Catalogne, Pays basque, Congo belge, Empire russe…) et, en dessous, le pays actuel (Espagne, RD Congo…). Les deux réponses sont acceptées.
 
 ## Contenu
 
@@ -29,8 +36,9 @@ Colonnes :
 - `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture, le verso indique « écrite en X · cette version : Y ».
 - `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Version tardive » apparaît au recto des cartes et pendant l'écoute.
 - Ces trois colonnes ont été **pré-remplies de mémoire** pour 58 et 56 chansons : à vérifier (voir `a_verifier`).
-- `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. `pays` = pays ou région de la lutte évoquée, pas celui de l'interprète. Plusieurs causes séparées par `|`. Champ vide = inconnu.
-- `contexte` : vide, texte court du verso (environ 200 caractères maximum).
+- `lieu`, `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. Il s'agit du lieu de la lutte évoquée, pas de celui de l'interprète. `lieu` = unité territoriale la plus pertinente quand elle diffère du pays (région, pays disparu, ex. « Catalogne », « Congo belge », « URSS ») ; `pays` = pays **actuel**, imprimé en dessous (vide seulement pour « International » ou « Amérique latine »). Plusieurs causes séparées par `|`. Champ vide = inconnu.
+- Drapeaux : `outils/drapeaux.json` associe un nom de pays ou de région à un fichier de `vendor/drapeaux/` (flag-icons, licence MIT). Pour un nouveau pays, ajouter la ligne et copier le SVG depuis le paquet npm `flag-icons` (`flags/4x3/<code>.svg`). Sans correspondance, la carte s'affiche sans drapeau.
+- `contexte` : texte court du verso (environ 200 caractères maximum).
 - `verifie` : mettre `oui` une fois la ligne relue.
 - `a_verifier` : remarques (dates placeholder, titres explicites, titres à discuter, Kino, Corse, Burning Spear).
 
@@ -60,6 +68,16 @@ Second paragraphe.
 Dans `jouer.html`, étape 3, choisir « Solo ». Une première carte est révélée et posée sur la ligne du temps. Chaque chanson suivante est jouée à l'aveugle, et le joueur la place entre deux cartes. Une carte bien placée rejoint la ligne ; une carte mal placée est défaussée et compte une erreur. Une même année accepte les deux côtés. La partie s'arrête à 10 chansons bien placées. Le record, c'est-à-dire le plus petit nombre d'erreurs, est gardé dans le navigateur.
 
 Seules les chansons dont l'année d'écriture est connue sont jouées (58 pour l'instant). Le sablier prévient le joueur quand la version entendue a été enregistrée au moins 20 ans après l'écriture.
+
+## Traduction (anglais)
+
+Les contenus sont rédigés en français d'abord. Pour préparer une autre langue :
+
+- les textes fixes des cartes (« Lieu », « Langue », « Version tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
+- ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
+- `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf` sans toucher aux fichiers français.
+
+Restent à traduire plus tard : les histoires (`data/histoires.md`) et les pages du site.
 
 ## Générer les cartes
 

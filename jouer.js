@@ -227,7 +227,7 @@ function ficheCarte(c) {
   else if (c.version_tardive) ajout("div", "cette version a été enregistrée bien plus tard", "version");
   ajout("strong", c.titre, "titre-fiche");
   ajout("div", c.artistes);
-  ajout("div", [c.pays, c.langue].filter(Boolean).join(" · "), "etat");
+  f.append(blocBonus(c));
   if (c.contexte) ajout("p", c.contexte);
   if (c.histoire && c.histoire.length) {
     const d = document.createElement("details");
