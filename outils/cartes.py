@@ -63,6 +63,11 @@ DOSSIER_DRAPEAUX = RACINE / "vendor" / "drapeaux"
 DRAPEAUX = json.loads((RACINE / "outils" / "drapeaux.json").read_text(encoding="utf-8"))
 # Cause -> pictogramme vendor/icones/<nom>.svg (Lucide, licence ISC ; anarchie.svg dessiné pour le projet).
 DOSSIER_ICONES = RACINE / "vendor" / "icones"
+# Direction graphique « affiche » : polices libres (SIL OFL) et CSS ajouté après le CSS de base.
+DOSSIER_POLICES = RACINE / "vendor" / "polices"
+POLICES = [("Anton", 400, "Anton-Regular.ttf"), ("Archivo Narrow", 400, "ArchivoNarrow-Regular.ttf"),
+           ("Archivo Narrow", 700, "ArchivoNarrow-Bold.ttf")]
+STYLE_CARTES = RACINE / "outils" / "style-cartes.css"
 ICONES_CAUSES = json.loads((RACINE / "outils" / "causes.json").read_text(encoding="utf-8"))
 
 PAGE_L, PAGE_H = 320, 450  # SRA3, mm
@@ -256,7 +261,9 @@ def picto(nom, titre):
     svg = (DOSSIER_ICONES / f"{nom}.svg").read_text(encoding="utf-8")
     svg = svg[svg.find("<svg"):]
     svg = re.sub(r'\sclass="[^"]*"', "", svg, count=1)
-    return svg.replace("<svg", f'<svg class="picto" aria-label="{html.escape(titre)}"', 1)
+    svg = svg.replace("<svg", '<svg class="picto" aria-hidden="true"', 1)
+    # Pictogramme + nom de la cause en toutes lettres, pour qu'elle soit lisible sans légende.
+    return f'<span class="cause">{svg}{html.escape(titre)}</span>'
 
 
 def deux_dates(c):
@@ -308,6 +315,35 @@ def verso(c):
 </div>"""
 
 
+def fond_qr():
+    """Fond du côté QR : trame de points rouges (taille décroissante depuis le coin bas droit),
+    flamme et coin noirs. Tout en vectoriel : un masque ou un dégradé serait rastérisé dans le PDF."""
+    pas, rmax, portee = 2.2, 0.62, 72
+    points = []
+    for i in range(int(CARTE / pas) + 1):
+        for j in range(int(CARTE / pas) + 1):
+            x, y = i * pas + pas / 2, j * pas + pas / 2
+            r = rmax * (1 - ((CARTE - x) ** 2 + (CARTE - y) ** 2) ** 0.5 / portee)
+            if r > 0.08:
+                points.append(f"M{x - r:.2f} {y:.2f}a{r:.2f} {r:.2f} 0 1 0 {2 * r:.2f} 0a{r:.2f} {r:.2f} 0 1 0 {-2 * r:.2f} 0")
+    flamme = "M12 1c1 4 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 0-7 2-10z"
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {CARTE} {CARTE}'>"
+           f"<path fill='#c8102e' d='{''.join(points)}'/>"
+           f"<path fill='#111' transform='translate(69 63) scale(1.15) rotate(8 12 12)' d='{flamme}'/>"
+           "<path fill='#111' d='M0 0h30L0 22z'/></svg>")
+    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
+
+
+def css_affiche():
+    """Polices intégrées en base64 (le HTML reste autonome) + style de la direction graphique."""
+    faces = "".join(
+        f"@font-face {{ font-family: '{fam}'; font-weight: {poids}; "
+        f"src: url(data:font/ttf;base64,{base64.b64encode((DOSSIER_POLICES / f).read_bytes()).decode()}) format('truetype'); }}\n"
+        for fam, poids, f in POLICES)
+    fond = f".recto {{ background: #fff url({fond_qr()}) 0 0/100% 100% no-repeat; }}\n"
+    return "\n" + faces + fond + STYLE_CARTES.read_text(encoding="utf-8")
+
+
 CSS = f"""
 @page {{ size: {CARTE}mm {CARTE}mm; margin: 0; }}
 * {{ box-sizing: border-box; }}
@@ -317,29 +353,29 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .carte {{ position: relative; width: {CARTE}mm; height: {CARTE}mm; overflow: hidden; break-after: page;
   padding: {FOND_PERDU + SECURITE}mm; background: #fff; }}
 .carte:last-child {{ break-after: auto; }}
-.recto {{ display: flex; flex-direction: column; align-items: center; justify-content: space-between; background: #fff; color: #b3261e; }}
+.recto {{ display: flex; flex-direction: column; align-items: center; justify-content: space-between; background: #fff; color: #c8102e; }}
 .recto .marque {{ font-size: 4mm; letter-spacing: 0.5mm; text-transform: uppercase; font-weight: 700; }}
 .recto .qr {{ width: {QR_MM}mm; height: {QR_MM}mm; }}
 .recto .bas {{ display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 1mm; font-size: 3mm; min-height: 9mm; }}
-.recto .tardive {{ display: inline-flex; align-items: center; gap: 1mm; font-weight: 700; background: #fff; color: #b3261e; border: 0.3mm solid #b3261e;
+.recto .tardive {{ display: inline-flex; align-items: center; gap: 1mm; font-weight: 700; background: #fff; color: #c8102e; border: 0.3mm solid #c8102e;
   border-radius: 3mm; padding: 0.6mm 2.2mm; font-size: 3mm; }}
 .sablier {{ width: 3.6mm; height: 3.6mm; }}
 .verso .version {{ font-size: 2.6mm; color: #555; }}
 .verso {{ display: flex; flex-direction: column; align-items: center; text-align: center; }}
-.verso .annee {{ font-size: 16mm; font-weight: 800; line-height: 1; margin: 1mm 0 1mm; color: #b3261e; }}
-.verso .alerte {{ font-size: 2.4mm; color: #b3261e; border: 0.2mm solid #b3261e; padding: 0 1mm; }}
+.verso .annee {{ font-size: 16mm; font-weight: 800; line-height: 1; margin: 1mm 0 1mm; color: #c8102e; }}
+.verso .alerte {{ font-size: 2.4mm; color: #c8102e; border: 0.2mm solid #c8102e; padding: 0 1mm; }}
 .verso .titre {{ font-weight: 700; margin-top: 3mm; line-height: 1.15; overflow-wrap: anywhere; }}
 .verso .traduction {{ font-size: 2.8mm; font-style: italic; color: #555; margin-top: 0.5mm; line-height: 1.15; }}
 .verso .deux-dates {{ margin-top: 1.5mm; display: flex; flex-direction: column; gap: 0.6mm; align-items: center; }}
 .verso .ligne-date {{ line-height: 1.2; color: #333; }}
-.verso .ligne-date .icone {{ color: #b3261e; width: 2.8mm; height: 2.8mm; margin-right: 0.8mm; }}
+.verso .ligne-date .icone {{ color: #c8102e; width: 2.8mm; height: 2.8mm; margin-right: 0.8mm; }}
 .verso .ligne-date .quand {{ font-weight: 700; color: #111; }}
 .verso .ligne-date .qui::before {{ content: " · "; }}
 .verso .artistes {{ margin-top: 1.5mm; color: #333; line-height: 1.2; overflow-wrap: anywhere; }}
 .verso .bonus {{ width: 100%; display: flex; gap: 1.5mm; margin-top: 2.5mm; }}
 .verso .case-bonus {{ flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 0.3mm;
-  border: 0.3mm solid #b3261e; border-radius: 1.5mm; padding: 0.8mm 1mm; background: #fbeceb; }}
-.verso .etiquette {{ font-size: 2.1mm; text-transform: uppercase; letter-spacing: 0.3mm; color: #b3261e; font-weight: 700; }}
+  border: 0.3mm solid #c8102e; border-radius: 1.5mm; padding: 0.8mm 1mm; background: #fbeceb; }}
+.verso .etiquette {{ font-size: 2.1mm; text-transform: uppercase; letter-spacing: 0.3mm; color: #c8102e; font-weight: 700; }}
 .verso .valeur {{ font-size: 3.2mm; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }}
 .verso .drapeau {{ width: 4.4mm; height: 3.3mm; object-fit: cover; object-position: left center; margin-right: 1mm; vertical-align: -0.4mm; outline: 0.1mm solid #0003; }}
 .verso .sous .drapeau {{ width: 3.2mm; height: 2.4mm; margin-right: 0.7mm; vertical-align: -0.2mm; }}
@@ -347,7 +383,7 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .verso .sous {{ font-size: 2.4mm; color: #555; line-height: 1.1; }}
 .verso .contexte {{ font-size: 3.1mm; margin-top: 2.5mm; color: #333; line-height: 1.3; flex: 1; overflow: hidden; text-align: left; width: 100%; }}
 .verso .pied {{ width: 100%; display: flex; justify-content: space-between; font-size: 2.3mm; color: #777; gap: 2mm; text-align: left; }}
-.verso .pictos {{ display: flex; gap: 1.2mm; color: #b3261e; align-items: flex-end; }}
+.verso .pictos {{ display: flex; gap: 1.2mm; color: #c8102e; align-items: flex-end; }}
 .verso .picto {{ width: 4.6mm; height: 4.6mm; }}
 .explicite {{ display: inline-block; font-size: 2.2mm; border: 0.2mm solid #111; padding: 0 0.6mm; margin-left: 1mm; vertical-align: middle; }}
 .repere {{ outline: 0.1mm solid #0a0; outline-offset: -{FOND_PERDU}mm; }}
@@ -375,7 +411,7 @@ def html_cartes(places, svgs, reperes=False):
     """Une carte de 94 x 94 mm par page ; l'imposition sur SRA3 est faite ensuite."""
     morceaux = [recto(c, svgs[c["id"]]) if face == "recto" else verso(c) for c, face, *_ in places]
     doc = (f'<!DOCTYPE html><html lang="{LANGUE}"><head><meta charset="utf-8">'
-           f'<title>{T["marque"]}</title><style>{CSS}</style></head>'
+           f'<title>{T["marque"]}</title><style>{CSS}{css_affiche()}</style></head>'
            f'<body>{"".join(morceaux)}</body></html>')
     if reperes:
         doc = doc.replace('class="carte ', 'class="carte repere ')
@@ -383,7 +419,9 @@ def html_cartes(places, svgs, reperes=False):
 
 
 def agrandir(doc, facteur):
-    return re.sub(r"(\d+(?:\.\d+)?)mm", lambda m: f"{float(m.group(1)) * facteur:g}mm", doc)
+    # Les données base64 (polices, drapeaux) sont laissées intactes : elles peuvent contenir « 3mm ».
+    return re.sub(r"(data:[^)\"']*)|(\d+(?:\.\d+)?)mm",
+                  lambda m: m.group(1) or f"{float(m.group(2)) * facteur:g}mm", doc)
 
 
 def imposer(pdf_cartes, places, pdf_sortie):
@@ -408,6 +446,9 @@ def imposer(pdf_cartes, places, pdf_sortie):
     for pl in planches:
         for boite in ("trimbox", "bleedbox", "cropbox"):
             setattr(pl, boite, pl.mediabox)
+        # Sans compression, chaque planche pèse plusieurs dizaines de Mo (trame de points vectorielle).
+        pl.compress_content_streams(level=9)
+    ecrivain.compress_identical_objects()
     with open(pdf_sortie, "wb") as f:
         ecrivain.write(f)
     return nb_planches

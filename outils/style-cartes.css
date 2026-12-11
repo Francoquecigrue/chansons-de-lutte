@@ -1,0 +1,41 @@
+/* Direction graphique « Affiche sérigraphiée » (rouge et noir), ajoutée après le CSS de base de cartes.py.
+   Polices : Anton et Archivo Narrow (SIL OFL 1.1, vendor/polices), intégrées au HTML par cartes.py. */
+body{font-family:'Archivo Narrow','Noto Sans',sans-serif}
+.recto{color:#111;justify-content:center;gap:3mm}
+.recto .marque{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:8.5mm;letter-spacing:.2mm;line-height:.95;text-align:center;background:#c8102e;color:#fff;padding:1.2mm 3mm 1.6mm;transform:rotate(-3deg);box-shadow:1.2mm 1.2mm 0 #111}
+.recto .qr{width:50mm;height:50mm}
+.recto .bas{min-height:0}
+.recto .tardive{border:0;border-radius:0;background:#111;color:#fff;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.3mm;text-transform:uppercase}
+.verso{padding:3mm 4mm 4mm}
+.verso .annee{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:21mm;color:#fff;background:#c8102e;width:calc(100% + 8mm);margin:-3mm -4mm 0;padding:1.5mm 0 1mm;letter-spacing:1mm;line-height:.9}
+.verso .alerte{border:0;background:#111;color:#fff;margin-top:-1.6mm;transform:rotate(-2deg);font-weight:700;text-transform:uppercase;letter-spacing:.2mm}
+.verso .titre{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.2mm;font-size:5.4mm!important;line-height:1.05;margin-top:2.5mm}
+.verso .traduction{color:#111}
+.verso .artistes{font-weight:700;text-transform:uppercase;letter-spacing:.3mm;font-size:3.2mm!important;color:#c8102e}
+.verso .ligne-date{color:#111}
+.verso .bonus{gap:0;margin-top:3mm;border:.6mm solid #111}
+.verso .case-bonus{border:0;border-radius:0;background:#fff;padding:0 1mm 1mm;align-items:flex-start;text-align:left}
+.verso .case-bonus+.case-bonus{border-left:.6mm solid #111}
+.verso .etiquette{background:#111;color:#fff;font-family:Anton,sans-serif;font-weight:400;font-size:2.6mm;letter-spacing:.4mm;padding:.3mm 1.6mm;margin:0 0 .8mm -1mm}
+.verso .etiquette .icone{display:none}
+.verso .valeur{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:4.4mm;text-transform:uppercase;letter-spacing:.2mm}
+.verso .sous{color:#111;text-transform:uppercase;font-weight:700;font-size:2.3mm}
+.verso .drapeau{outline:.2mm solid #111}
+.verso .contexte{color:#111;font-size:3.3mm}
+.verso .pictos{color:#111}
+.verso .pied{color:#111;font-family:Anton,sans-serif;font-size:3mm}
+
+
+
+
+/* fond côté QR : trame de points + flamme, dessinés en vectoriel par fond_qr() dans cartes.py */
+.recto .qr{background:#fff;padding:2mm;position:relative;z-index:1}
+.recto .marque{position:relative;z-index:1}
+
+/* causes : pictogramme + nom de la cause */
+.verso .pied{align-items:flex-end}
+.verso .pictos{flex-wrap:wrap;gap:1mm;max-width:76mm}
+.verso .cause{display:inline-flex;align-items:center;gap:.6mm;white-space:nowrap}
+.verso .cause .picto{width:3.4mm;height:3.4mm}
+.verso .cause{background:#111;color:#fff;font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-size:2.5mm;letter-spacing:.2mm;text-transform:uppercase;padding:.4mm 1.3mm .4mm .9mm}
+.verso .cause .picto{color:#c8102e}
