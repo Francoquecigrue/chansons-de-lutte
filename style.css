@@ -25,7 +25,11 @@ button:disabled { opacity: .45; cursor: default; }
 .verso .titre { font-weight: 700; margin-top: .5rem; overflow-wrap: anywhere; }
 .verso .artistes { font-size: .85rem; color: #333; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .verso .contexte { font-size: .75rem; color: #333; overflow: auto; margin: .4rem 0; }
-.verso .causes { margin-top: auto; font-size: .7rem; color: var(--gris); }
+.verso .causes { margin-top: auto; display: flex; gap: .4rem; justify-content: center; }
+.picto { width: 1.1rem; height: 1.1rem; opacity: .75; }
+.traduction { font-size: .8rem; font-style: italic; color: var(--gris); }
+.deux-dates { font-size: .8rem; color: #333; margin-top: .2rem; }
+.ligne-date strong { color: var(--texte); }
 /* Cases du point bonus (lieu et langue) */
 .bonus { display: flex; gap: .4rem; width: 100%; margin-top: .5rem; text-align: center; }
 .case-bonus { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: .1rem;

@@ -31,12 +31,14 @@ Colonnes :
 
 - `id`, `uri`, `isrc`, `titre_spotify`, `album`, `date_album`, `annee_album`, `explicite`, `duree_s`, `label`, `ligne_source` : issus de l'export Spotify (`ligne_source` = numéro de ligne dans le CSV 2).
 - `titre_carte` : titre imprimé (suffixes « Remastered », « Live »… retirés). Modifiable.
-- `artistes` : séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
+- `titre_traduit` : traduction du titre, imprimée en petit sous le titre original. Vide (ou identique au titre) = rien d'affiché. Propositions à relire.
+- `artistes` : interprètes, séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
+- `auteurs` : auteurs du texte (et de la musique si utile). Affichés seulement pour les versions tardives (voir plus bas). Pré-remplis depuis les histoires pour une quarantaine de chansons, à vérifier.
 - `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
-- `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture, le verso indique « écrite en X · cette version : Y ».
+- `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture (ou si la version est tardive), le verso donne les deux dates : « ✍ Écrite en X · auteurs » puis « 🎙 Interprétée en Y · interprètes » (« Interprétée plus tard » si Y est inconnue). C'est ce qui permet d'inclure des chansons antérieures à l'enregistrement (Ah ! ça ira, 1790).
 - `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Version tardive » apparaît au recto des cartes et pendant l'écoute.
 - Ces trois colonnes ont été **pré-remplies de mémoire** pour 58 et 56 chansons : à vérifier (voir `a_verifier`).
-- `lieu`, `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. Il s'agit du lieu de la lutte évoquée, pas de celui de l'interprète. `lieu` = unité territoriale la plus pertinente quand elle diffère du pays (région, pays disparu, ex. « Catalogne », « Congo belge », « URSS ») ; `pays` = pays **actuel**, imprimé en dessous (vide seulement pour « International » ou « Amérique latine »). Plusieurs causes séparées par `|`. Champ vide = inconnu.
+- `lieu`, `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. Il s'agit du lieu de la lutte évoquée, pas de celui de l'interprète. `lieu` = unité territoriale la plus pertinente quand elle diffère du pays (région, pays disparu, ex. « Catalogne », « Congo belge », « URSS ») ; `pays` = pays **actuel**, imprimé en dessous (vide seulement pour « International » ou « Amérique latine »). Plusieurs causes séparées par `|`. Champ vide = inconnu. Au verso, chaque cause est remplacée par un pictogramme : correspondance dans `outils/causes.json`, fichiers dans `vendor/icones/` (Lucide, licence ISC ; `anarchie.svg` dessiné pour le projet). Une nouvelle cause sans pictogramme n'affiche rien.
 - Drapeaux : `outils/drapeaux.json` associe un nom de pays ou de région à un fichier de `vendor/drapeaux/` (flag-icons, licence MIT). Pour un nouveau pays, ajouter la ligne et copier le SVG depuis le paquet npm `flag-icons` (`flags/4x3/<code>.svg`). Sans correspondance, la carte s'affiche sans drapeau.
 - `contexte` : texte court du verso (environ 200 caractères maximum).
 - `verifie` : mettre `oui` une fois la ligne relue.
@@ -74,7 +76,7 @@ Seules les chansons dont l'année d'écriture est connue sont jouées (58 pour l
 Les contenus sont rédigés en français d'abord. Pour préparer une autre langue :
 
 - les textes fixes des cartes (« Lieu », « Langue », « Version tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
-- ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
+- ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `titre_traduit_en` (traduction anglaise du titre), `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
 - `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf` sans toucher aux fichiers français.
 
 Restent à traduire plus tard : les histoires (`data/histoires.md`) et les pages du site.

@@ -223,10 +223,9 @@ function ficheCarte(c) {
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
   ajout("div", c.annee || "?", "annee");
   if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
-  else if (c.annee_version && c.annee_version !== c.annee) ajout("div", `écrite en ${c.annee} · cette version : ${c.annee_version}`, "version");
-  else if (c.version_tardive) ajout("div", "cette version a été enregistrée bien plus tard", "version");
   ajout("strong", c.titre, "titre-fiche");
-  ajout("div", c.artistes);
+  if (c.titre_traduit) ajout("div", `« ${c.titre_traduit} »`, "traduction");
+  f.append(blocPersonnes(c));
   f.append(blocBonus(c));
   if (c.contexte) ajout("p", c.contexte);
   if (c.histoire && c.histoire.length) {

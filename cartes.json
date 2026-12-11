@@ -3,7 +3,9 @@
   "num": 1,
   "id": "7fSZa5OqnRnhJBdeRZlbjh",
   "titre": "El pueblo unido jamás será vencido",
+  "titre_traduit": "Le peuple uni ne sera jamais vaincu",
   "artistes": "Quilapayún",
+  "auteurs": "Sergio Ortega, Quilapayún",
   "annee": "1973",
   "annee_source": "composition",
   "annee_album": "1990",
@@ -17,6 +19,10 @@
   "causes": [
    "révolution",
    "dictature et répression"
+  ],
+  "icones": [
+   "flame",
+   "lock"
   ],
   "contexte": "Slogan des manifestations de soutien à Salvador Allende, mis en musique trois mois avant le coup d'État de Pinochet. Devenu l'hymne de la résistance chilienne en exil, puis un chant de manif universel.",
   "explicite": false,
@@ -32,7 +38,9 @@
   "num": 2,
   "id": "7DGPR4XzmRCUT62QQB7T21",
   "titre": "La retraite",
+  "titre_traduit": "",
   "artistes": "Les Vulves Assassines",
+  "auteurs": "",
   "annee": "2022",
   "annee_source": "composition",
   "annee_album": "2022",
@@ -45,6 +53,9 @@
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -62,7 +73,9 @@
   "num": 3,
   "id": "4qrmFIRYVgp3GdW4FmkyIp",
   "titre": "L'estaca",
+  "titre_traduit": "Le pieu",
   "artistes": "Lluis Llach",
+  "auteurs": "Lluís Llach",
   "annee": "1968",
   "annee_source": "composition",
   "annee_album": "2007",
@@ -75,6 +88,9 @@
   "langue": "catalan",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "Écrite en catalan sous Franco, qui en réprimait l'usage public. Le pieu auquel tous sont attachés tombera si chacun tire de son côté : une image de l'union contre la dictature.",
   "explicite": false,
@@ -90,7 +106,9 @@
   "num": 4,
   "id": "2XdbtpBw3XiGGkyJGX89WG",
   "titre": "La semaine sanglante",
+  "titre_traduit": "",
   "artistes": "Francesca Solleville",
+  "auteurs": "Jean-Baptiste Clément",
   "annee": "1871",
   "annee_source": "composition",
   "annee_album": "2016",
@@ -103,6 +121,9 @@
   "langue": "français",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -118,7 +139,9 @@
   "num": 5,
   "id": "6R8R2nEtGQiAeAOTZTRwgS",
   "titre": "Table ronde",
+  "titre_traduit": "",
   "artistes": "Grand Kalle Et l'African Jazz",
+  "auteurs": "",
   "annee": "1960",
   "annee_source": "composition",
   "annee_album": "2013",
@@ -131,6 +154,9 @@
   "langue": "lingala",
   "causes": [
    "anticolonialisme"
+  ],
+  "icones": [
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -149,7 +175,9 @@
   "num": 6,
   "id": "78y0EW6Pr5xe0w1cdX7feC",
   "titre": "Ah! Ca ira",
+  "titre_traduit": "",
   "artistes": "Jacques Gautier",
+  "auteurs": "Ladré (attribué)",
   "annee": "1790",
   "annee_source": "composition",
   "annee_album": "2012",
@@ -162,6 +190,9 @@
   "langue": "français",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -177,7 +208,9 @@
   "num": 7,
   "id": "3wktSUAg5CUnGGqgfU40TY",
   "titre": "Les canuts",
+  "titre_traduit": "",
   "artistes": "Yves Montand",
+  "auteurs": "Aristide Bruant",
   "annee": "1894",
   "annee_source": "composition",
   "annee_album": "2016",
@@ -190,6 +223,9 @@
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -205,7 +241,9 @@
   "num": 8,
   "id": "5XlA1ST1Uug5QDWsb9jHlK",
   "titre": "La makhnovstchina",
+  "titre_traduit": "",
   "artistes": "Jacques Marchais, Vanessa Hachloum, Michel Devy",
+  "auteurs": "",
   "annee": "2014",
   "annee_source": "album",
   "annee_album": "2014",
@@ -218,6 +256,9 @@
   "langue": "français",
   "causes": [
    "anarchisme"
+  ],
+  "icones": [
+   "anarchie"
   ],
   "contexte": "",
   "explicite": false,
@@ -235,7 +276,9 @@
   "num": 9,
   "id": "72I4PYnCQqdPnx1YgpBmUS",
   "titre": "Bella Ciao",
+  "titre_traduit": "Au revoir, belle",
   "artistes": "Giovanna Daffini",
+  "auteurs": "traditionnel",
   "annee": "1996",
   "annee_source": "album",
   "annee_album": "1996",
@@ -249,6 +292,10 @@
   "causes": [
    "mouvement ouvrier",
    "antifascisme"
+  ],
+  "icones": [
+   "factory",
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -264,7 +311,9 @@
   "num": 10,
   "id": "49CsG63iEYAQhViMyLfQqC",
   "titre": "Le chant des partisans",
+  "titre_traduit": "",
   "artistes": "Germaine Sablon",
+  "auteurs": "Joseph Kessel, Maurice Druon, Anna Marly",
   "annee": "1943",
   "annee_source": "composition",
   "annee_album": "2005",
@@ -277,6 +326,9 @@
   "langue": "français",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "Écrit à Londres en 1943 par Kessel et Druon pour la France libre. Son air sifflé servait d'indicatif à la BBC ; les paroles étaient parachutées en France occupée.",
   "explicite": false,
@@ -292,7 +344,9 @@
   "num": 11,
   "id": "3uBdKN2jLwvUuXCIiBhqOd",
   "titre": "La Lega",
+  "titre_traduit": "La ligue",
   "artistes": "Canzoniere delle Lame",
+  "auteurs": "traditionnel",
   "annee": "1972",
   "annee_source": "album",
   "annee_album": "1972",
@@ -305,6 +359,9 @@
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -320,7 +377,9 @@
   "num": 12,
   "id": "7FBAbC3MV9vTiz4070Sh10",
   "titre": "Les journées de Mai",
+  "titre_traduit": "",
   "artistes": "Jacques Marchais, Vanessa Hachloum",
+  "auteurs": "",
   "annee": "2014",
   "annee_source": "album",
   "annee_album": "2014",
@@ -334,6 +393,9 @@
   "causes": [
    "révolution"
   ],
+  "icones": [
+   "flame"
+  ],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -345,7 +407,9 @@
   "num": 13,
   "id": "4gzgfMQwr2bTClOSoMTnr4",
   "titre": "No Pasaran",
+  "titre_traduit": "Ils ne passeront pas",
   "artistes": "Rolando Alarcon",
+  "auteurs": "",
   "annee": "1967",
   "annee_source": "album",
   "annee_album": "1967",
@@ -358,6 +422,9 @@
   "langue": "espagnol",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -373,7 +440,9 @@
   "num": 14,
   "id": "1g6deCPEMyapxnFkqBU6lR",
   "titre": "La Libertat (Cançon de nèrvi)",
+  "titre_traduit": "La liberté (chanson de nerfs)",
   "artistes": "Corala Occitania Lodova",
+  "auteurs": "J. Clozel (attribué)",
   "annee": "1892",
   "annee_source": "composition",
   "annee_album": "2021",
@@ -385,6 +454,7 @@
   "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -401,7 +471,9 @@
   "num": 15,
   "id": "2pe2ycdPpE5MWgRp6oiFAl",
   "titre": "Arbetlozer marsh",
+  "titre_traduit": "La marche des chômeurs",
   "artistes": "Bente Kahan",
+  "auteurs": "Mordkhe Gebirtig",
   "annee": "1938",
   "annee_source": "composition",
   "annee_album": "1992",
@@ -414,6 +486,9 @@
   "langue": "yiddish",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -432,7 +507,9 @@
   "num": 16,
   "id": "0OwzvKPNtHGzClvHHhWdTd",
   "titre": "Dire-gelt",
+  "titre_traduit": "L'argent du loyer",
   "artistes": "Bente Kahan",
+  "auteurs": "",
   "annee": "1997",
   "annee_source": "album",
   "annee_album": "1997",
@@ -444,6 +521,7 @@
   "drapeau_pays": "",
   "langue": "yiddish",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -461,7 +539,9 @@
   "num": 17,
   "id": "254yDyF55hkUIkP6HZiMb9",
   "titre": "Prohibido Olvidar",
+  "titre_traduit": "Interdit d'oublier",
   "artistes": "Rubén Blades",
+  "auteurs": "",
   "annee": "1991",
   "annee_source": "composition",
   "annee_album": "1991",
@@ -474,6 +554,9 @@
   "langue": "espagnol",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -489,7 +572,9 @@
   "num": 18,
   "id": "18h1qlsxljVsQSUsuw11k1",
   "titre": "Leve Palestina",
+  "titre_traduit": "Vive la Palestine",
   "artistes": "KOFIA",
+  "auteurs": "",
   "annee": "1978",
   "annee_source": "composition",
   "annee_album": "2023",
@@ -502,6 +587,9 @@
   "langue": "suédois",
   "causes": [
    "libération nationale"
+  ],
+  "icones": [
+   "flag"
   ],
   "contexte": "",
   "explicite": false,
@@ -520,7 +608,9 @@
   "num": 19,
   "id": "7mMC7vXmOB5jkZUUvRigRm",
   "titre": "La Libertat",
+  "titre_traduit": "La liberté",
   "artistes": "Le Chœur du Lamparo",
+  "auteurs": "J. Clozel (attribué)",
   "annee": "1892",
   "annee_source": "composition",
   "annee_album": "2021",
@@ -532,6 +622,7 @@
   "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -548,7 +639,9 @@
   "num": 20,
   "id": "1x8tqApPPOng2peO9ulYuT",
   "titre": "El Paso del Ebro",
+  "titre_traduit": "Le passage de l'Èbre",
   "artistes": "Rosa Zaragoza",
+  "auteurs": "traditionnel",
   "annee": "1938",
   "annee_source": "composition",
   "annee_album": "2000",
@@ -561,6 +654,9 @@
   "langue": "espagnol",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -576,7 +672,9 @@
   "num": 21,
   "id": "2VSK5qzKisNvwnJszk3Ofx",
   "titre": "Das Einheitsfrontlied",
+  "titre_traduit": "Le chant du front unique",
   "artistes": "Hanns Eisler, Ernst Busch, Grigori Schneerson",
+  "auteurs": "Bertolt Brecht, Hanns Eisler",
   "annee": "1934",
   "annee_source": "composition",
   "annee_album": "2010",
@@ -590,6 +688,10 @@
   "causes": [
    "mouvement ouvrier",
    "antifascisme"
+  ],
+  "icones": [
+   "factory",
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -605,7 +707,9 @@
   "num": 22,
   "id": "0A6nzrnr0lUreHRTx3fRru",
   "titre": "Hasta Siempre",
+  "titre_traduit": "Pour toujours",
   "artistes": "Carlos Puebla Y Los Tradicionales",
+  "auteurs": "",
   "annee": "1965",
   "annee_source": "composition",
   "annee_album": "1994",
@@ -618,6 +722,9 @@
   "langue": "espagnol",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -633,7 +740,9 @@
   "num": 23,
   "id": "2erv2e2OOASfQCLHRDGQvP",
   "titre": "La marseillaise de la commune",
+  "titre_traduit": "",
   "artistes": "Pauline Floury, Séverin Valière",
+  "auteurs": "anonyme",
   "annee": "1871",
   "annee_source": "composition",
   "annee_album": "2020",
@@ -646,6 +755,9 @@
   "langue": "français",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -661,7 +773,9 @@
   "num": 24,
   "id": "2lHLYMhOxBJpaKwNzyDOe1",
   "titre": "Bella ciao",
+  "titre_traduit": "Au revoir, belle",
   "artistes": "Crivelli",
+  "auteurs": "",
   "annee": "1970",
   "annee_source": "album",
   "annee_album": "1970",
@@ -674,6 +788,9 @@
   "langue": "italien",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -689,7 +806,9 @@
   "num": 25,
   "id": "3mrD89s4Ua9IS3Aw5kxMU7",
   "titre": "Miss Maggie",
+  "titre_traduit": "",
   "artistes": "Renaud",
+  "auteurs": "",
   "annee": "1985",
   "annee_source": "composition",
   "annee_album": "2010",
@@ -701,6 +820,7 @@
   "drapeau_pays": "fr",
   "langue": "français",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -715,7 +835,9 @@
   "num": 26,
   "id": "3QIwQYHBVWXSBFJIuCbSCj",
   "titre": "Porcherie",
+  "titre_traduit": "",
   "artistes": "Bérurier Noir",
+  "auteurs": "",
   "annee": "1985",
   "annee_source": "composition",
   "annee_album": "1985",
@@ -728,6 +850,9 @@
   "langue": "français",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -743,7 +868,9 @@
   "num": 27,
   "id": "49cfQW8wnSTOeNuPZsmqXf",
   "titre": "Independance Cha-Cha",
+  "titre_traduit": "",
   "artistes": "Grand Kalle Et l'African Jazz",
+  "auteurs": "",
   "annee": "1960",
   "annee_source": "composition",
   "annee_album": "2013",
@@ -756,6 +883,9 @@
   "langue": "lingala, français",
   "causes": [
    "anticolonialisme"
+  ],
+  "icones": [
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -771,7 +901,9 @@
   "num": 28,
   "id": "4WLTwrvhyLxX8Y9Pvoj20s",
   "titre": "Die Moorsoldaten",
+  "titre_traduit": "Le chant des marais",
   "artistes": "Erich-Weinert-Ensemble",
+  "auteurs": "",
   "annee": "2017",
   "annee_source": "album",
   "annee_album": "2017",
@@ -784,6 +916,9 @@
   "langue": "allemand",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -799,7 +934,9 @@
   "num": 29,
   "id": "3HjvhL3o0RQoI6oyFhda3j",
   "titre": "Debout les femmes",
+  "titre_traduit": "",
   "artistes": "39 Femmes",
+  "auteurs": "collectif du MLF",
   "annee": "1971",
   "annee_source": "composition",
   "annee_album": "2018",
@@ -812,6 +949,9 @@
   "langue": "français",
   "causes": [
    "féminisme"
+  ],
+  "icones": [
+   "venus"
   ],
   "contexte": "",
   "explicite": false,
@@ -830,7 +970,9 @@
   "num": 30,
   "id": "0TZsy6XheL9cSxuX7yYqCO",
   "titre": "Which Side are You On?",
+  "titre_traduit": "De quel côté êtes-vous ?",
   "artistes": "Pete Seeger",
+  "auteurs": "Florence Reece",
   "annee": "1931",
   "annee_source": "composition",
   "annee_album": "1998",
@@ -843,6 +985,9 @@
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "Écrite par Florence Reece, femme d'un mineur syndiqué, pendant la grève sanglante du comté de Harlan (Kentucky). Devenue la chanson syndicale américaine par excellence.",
   "explicite": false,
@@ -858,7 +1003,9 @@
   "num": 31,
   "id": "649Zk1kqe5TpkMYSCr0sI6",
   "titre": "Tear The Fascists Down",
+  "titre_traduit": "Abattez les fascistes",
   "artistes": "Woody Guthrie",
+  "auteurs": "",
   "annee": "2009",
   "annee_source": "album",
   "annee_album": "2009",
@@ -871,6 +1018,9 @@
   "langue": "anglais",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -885,7 +1035,9 @@
   "num": 32,
   "id": "1CTex49P0iWwzUGsMNjgaV",
   "titre": "Strange Fruit",
+  "titre_traduit": "Étrange fruit",
   "artistes": "Billie Holiday",
+  "auteurs": "",
   "annee": "1937",
   "annee_source": "composition",
   "annee_album": "1957",
@@ -898,6 +1050,9 @@
   "langue": "anglais",
   "causes": [
    "antiracisme"
+  ],
+  "icones": [
+   "users"
   ],
   "contexte": "",
   "explicite": false,
@@ -913,7 +1068,9 @@
   "num": 33,
   "id": "5R2hZPXRuw06PUltadE4Ub",
   "titre": "Le déserteur",
+  "titre_traduit": "",
   "artistes": "Boris Vian",
+  "auteurs": "Boris Vian",
   "annee": "1954",
   "annee_source": "composition",
   "annee_album": "1997",
@@ -926,6 +1083,9 @@
   "langue": "français",
   "causes": [
    "antimilitarisme"
+  ],
+  "icones": [
+   "bird"
   ],
   "contexte": "",
   "explicite": false,
@@ -941,7 +1101,9 @@
   "num": 34,
   "id": "3vznV0MslxjK9gA0yUgqrm",
   "titre": "De Cuba traigo un cantar",
+  "titre_traduit": "De Cuba j'apporte un chant",
   "artistes": "Carlos Puebla Y Sus Tradicionales",
+  "auteurs": "",
   "annee": "1965",
   "annee_source": "album",
   "annee_album": "1965",
@@ -954,6 +1116,9 @@
   "langue": "espagnol",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -969,7 +1134,9 @@
   "num": 35,
   "id": "5EJjXLsPeogH6qMBxHr0x7",
   "titre": "Les Canuts",
+  "titre_traduit": "",
   "artistes": "Aristide Bruant",
+  "auteurs": "",
   "annee": "1894",
   "annee_source": "composition",
   "annee_album": "1981",
@@ -982,6 +1149,9 @@
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -997,7 +1167,9 @@
   "num": 36,
   "id": "7hxxWP5ubdnIzsIEScPvr2",
   "titre": "A la Huelga",
+  "titre_traduit": "À la grève",
   "artistes": "Rolando Alarcon",
+  "auteurs": "",
   "annee": "1967",
   "annee_source": "album",
   "annee_album": "1967",
@@ -1011,6 +1183,10 @@
   "causes": [
    "mouvement ouvrier",
    "dictature et répression"
+  ],
+  "icones": [
+   "factory",
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -1029,7 +1205,9 @@
   "num": 37,
   "id": "6SsKFQZmAsCVkAdfxmYR2T",
   "titre": "El Quinto Regimiento",
+  "titre_traduit": "Le Cinquième régiment",
   "artistes": "Pi de la Serra, Carme Canela",
+  "auteurs": "traditionnel",
   "annee": "1936",
   "annee_source": "composition",
   "annee_album": "1997",
@@ -1042,6 +1220,9 @@
   "langue": "espagnol",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -1057,7 +1238,9 @@
   "num": 38,
   "id": "7MqEJ4W7SnlIXFx6JhFfFX",
   "titre": "Ay Carmela",
+  "titre_traduit": "",
   "artistes": "Coro Popular Jabalón",
+  "auteurs": "",
   "annee": "1977",
   "annee_source": "album",
   "annee_album": "1977",
@@ -1070,6 +1253,9 @@
   "langue": "espagnol",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -1085,7 +1271,9 @@
   "num": 39,
   "id": "04f9gX1GwN02SpvYeSks9j",
   "titre": "Arroja la Bomba",
+  "titre_traduit": "Lance la bombe",
   "artistes": "Frente Popular",
+  "auteurs": "",
   "annee": "1936",
   "annee_source": "album",
   "annee_album": "1936",
@@ -1098,6 +1286,9 @@
   "langue": "espagnol",
   "causes": [
    "anarchisme"
+  ],
+  "icones": [
+   "anarchie"
   ],
   "contexte": "",
   "explicite": false,
@@ -1113,7 +1304,9 @@
   "num": 40,
   "id": "5w3AsUEGoaCuBhDp14umuy",
   "titre": "Canción Sin Miedo",
+  "titre_traduit": "Chanson sans peur",
   "artistes": "Vivir Quintana, Mon Laferte",
+  "auteurs": "",
   "annee": "2020",
   "annee_source": "composition",
   "annee_album": "2020",
@@ -1126,6 +1319,9 @@
   "langue": "espagnol",
   "causes": [
    "féminisme"
+  ],
+  "icones": [
+   "venus"
   ],
   "contexte": "",
   "explicite": false,
@@ -1141,7 +1337,9 @@
   "num": 41,
   "id": "1zBpuHWodpDufPON9nnxLY",
   "titre": "Bread and Roses",
+  "titre_traduit": "Du pain et des roses",
   "artistes": "Judy Collins",
+  "auteurs": "James Oppenheim",
   "annee": "1911",
   "annee_source": "composition",
   "annee_album": "1976",
@@ -1155,6 +1353,10 @@
   "causes": [
    "mouvement ouvrier",
    "féminisme"
+  ],
+  "icones": [
+   "factory",
+   "venus"
   ],
   "contexte": "",
   "explicite": false,
@@ -1170,7 +1372,9 @@
   "num": 42,
   "id": "7MK5PBuGOKdlCPVHONHtcQ",
   "titre": "Soritis Petroulas",
+  "titre_traduit": "",
   "artistes": "Mikis Theodorakis",
+  "auteurs": "",
   "annee": "1965",
   "annee_source": "composition",
   "annee_album": "1971",
@@ -1183,6 +1387,9 @@
   "langue": "grec",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -1201,7 +1408,9 @@
   "num": 43,
   "id": "3L1bnhUradYVpa6jSzwbOd",
   "titre": "L'appel du komintern",
+  "titre_traduit": "",
   "artistes": "Revolutionary Protest Choir",
+  "auteurs": "",
   "annee": "1926",
   "annee_source": "composition",
   "annee_album": "2012",
@@ -1214,6 +1423,9 @@
   "langue": "français",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -1232,7 +1444,9 @@
   "num": 44,
   "id": "5kn0LKQhQVtyMzQN6vh6MZ",
   "titre": "Santa Bárbara Bendita",
+  "titre_traduit": "Sainte Barbe bénie",
   "artistes": "Coral San Martin De Sotronio",
+  "auteurs": "",
   "annee": "2016",
   "annee_source": "album",
   "annee_album": "2016",
@@ -1245,6 +1459,9 @@
   "langue": "espagnol",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -1260,7 +1477,9 @@
   "num": 45,
   "id": "38a5MkKOALxgDWJHxqlWnj",
   "titre": "Asma Asmaton",
+  "titre_traduit": "",
   "artistes": "Maria Farantouri",
+  "auteurs": "",
   "annee": "1965",
   "annee_source": "composition",
   "annee_album": "2004",
@@ -1273,6 +1492,9 @@
   "langue": "grec",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -1288,7 +1510,9 @@
   "num": 46,
   "id": "1bIupoWqwPhmPbXekHD5QR",
   "titre": "Les corons",
+  "titre_traduit": "",
   "artistes": "Pierre Bachelet",
+  "auteurs": "",
   "annee": "1982",
   "annee_source": "composition",
   "annee_album": "1982",
@@ -1301,6 +1525,9 @@
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -1316,7 +1543,9 @@
   "num": 47,
   "id": "4eGkvQWYpLwxL9H7Va13x7",
   "titre": "L'affiche rouge",
+  "titre_traduit": "",
   "artistes": "Feu! Chatterton",
+  "auteurs": "Louis Aragon",
   "annee": "1955",
   "annee_source": "composition",
   "annee_album": "2024",
@@ -1329,6 +1558,9 @@
   "langue": "français",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -1344,7 +1576,9 @@
   "num": 48,
   "id": "6qa36OkEeQqGaWlOcpjlGD",
   "titre": "Sunday Bloody Sunday",
+  "titre_traduit": "Dimanche sanglant",
   "artistes": "U2",
+  "auteurs": "",
   "annee": "1983",
   "annee_source": "composition",
   "annee_album": "2006",
@@ -1357,6 +1591,9 @@
   "langue": "anglais",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -1372,7 +1609,9 @@
   "num": 49,
   "id": "0dOg1ySSI7NkpAe89Zo0b9",
   "titre": "Born in the U.S.A.",
+  "titre_traduit": "Né aux États-Unis",
   "artistes": "Bruce Springsteen",
+  "auteurs": "",
   "annee": "1982",
   "annee_source": "composition",
   "annee_album": "1984",
@@ -1385,6 +1624,9 @@
   "langue": "anglais",
   "causes": [
    "antimilitarisme"
+  ],
+  "icones": [
+   "bird"
   ],
   "contexte": "",
   "explicite": false,
@@ -1403,7 +1645,9 @@
   "num": 50,
   "id": "7EZC6E7UjZe63f1jRmkWxt",
   "titre": "Zombie",
+  "titre_traduit": "",
   "artistes": "The Cranberries",
+  "auteurs": "Dolores O'Riordan",
   "annee": "1993",
   "annee_source": "composition",
   "annee_album": "1994",
@@ -1416,6 +1660,9 @@
   "langue": "anglais",
   "causes": [
    "antimilitarisme"
+  ],
+  "icones": [
+   "bird"
   ],
   "contexte": "",
   "explicite": false,
@@ -1431,7 +1678,9 @@
   "num": 51,
   "id": "4L0SHfsanAO7M3WeOYZlka",
   "titre": "Bandiera Rossa",
+  "titre_traduit": "Drapeau rouge",
   "artistes": "Motivés",
+  "auteurs": "Carlo Tuzzi (attribué)",
   "annee": "1908",
   "annee_source": "composition",
   "annee_album": "2017",
@@ -1444,6 +1693,9 @@
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -1459,7 +1711,9 @@
   "num": 52,
   "id": "61Tfx6zfjRe7XqJSFrXBR3",
   "titre": "The Foggy Dew (with Sinéad O'Connor)",
+  "titre_traduit": "La rosée brumeuse",
   "artistes": "The Chieftains, Sinéad O'Connor",
+  "auteurs": "Charles O'Neill",
   "annee": "1919",
   "annee_source": "composition",
   "annee_album": "2006",
@@ -1472,6 +1726,9 @@
   "langue": "anglais",
   "causes": [
    "libération nationale"
+  ],
+  "icones": [
+   "flag"
   ],
   "contexte": "",
   "explicite": false,
@@ -1487,7 +1744,9 @@
   "num": 53,
   "id": "1uJw3GDkiUsRXMk2TiYO32",
   "titre": "Venceremos",
+  "titre_traduit": "Nous vaincrons",
   "artistes": "Quilapayún",
+  "auteurs": "",
   "annee": "1970",
   "annee_source": "composition",
   "annee_album": "1990",
@@ -1500,6 +1759,9 @@
   "langue": "espagnol",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -1515,7 +1777,9 @@
   "num": 54,
   "id": "1qJ2FWK2nJMKKE0abGuo2A",
   "titre": "Arizona (shoot)",
+  "titre_traduit": "",
   "artistes": "Tmoin, Achille",
+  "auteurs": "",
   "annee": "2025",
   "annee_source": "composition",
   "annee_album": "2025",
@@ -1527,6 +1791,7 @@
   "drapeau_pays": "",
   "langue": "",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": true,
   "histoire": [],
@@ -1538,7 +1803,9 @@
   "num": 55,
   "id": "2dOMGYKzJpnlFJRSa8dvwL",
   "titre": "Grândola, Vila Morena",
+  "titre_traduit": "Grândola, ville brune",
   "artistes": "José Afonso",
+  "auteurs": "José Afonso",
   "annee": "1964",
   "annee_source": "composition",
   "annee_album": "1971",
@@ -1551,6 +1818,9 @@
   "langue": "portugais",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -1569,7 +1839,9 @@
   "num": 56,
   "id": "25u53mEJMoUkHcBWYavOVT",
   "titre": "Asimbonanga (Mandela)",
+  "titre_traduit": "Nous l'avons vu (Mandela)",
   "artistes": "Johnny Clegg, Savuka",
+  "auteurs": "",
   "annee": "1987",
   "annee_source": "composition",
   "annee_album": "1987",
@@ -1582,6 +1854,9 @@
   "langue": "anglais, zoulou",
   "causes": [
    "antiracisme"
+  ],
+  "icones": [
+   "users"
   ],
   "contexte": "",
   "explicite": false,
@@ -1597,7 +1872,9 @@
   "num": 57,
   "id": "09laSLQxhzSksqWaYmY53j",
   "titre": "The Wearing of the Green",
+  "titre_traduit": "Porter le vert",
   "artistes": "The Wolfe Tones",
+  "auteurs": "traditionnel",
   "annee": "2008",
   "annee_source": "album",
   "annee_album": "2008",
@@ -1610,6 +1887,9 @@
   "langue": "anglais",
   "causes": [
    "libération nationale"
+  ],
+  "icones": [
+   "flag"
   ],
   "contexte": "",
   "explicite": false,
@@ -1625,7 +1905,9 @@
   "num": 58,
   "id": "2UevfJmTi7FodUAWprhuvU",
   "titre": "Tanbou Lou",
+  "titre_traduit": "",
   "artistes": "The Souljazz Orchestra",
+  "auteurs": "",
   "annee": "2012",
   "annee_source": "album",
   "annee_album": "2012",
@@ -1637,6 +1919,7 @@
   "drapeau_pays": "",
   "langue": "",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -1648,7 +1931,9 @@
   "num": 59,
   "id": "3mH0Lmh3xjk16INiPISHq7",
   "titre": "A Luta Continua",
+  "titre_traduit": "La lutte continue",
   "artistes": "Miriam Makeba",
+  "auteurs": "",
   "annee": "1975",
   "annee_source": "composition",
   "annee_album": "2012",
@@ -1661,6 +1946,9 @@
   "langue": "",
   "causes": [
    "anticolonialisme"
+  ],
+  "icones": [
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -1679,7 +1967,9 @@
   "num": 60,
   "id": "3RZoPvPHZsPTTc94DfWSCL",
   "titre": "Zombie",
+  "titre_traduit": "",
   "artistes": "Fela Kuti",
+  "auteurs": "",
   "annee": "1976",
   "annee_source": "composition",
   "annee_album": "1976",
@@ -1692,6 +1982,9 @@
   "langue": "anglais (pidgin)",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -1707,7 +2000,9 @@
   "num": 61,
   "id": "7bqXRQ1XT2uAECGKcyvRza",
   "titre": "Liberez-L_Algerie",
+  "titre_traduit": "",
   "artistes": "Ghiles Zikioue",
+  "auteurs": "",
   "annee": "2015",
   "annee_source": "album",
   "annee_album": "2015",
@@ -1719,6 +2014,7 @@
   "drapeau_pays": "dz",
   "langue": "",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -1730,7 +2026,9 @@
   "num": 62,
   "id": "0UO6j3Nyor7zuJdB3ldNxQ",
   "titre": "A Piece of Ground",
+  "titre_traduit": "Un bout de terrain",
   "artistes": "Miriam Makeba",
+  "auteurs": "",
   "annee": "1962",
   "annee_source": "composition",
   "annee_album": "2017",
@@ -1743,6 +2041,9 @@
   "langue": "anglais",
   "causes": [
    "anticolonialisme"
+  ],
+  "icones": [
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -1761,7 +2062,9 @@
   "num": 63,
   "id": "09UDbTUZPXK8mYZZpKhFJ9",
   "titre": "سرود آزادی",
+  "titre_traduit": "L'hymne de la liberté",
   "artistes": "Ethnic Musicians",
+  "auteurs": "",
   "annee": "2022",
   "annee_source": "album",
   "annee_album": "2022",
@@ -1773,6 +2076,7 @@
   "drapeau_pays": "ir",
   "langue": "persan",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -1788,7 +2092,9 @@
   "num": 64,
   "id": "7xzMrUmlooPa1Fmp88hlYc",
   "titre": "Sodade",
+  "titre_traduit": "Nostalgie",
   "artistes": "Cesária Evora",
+  "auteurs": "",
   "annee": "1992",
   "annee_source": "album",
   "annee_album": "1992",
@@ -1801,6 +2107,9 @@
   "langue": "créole capverdien",
   "causes": [
    "exil"
+  ],
+  "icones": [
+   "luggage"
   ],
   "contexte": "",
   "explicite": false,
@@ -1819,7 +2128,9 @@
   "num": 65,
   "id": "4BY0xCh2pnrudpZDB7SboM",
   "titre": "11'30 contre les lois racistes",
+  "titre_traduit": "",
   "artistes": "Akhenaton, Freeman, Mystik, Assassin, AZE, Djoloff, Fabe, Kabal, Ménélik, Passi, Stomy Bugsy, Rootsneg, Sléo, Soldafadas, Yazid, Arco, Jean-François Richet, White & Spirit, Radikalkicker",
+  "auteurs": "",
   "annee": "1997",
   "annee_source": "composition",
   "annee_album": "1997",
@@ -1832,6 +2143,9 @@
   "langue": "français",
   "causes": [
    "antiracisme"
+  ],
+  "icones": [
+   "users"
   ],
   "contexte": "",
   "explicite": false,
@@ -1847,7 +2161,9 @@
   "num": 66,
   "id": "5uuvRfL6yhUu6EwAyujRGY",
   "titre": "Nicaraguita",
+  "titre_traduit": "Mon petit Nicaragua",
   "artistes": "Motivés",
+  "auteurs": "",
   "annee": "1997",
   "annee_source": "album",
   "annee_album": "1997",
@@ -1860,6 +2176,9 @@
   "langue": "espagnol",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -1875,7 +2194,9 @@
   "num": 67,
   "id": "4auo7q2xmMj5q0t56q8ImW",
   "titre": "En la plaza de mi pueblo",
+  "titre_traduit": "Sur la place de mon village",
   "artistes": "Coro Popular Jabalón",
+  "auteurs": "",
   "annee": "1977",
   "annee_source": "album",
   "annee_album": "1977",
@@ -1888,6 +2209,9 @@
   "langue": "espagnol",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -1903,7 +2227,9 @@
   "num": 68,
   "id": "3Z2tPWiNiIpg8UMMoowHIk",
   "titre": "We Are The World",
+  "titre_traduit": "Nous sommes le monde",
   "artistes": "U.S.A. For Africa",
+  "auteurs": "",
   "annee": "1985",
   "annee_source": "composition",
   "annee_album": "1985",
@@ -1916,6 +2242,9 @@
   "langue": "anglais",
   "causes": [
    "solidarité"
+  ],
+  "icones": [
+   "handshake"
   ],
   "contexte": "",
   "explicite": false,
@@ -1931,7 +2260,9 @@
   "num": 69,
   "id": "1Ou4ok09iAKdlog6tX27d0",
   "titre": "La Varsovienne",
+  "titre_traduit": "",
   "artistes": "Bandiera Rossa",
+  "auteurs": "Wacław Święcicki",
   "annee": "1879",
   "annee_source": "composition",
   "annee_album": "1974",
@@ -1944,6 +2275,9 @@
   "langue": "",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -1959,7 +2293,9 @@
   "num": 70,
   "id": "05VQCQ0wA5hJBlYao2FoAa",
   "titre": "La Libertat",
+  "titre_traduit": "La liberté",
   "artistes": "Lo Cor de la Plana",
+  "auteurs": "J. Clozel (attribué)",
   "annee": "1892",
   "annee_source": "composition",
   "annee_album": "2012",
@@ -1971,6 +2307,7 @@
   "drapeau_pays": "fr",
   "langue": "occitan",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -1987,7 +2324,9 @@
   "num": 71,
   "id": "4Dgus4Z1Dtbkv3BOnuwFf5",
   "titre": "This Is Not a Song, It's an Outburst: Or, the Establishment Blues",
+  "titre_traduit": "Ceci n'est pas une chanson, c'est un coup de gueule : le blues de l'establishment",
   "artistes": "Rodríguez",
+  "auteurs": "",
   "annee": "1970",
   "annee_source": "composition",
   "annee_album": "1970",
@@ -1999,6 +2338,7 @@
   "drapeau_pays": "us",
   "langue": "anglais",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -2013,7 +2353,9 @@
   "num": 72,
   "id": "2WfXI9I4MgPmJXQpH6G3X0",
   "titre": "Adékalom",
+  "titre_traduit": "",
   "artistes": "Danyèl Waro",
+  "auteurs": "",
   "annee": "2011",
   "annee_source": "album",
   "annee_album": "2011",
@@ -2025,6 +2367,7 @@
   "drapeau_pays": "fr",
   "langue": "créole réunionnais",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -2036,7 +2379,9 @@
   "num": 73,
   "id": "52CeRs25zJwj0kDUxGibym",
   "titre": "A Desalambrar",
+  "titre_traduit": "Désenclôturer",
   "artistes": "Victor Jara",
+  "auteurs": "Daniel Viglietti",
   "annee": "1968",
   "annee_source": "composition",
   "annee_album": "1969",
@@ -2049,6 +2394,9 @@
   "langue": "espagnol",
   "causes": [
    "monde paysan"
+  ],
+  "icones": [
+   "wheat"
   ],
   "contexte": "",
   "explicite": false,
@@ -2064,7 +2412,9 @@
   "num": 74,
   "id": "20EBvmb6LRpOqjcoTdkeME",
   "titre": "A Las Barricadas",
+  "titre_traduit": "Aux barricades",
   "artistes": "Banda Republicana",
+  "auteurs": "",
   "annee": "2021",
   "annee_source": "album",
   "annee_album": "2021",
@@ -2077,6 +2427,9 @@
   "langue": "espagnol",
   "causes": [
    "anarchisme"
+  ],
+  "icones": [
+   "anarchie"
   ],
   "contexte": "",
   "explicite": false,
@@ -2092,7 +2445,9 @@
   "num": 75,
   "id": "6IJIKoKYv71iF16hUiCg8i",
   "titre": "Cinturini",
+  "titre_traduit": "",
   "artistes": "Lucilla Galeazzi",
+  "auteurs": "",
   "annee": "2001",
   "annee_source": "album",
   "annee_album": "2001",
@@ -2105,6 +2460,9 @@
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -2122,7 +2480,9 @@
   "num": 76,
   "id": "5IhvrGqi5fRkBKprD3mijC",
   "titre": "El Payandé",
+  "titre_traduit": "",
   "artistes": "Lucha Reyes",
+  "auteurs": "",
   "annee": "1997",
   "annee_source": "album",
   "annee_album": "1997",
@@ -2134,6 +2494,7 @@
   "drapeau_pays": "pe",
   "langue": "espagnol",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -2145,7 +2506,9 @@
   "num": 77,
   "id": "4LTNAjsm2FA8BkvmELvDvt",
   "titre": "Kan Ar Kann",
+  "titre_traduit": "",
   "artistes": "Tri Yann",
+  "auteurs": "",
   "annee": "2007",
   "annee_source": "album",
   "annee_album": "2007",
@@ -2157,6 +2520,7 @@
   "drapeau_pays": "fr",
   "langue": "breton",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -2168,7 +2532,9 @@
   "num": 78,
   "id": "52V0laIHD3rvFZrwqDPHFe",
   "titre": "Shosholoza",
+  "titre_traduit": "",
   "artistes": "\"Ipi Ntombi\" 1975 Original Cast",
+  "auteurs": "",
   "annee": "1975",
   "annee_source": "album",
   "annee_album": "1975",
@@ -2181,6 +2547,9 @@
   "langue": "zoulou",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -2196,7 +2565,9 @@
   "num": 79,
   "id": "0HhkteYzGJyCB6FZC80abL",
   "titre": "Sin pan",
+  "titre_traduit": "Sans pain",
   "artistes": "Coro Popular Jabalón",
+  "auteurs": "",
   "annee": "2016",
   "annee_source": "album",
   "annee_album": "2016",
@@ -2209,6 +2580,9 @@
   "langue": "espagnol",
   "causes": [
    "antifascisme"
+  ],
+  "icones": [
+   "shield-ban"
   ],
   "contexte": "",
   "explicite": false,
@@ -2225,7 +2599,9 @@
   "num": 80,
   "id": "4kuVdlsLbfQyfn71k9umvI",
   "titre": "Casca l'uliva",
+  "titre_traduit": "Gaule l'olive",
   "artistes": "Serena Rispoli, Debora Di Gilio",
+  "auteurs": "",
   "annee": "2025",
   "annee_source": "album",
   "annee_album": "2025",
@@ -2237,6 +2613,7 @@
   "drapeau_pays": "it",
   "langue": "italien",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -2248,7 +2625,9 @@
   "num": 81,
   "id": "4dHzBEg7c46vcm5R6ZxJla",
   "titre": "Die Gedanken Sind Frei",
+  "titre_traduit": "Les pensées sont libres",
   "artistes": "Pete Seeger",
+  "auteurs": "traditionnel",
   "annee": "1966",
   "annee_source": "album",
   "annee_album": "1966",
@@ -2261,6 +2640,9 @@
   "langue": "allemand",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -2276,7 +2658,9 @@
   "num": 82,
   "id": "3PfqCDBnk0uqgMnX0FubQB",
   "titre": "Dissan Na M'bera",
+  "titre_traduit": "",
   "artistes": "Super Mama Djombo",
+  "auteurs": "",
   "annee": "2012",
   "annee_source": "album",
   "annee_album": "2012",
@@ -2288,6 +2672,7 @@
   "drapeau_pays": "gw",
   "langue": "créole bissau-guinéen",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -2305,7 +2690,9 @@
   "num": 83,
   "id": "5L9MdJjYonYyktDQk2Ei6b",
   "titre": "Mona Ki Ngi Xica",
+  "titre_traduit": "",
   "artistes": "Bonga",
+  "auteurs": "",
   "annee": "1972",
   "annee_source": "composition",
   "annee_album": "2013",
@@ -2318,6 +2705,9 @@
   "langue": "kimbundu",
   "causes": [
    "anticolonialisme"
+  ],
+  "icones": [
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -2333,7 +2723,9 @@
   "num": 84,
   "id": "4dlOK5lQLMTS66QEGZKsRc",
   "titre": "TERITORYO",
+  "titre_traduit": "Territoire",
   "artistes": "Morobeats, The Flackos, JMara, Dj Medmessiah, Naus ng morobeats, Prophecee, H20 Klann ng morobeats",
+  "auteurs": "",
   "annee": "2024",
   "annee_source": "composition",
   "annee_album": "2024",
@@ -2345,6 +2737,7 @@
   "drapeau_pays": "ph",
   "langue": "tagalog",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -2362,7 +2755,9 @@
   "num": 85,
   "id": "2ZA0kk67dKL8E5UjEbA2rD",
   "titre": "Apesar de Você",
+  "titre_traduit": "Malgré toi",
   "artistes": "Chico Buarque",
+  "auteurs": "",
   "annee": "1970",
   "annee_source": "composition",
   "annee_album": "2014",
@@ -2375,6 +2770,9 @@
   "langue": "portugais",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -2390,7 +2788,9 @@
   "num": 86,
   "id": "6mrwHoafWEfB7iJYnNIGMn",
   "titre": "Электричка",
+  "titre_traduit": "Le train de banlieue",
   "artistes": "Kino",
+  "auteurs": "Viktor Tsoï",
   "annee": "1982",
   "annee_source": "composition",
   "annee_album": "1989",
@@ -2402,6 +2802,7 @@
   "drapeau_pays": "ru",
   "langue": "russe",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [
@@ -2416,7 +2817,9 @@
   "num": 87,
   "id": "0huTXMuytB0jdah8wapKE7",
   "titre": "Treaty",
+  "titre_traduit": "Traité",
   "artistes": "Yothu Yindi",
+  "auteurs": "",
   "annee": "1991",
   "annee_source": "composition",
   "annee_album": "1991",
@@ -2429,6 +2832,9 @@
   "langue": "anglais, yolŋu matha",
   "causes": [
    "peuples autochtones"
+  ],
+  "icones": [
+   "feather"
   ],
   "contexte": "",
   "explicite": false,
@@ -2444,7 +2850,9 @@
   "num": 88,
   "id": "7Hgn9jJrVR340hgROuUp68",
   "titre": "Guevara Mate",
+  "titre_traduit": "",
   "artistes": "Nūn",
+  "auteurs": "",
   "annee": "2026",
   "annee_source": "composition",
   "annee_album": "2026",
@@ -2456,6 +2864,7 @@
   "drapeau_pays": "",
   "langue": "",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": true,
   "histoire": [],
@@ -2467,7 +2876,9 @@
   "num": 89,
   "id": "4aDCdCD9rfUoQ6FlWCF6nd",
   "titre": "임을 위한 행진곡",
+  "titre_traduit": "Marche pour le bien-aimé",
   "artistes": "노래를 찾는 사람들",
+  "auteurs": "Hwang Sok-yong, Kim Jong-ryul",
   "annee": "1982",
   "annee_source": "composition",
   "annee_album": "1991",
@@ -2480,6 +2891,9 @@
   "langue": "coréen",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,
@@ -2498,7 +2912,9 @@
   "num": 90,
   "id": "2xYUmiqMOw2deOABJ1f67h",
   "titre": "Slavery Days",
+  "titre_traduit": "Le temps de l'esclavage",
   "artistes": "Burning Spear",
+  "auteurs": "",
   "annee": "1975",
   "annee_source": "composition",
   "annee_album": "1975",
@@ -2511,6 +2927,9 @@
   "langue": "anglais",
   "causes": [
    "antiracisme"
+  ],
+  "icones": [
+   "users"
   ],
   "contexte": "",
   "explicite": false,
@@ -2526,7 +2945,9 @@
   "num": 91,
   "id": "33CTv3UT9kRPUrYBVJGCyk",
   "titre": "Ey Reqîb",
+  "titre_traduit": "Ô ennemi",
   "artistes": "Sivan Perwer",
+  "auteurs": "Dildar",
   "annee": "1938",
   "annee_source": "composition",
   "annee_album": "2012",
@@ -2539,6 +2960,9 @@
   "langue": "kurde",
   "causes": [
    "libération nationale"
+  ],
+  "icones": [
+   "flag"
   ],
   "contexte": "",
   "explicite": false,
@@ -2557,7 +2981,9 @@
   "num": 92,
   "id": "5QOLYYcJHuMBUNHjpshCxV",
   "titre": "Bandera",
+  "titre_traduit": "Drapeau",
   "artistes": "Canta U Populu Corsu",
+  "auteurs": "",
   "annee": "2015",
   "annee_source": "album",
   "annee_album": "2015",
@@ -2570,6 +2996,9 @@
   "langue": "corse",
   "causes": [
    "langues et peuples minorisés"
+  ],
+  "icones": [
+   "languages"
   ],
   "contexte": "",
   "explicite": false,
@@ -2584,7 +3013,9 @@
   "num": 93,
   "id": "4tCmDV359N1JIJ10BP3T9d",
   "titre": "Nkosi Sikelel'i Afrika",
+  "titre_traduit": "Dieu bénisse l'Afrique",
   "artistes": "Dumisani Ma-Afrika!",
+  "auteurs": "Enoch Sontonga",
   "annee": "1897",
   "annee_source": "composition",
   "annee_album": "1993",
@@ -2597,6 +3028,9 @@
   "langue": "xhosa",
   "causes": [
    "antiracisme"
+  ],
+  "icones": [
+   "users"
   ],
   "contexte": "",
   "explicite": false,
@@ -2612,7 +3046,9 @@
   "num": 94,
   "id": "3goeo2zlQPRsJpgB48FHtq",
   "titre": "Di shvu'e",
+  "titre_traduit": "Le serment",
   "artistes": "Theodore Bikel",
+  "auteurs": "S. An-ski",
   "annee": "1902",
   "annee_source": "composition",
   "annee_album": "1961",
@@ -2625,6 +3061,9 @@
   "langue": "yiddish",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -2640,7 +3079,9 @@
   "num": 95,
   "id": "19IMseaUnXysasvdWzg14e",
   "titre": "Joe Hill",
+  "titre_traduit": "",
   "artistes": "Paul Robeson",
+  "auteurs": "",
   "annee": "1930",
   "annee_source": "composition",
   "annee_album": "1991",
@@ -2653,6 +3094,9 @@
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
+  ],
+  "icones": [
+   "factory"
   ],
   "contexte": "",
   "explicite": false,
@@ -2668,7 +3112,9 @@
   "num": 96,
   "id": "63Wmpa2EeZ4hGGBLBl3zo6",
   "titre": "La carmagnole",
+  "titre_traduit": "",
   "artistes": "Toscani",
+  "auteurs": "anonyme",
   "annee": "1792",
   "annee_source": "composition",
   "annee_album": "2004",
@@ -2681,6 +3127,9 @@
   "langue": "français",
   "causes": [
    "révolution"
+  ],
+  "icones": [
+   "flame"
   ],
   "contexte": "",
   "explicite": false,
@@ -2696,7 +3145,9 @@
   "num": 97,
   "id": "1q1l887xA1xEmReGHFvp7d",
   "titre": "Bayan Ko",
+  "titre_traduit": "Ma patrie",
   "artistes": "Ruben Tagalog, Sylvia La Torre, Mabuhay Singers",
+  "auteurs": "José Corazón de Jesús, Constancio de Guzmán",
   "annee": "1929",
   "annee_source": "composition",
   "annee_album": "2008",
@@ -2710,6 +3161,10 @@
   "causes": [
    "dictature et répression",
    "anticolonialisme"
+  ],
+  "icones": [
+   "lock",
+   "unlink"
   ],
   "contexte": "",
   "explicite": false,
@@ -2725,7 +3180,9 @@
   "num": 98,
   "id": "7qZg6ZNvhds5bcWgjWoWsT",
   "titre": "Baraye",
+  "titre_traduit": "Pour",
   "artistes": "Shervin Hajipour",
+  "auteurs": "",
   "annee": "2022",
   "annee_source": "composition",
   "annee_album": "2022",
@@ -2739,6 +3196,10 @@
   "causes": [
    "dictature et répression",
    "féminisme"
+  ],
+  "icones": [
+   "lock",
+   "venus"
   ],
   "contexte": "",
   "explicite": false,
@@ -2754,7 +3215,9 @@
   "num": 99,
   "id": "0ApurVd4mTOSaiYksHC71q",
   "titre": "Podustunna Poddunadugu",
+  "titre_traduit": "",
   "artistes": "Jadala Ramesh",
+  "auteurs": "",
   "annee": "2023",
   "annee_source": "album",
   "annee_album": "2023",
@@ -2766,6 +3229,7 @@
   "drapeau_pays": "in",
   "langue": "télougou",
   "causes": [],
+  "icones": [],
   "contexte": "",
   "explicite": false,
   "histoire": [],
@@ -2777,7 +3241,9 @@
   "num": 100,
   "id": "6dN5MTGByJz4DRQ8SCiWh6",
   "titre": "一无所有",
+  "titre_traduit": "Je n'ai rien",
   "artistes": "崔健",
+  "auteurs": "Cui Jian",
   "annee": "1986",
   "annee_source": "composition",
   "annee_album": "1989",
@@ -2790,6 +3256,9 @@
   "langue": "mandarin",
   "causes": [
    "dictature et répression"
+  ],
+  "icones": [
+   "lock"
   ],
   "contexte": "",
   "explicite": false,

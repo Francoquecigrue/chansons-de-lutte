@@ -31,14 +31,15 @@ function carte(c) {
     el("div", { class: "annee" }, c.annee || "?"),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
     el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
-    el("div", { class: "artistes" }, c.artistes),
+    c.titre_traduit ? el("div", { class: "traduction" }, `« ${c.titre_traduit} »`) : null,
+    blocPersonnes(c),
     blocBonus(c),
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,
     c.histoire && c.histoire.length ? el("details", { class: "histoire" },
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),
       c.histoire.map((t) => el("p", {}, t)),
       c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, "Texte provisoire, en cours de vérification.") : null) : null,
-    el("div", { class: "causes" }, c.causes.join(" · ")));
+    blocCauses(c));
   return el("article", { class: "carte" + (visible ? " revelee" : ""), "data-id": c.id },
     visible ? verso : recto,
     el("div", { class: "actions" },

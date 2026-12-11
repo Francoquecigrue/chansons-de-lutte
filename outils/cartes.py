@@ -49,18 +49,21 @@ DOSSIER_SORTIE = RACINE / "sortie"
 # puis des colonnes <champ>_<langue> dans chansons.csv (ex. contexte_en) ; à défaut, le français est repris.
 TEXTES = {
     "fr": {"marque": "Chansons de lutte", "tardive": "Version tardive", "num": "n°",
-           "album": "date d'album, à vérifier", "ecrite": "écrite en {a} · cette version : {v}",
-           "plus_tard": "cette version a été enregistrée bien plus tard", "lieu": "Lieu", "langue": "Langue"},
+           "album": "date d'album, à vérifier", "ecrite": "Écrite en {a}", "interpretee": "Interprétée en {v}",
+           "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue"},
     "en": {"marque": "Protest songs", "tardive": "Later version", "num": "No.",
-           "album": "album date, to be checked", "ecrite": "written in {a} · this version: {v}",
-           "plus_tard": "this version was recorded much later", "lieu": "Place", "langue": "Language"},
+           "album": "album date, to be checked", "ecrite": "Written in {a}", "interpretee": "Performed in {v}",
+           "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language"},
 }
-CHAMPS_TRADUITS = ("titre_carte", "lieu", "pays", "langue", "cause", "contexte")
+CHAMPS_TRADUITS = ("titre_carte", "titre_traduit", "lieu", "pays", "langue", "cause", "contexte")
 LANGUE = "fr"
 T = TEXTES[LANGUE]
 DOSSIER_DRAPEAUX = RACINE / "vendor" / "drapeaux"
 # Nom de pays ou de région -> fichier vendor/drapeaux/<code>.svg (flag-icons, licence MIT).
 DRAPEAUX = json.loads((RACINE / "outils" / "drapeaux.json").read_text(encoding="utf-8"))
+# Cause -> pictogramme vendor/icones/<nom>.svg (Lucide, licence ISC ; anarchie.svg dessiné pour le projet).
+DOSSIER_ICONES = RACINE / "vendor" / "icones"
+ICONES_CAUSES = json.loads((RACINE / "outils" / "causes.json").read_text(encoding="utf-8"))
 
 PAGE_L, PAGE_H = 320, 450  # SRA3, mm
 POS_X = [13, 113, 213]  # coin haut gauche, fond perdu compris
@@ -138,7 +141,10 @@ def lire_chansons():
             "num": num,
             "id": r["id"],
             "titre": r["titre_carte"],
+            "titre_traduit": "" if r.get("titre_traduit", "").strip().lower() == r["titre_carte"].strip().lower()
+                             else r.get("titre_traduit", "").strip(),
             "artistes": r["artistes"],
+            "auteurs": r.get("auteurs", "").strip(),
             "annee": compo or r["annee_album"],
             "annee_source": "composition" if compo else "album",
             "annee_album": r["annee_album"],
@@ -150,6 +156,7 @@ def lire_chansons():
             "drapeau_pays": DRAPEAUX.get(fr["pays"], ""),
             "langue": r["langue"],
             "causes": [c for c in r["cause"].split("|") if c],
+            "icones": [ICONES_CAUSES.get(c, "") for c in fr["cause"].split("|") if c],
             "contexte": r["contexte"],
             "explicite": r["explicite"] == "oui",
             "histoire": histoires.get(r["id"], {}).get("paragraphes", []),
@@ -239,17 +246,43 @@ def drapeau(code):
     return f'<img class="drapeau" src="{_cache_drapeaux[code]}" alt="">'
 
 
+ICONE_PLUME = ('<svg class="icone" viewBox="0 0 24 24" fill="currentColor"><path d="M20.7 3.3c-4.6-.6-9.6 1.6-12.4 5.6L5 17.6 3 21h1.6l2-2.6c2.2 0 4.6-.9 6.8-2.8l-2.9-.4 4.3-1.7c1-1 1.9-2.3 2.6-3.6l-2.6-.4 3.9-1.6c.8-1.5 1.5-3.2 2-4.6z"/></svg>')
+ICONE_MICRO = ('<svg class="icone" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3zm-7 9h2a5 5 0 0 0 10 0h2a7 7 0 0 1-6 6.9V21h3v2H8v-2h3v-3.1A7 7 0 0 1 5 11z"/></svg>')
+
+
+def picto(nom, titre):
+    if not nom:
+        return ""
+    svg = (DOSSIER_ICONES / f"{nom}.svg").read_text(encoding="utf-8")
+    svg = svg[svg.find("<svg"):]
+    svg = re.sub(r'\sclass="[^"]*"', "", svg, count=1)
+    return svg.replace("<svg", f'<svg class="picto" aria-label="{html.escape(titre)}"', 1)
+
+
+def deux_dates(c):
+    """Vrai quand la version entendue est bien postérieure à l'écriture : la carte donne alors les deux dates."""
+    if c["annee_source"] != "composition":
+        return False
+    return c["version_tardive"] or bool(c["annee_version"] and c["annee_version"] != c["annee"])
+
+
 def verso(c):
     e = html.escape
-    if c["annee_source"] != "composition":
-        annee_note = f'<div class="alerte">{T["album"]}</div>'
-    elif c["annee_version"] and c["annee_version"] != c["annee"]:
-        annee_note = f'<div class="version">{T["ecrite"].format(a=e(c["annee"]), v=e(c["annee_version"]))}</div>'
-    elif c["version_tardive"]:
-        annee_note = f'<div class="version">{T["plus_tard"]}</div>'
+    annee_note = f'<div class="alerte">{T["album"]}</div>' if c["annee_source"] != "composition" else ""
+    taille = taille_artistes(c["artistes"])
+    traduction = f'<div class="traduction">« {e(c["titre_traduit"])} »</div>' if c["titre_traduit"] else ""
+    if deux_dates(c):
+        # Chanson écrite bien avant cet enregistrement : écriture (auteurs) puis interprétation (artistes).
+        quand_v = T["interpretee"].format(v=e(c["annee_version"])) if c["annee_version"] else T["interpretee_tard"]
+        lignes = [(ICONE_PLUME, T["ecrite"].format(a=e(c["annee"])), c["auteurs"]),
+                  (ICONE_MICRO, quand_v, c["artistes"])]
+        personnes = '<div class="deux-dates">' + "".join(
+            f'<div class="ligne-date" style="font-size:{min(taille, 3.2)}mm">{ico}<span class="quand">{quand}</span>'
+            + (f'<span class="qui">{e(qui)}</span>' if qui else "") + "</div>"
+            for ico, quand, qui in lignes) + "</div>"
     else:
-        annee_note = ""
-    causes = " · ".join(c["causes"])
+        personnes = f'<div class="artistes" style="font-size:{taille}mm">{e(c["artistes"])}</div>'
+    causes = "".join(picto(i, t) for i, t in zip(c["icones"], c["causes"]))
     explicite = '<span class="explicite">E</span>' if c["explicite"] else ""
     # Lieu et langue : réponses du point bonus, mises en évidence.
     # Lieu = unité territoriale la plus pertinente, avec le pays actuel en dessous.
@@ -267,11 +300,11 @@ def verso(c):
              f'<span class="valeur">{e(c["langue"]) or "—"}</span></div>')
     return f"""<div class="carte verso">
   <div class="annee">{e(c['annee'])}</div>{annee_note}
-  <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>
-  <div class="artistes" style="font-size:{taille_artistes(c['artistes'])}mm">{e(c['artistes'])}</div>
+  <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{traduction}
+  {personnes}
   <div class="bonus">{bonus}</div>
   <div class="contexte">{e(c['contexte'])}</div>
-  <div class="pied"><span>{e(causes)}</span><span>{T['num']} {c['num']}</span></div>
+  <div class="pied"><span class="pictos">{causes}</span><span>{T['num']} {c['num']}</span></div>
 </div>"""
 
 
@@ -296,6 +329,12 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .verso .annee {{ font-size: 16mm; font-weight: 800; line-height: 1; margin: 1mm 0 1mm; color: #b3261e; }}
 .verso .alerte {{ font-size: 2.4mm; color: #b3261e; border: 0.2mm solid #b3261e; padding: 0 1mm; }}
 .verso .titre {{ font-weight: 700; margin-top: 3mm; line-height: 1.15; overflow-wrap: anywhere; }}
+.verso .traduction {{ font-size: 2.8mm; font-style: italic; color: #555; margin-top: 0.5mm; line-height: 1.15; }}
+.verso .deux-dates {{ margin-top: 1.5mm; display: flex; flex-direction: column; gap: 0.6mm; align-items: center; }}
+.verso .ligne-date {{ line-height: 1.2; color: #333; }}
+.verso .ligne-date .icone {{ color: #b3261e; width: 2.8mm; height: 2.8mm; margin-right: 0.8mm; }}
+.verso .ligne-date .quand {{ font-weight: 700; color: #111; }}
+.verso .ligne-date .qui::before {{ content: " · "; }}
 .verso .artistes {{ margin-top: 1.5mm; color: #333; line-height: 1.2; overflow-wrap: anywhere; }}
 .verso .bonus {{ width: 100%; display: flex; gap: 1.5mm; margin-top: 2.5mm; }}
 .verso .case-bonus {{ flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 0.3mm;
@@ -308,6 +347,8 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .verso .sous {{ font-size: 2.4mm; color: #555; line-height: 1.1; }}
 .verso .contexte {{ font-size: 3.1mm; margin-top: 2.5mm; color: #333; line-height: 1.3; flex: 1; overflow: hidden; text-align: left; width: 100%; }}
 .verso .pied {{ width: 100%; display: flex; justify-content: space-between; font-size: 2.3mm; color: #777; gap: 2mm; text-align: left; }}
+.verso .pictos {{ display: flex; gap: 1.2mm; color: #b3261e; align-items: flex-end; }}
+.verso .picto {{ width: 4.6mm; height: 4.6mm; }}
 .explicite {{ display: inline-block; font-size: 2.2mm; border: 0.2mm solid #111; padding: 0 0.6mm; margin-left: 1mm; vertical-align: middle; }}
 .repere {{ outline: 0.1mm solid #0a0; outline-offset: -{FOND_PERDU}mm; }}
 .repere::after {{ content: ""; position: absolute; inset: {FOND_PERDU + SECURITE}mm; outline: 0.1mm dashed #08f; }}

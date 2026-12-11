@@ -22,3 +22,35 @@ function blocBonus(c) {
   b.append(lieu, langue);
   return b;
 }
+
+// Vrai quand la version entendue est bien postérieure à l'écriture (même règle que outils/cartes.py).
+const deuxDates = (c) => c.annee_source === "composition" &&
+  (c.version_tardive || Boolean(c.annee_version && c.annee_version !== c.annee));
+
+// Interprète ; ou, pour une version tardive, « Écrite en X · auteurs » puis « Interprétée en Y · artistes ».
+function blocPersonnes(c) {
+  const d = document.createElement("div");
+  if (!deuxDates(c)) { d.className = "artistes"; d.textContent = c.artistes; return d; }
+  d.className = "deux-dates";
+  const ligne = (ico, quand, qui) => {
+    const l = document.createElement("div"); l.className = "ligne-date";
+    const q = document.createElement("strong"); q.textContent = `${ico} ${quand}`;
+    l.append(q, qui ? ` · ${qui}` : ""); d.append(l);
+  };
+  ligne("✍", `Écrite en ${c.annee}`, c.auteurs);
+  ligne("🎤", c.annee_version ? `Interprétée en ${c.annee_version}` : "Interprétée plus tard", c.artistes);
+  return d;
+}
+
+// Pictogrammes des causes (vendor/icones), le nom de la cause en infobulle.
+function blocCauses(c) {
+  const d = document.createElement("div"); d.className = "causes";
+  (c.causes || []).forEach((cause, i) => {
+    const nom = (c.icones || [])[i];
+    if (!nom) return;
+    const img = document.createElement("img");
+    img.src = `vendor/icones/${nom}.svg`; img.alt = cause; img.title = cause; img.className = "picto";
+    d.append(img);
+  });
+  return d;
+}
