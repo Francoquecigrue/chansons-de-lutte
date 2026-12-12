@@ -3611,5 +3611,38 @@
    "https://diplomatique.org.br/?p=333914"
   ],
   "qr_version": 6
+ },
+ {
+  "num": 116,
+  "id": "2QeXE7VANITGADMRrmnEjc",
+  "titre": "Ermutigung",
+  "titre_translit": "",
+  "titre_traduit": "Encouragement",
+  "artistes": "Wolf Biermann",
+  "auteurs": "Wolf Biermann",
+  "annee": "1966",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "RDA (Berlin-Est)",
+  "pays": "Allemagne",
+  "langue": "allemand",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Interdit de scène en RDA, Wolf Biermann écrit cet encouragement aux dissidents. En 1976, pendant une tournée à l'Ouest, il est déchu de sa nationalité.",
+  "explicite": false,
+  "histoire": [
+   "Wolf Biermann, communiste passé à l'Ouest enfant pour vivre en RDA, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.",
+   "En novembre 1976, autorisé exceptionnellement à chanter à Cologne, il est déchu de sa nationalité est-allemande et ne peut plus rentrer. Une centaine d'artistes de RDA protestent, et beaucoup sont ensuite poussés à l'exil. Cette expulsion marque une rupture entre le régime et une partie des intellectuels."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Wolf_Biermann",
+   "https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns"
+  ],
+  "qr_version": 6
  }
 ]

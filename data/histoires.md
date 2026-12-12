@@ -897,3 +897,12 @@ note: source unique ; vérifier l'auteur de la parodie (Étienne Jarrier, Orches
 Parodie de « J'ai deux amours », chanson de 1930 rendue célèbre par Joséphine Baker : « J'ai deux amours, mon pays et Paris » devient « J'ai deux passions, la fanfare, la révolution ».
 
 En 2026, le chant se répand dans les manifestations en France, porté par des fanfares, des orchestres de jeunes musiciens et des chorales qui défilent dans les cortèges de plusieurs dizaines de villes.
+
+## 2QeXE7VANITGADMRrmnEjc · Ermutigung — Wolf Biermann
+statut: brouillon
+sources: https://de.wikipedia.org/wiki/Wolf_Biermann ; https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns
+note: date d'écriture (1966, dédiée à Peter Huchel) à confirmer
+
+Wolf Biermann, communiste passé à l'Ouest enfant pour vivre en RDA, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.
+
+En novembre 1976, autorisé exceptionnellement à chanter à Cologne, il est déchu de sa nationalité est-allemande et ne peut plus rentrer. Une centaine d'artistes de RDA protestent, et beaucoup sont ensuite poussés à l'exil. Cette expulsion marque une rupture entre le régime et une partie des intellectuels.
