@@ -221,13 +221,17 @@ function choisir(id, origine) {
 function ficheCarte(c) {
   const f = document.createDocumentFragment();
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
-  ajout("div", c.annee || "?", "annee");
+  const annee = (c.annee || "?") + (c.annee_incertaine ? " ?" : "");
+  ajout("div", annee, "annee");
   if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
-  else if (c.annee_version && c.annee_version !== c.annee) ajout("div", `écrite en ${c.annee} · cette version : ${c.annee_version}`, "version");
+  else if (c.annee_version && c.annee_version !== c.annee) ajout("div", `écrite en ${annee} · cette version : ${c.annee_version}`, "version");
   else if (c.version_tardive) ajout("div", "cette version a été enregistrée bien plus tard", "version");
   ajout("strong", c.titre, "titre-fiche");
+  const sousTitre = [c.titre_translit, c.titre_fr && `« ${c.titre_fr} »`].filter(Boolean).join(" · ");
+  if (sousTitre) ajout("div", sousTitre, "sous-titre");
   ajout("div", c.artistes);
-  ajout("div", [c.pays, c.langue].filter(Boolean).join(" · "), "etat");
+  if (c.auteur_texte && c.auteur_texte !== c.artistes) ajout("div", `texte : ${c.auteur_texte}`);
+  ajout("div", [[...new Set([c.lieu, c.pays].filter(Boolean))].join(" / "), c.langue].filter(Boolean).join(" · "), "etat");
   if (c.contexte) ajout("p", c.contexte);
   if (c.histoire && c.histoire.length) {
     const d = document.createElement("details");

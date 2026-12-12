@@ -54,13 +54,6 @@ Née en 1790, au début de la Révolution française, sur l'air d'une contredans
 
 Le refrain se radicalise avec la Révolution : « Les aristocrates à la lanterne ! ». Elle devient l'un des grands chants révolutionnaires, et reste associée à la Révolution dans la mémoire populaire et au cinéma.
 
-## 3wktSUAg5CUnGGqgfU40TY · Les Canuts — Yves Montand
-statut: brouillon
-
-Les canuts sont les ouvriers de la soie de Lyon. Leurs révoltes de 1831 et 1834, sous la devise « Vivre en travaillant ou mourir en combattant », comptent parmi les premières insurrections ouvrières de l'ère industrielle, réprimées par l'armée.
-
-Aristide Bruant écrit la chanson en 1894. Yves Montand l'enregistre en 1955 dans son album « Chansons populaires de France » et la fait connaître à une nouvelle génération : elle devient un classique du répertoire ouvrier et des chorales militantes.
-
 ## 5XlA1ST1Uug5QDWsb9jHlK · La Makhnovtchina — Jacques Marchais, Vanessa Hachloum, Michel Devy
 statut: brouillon
 sources: https://nestormakhno.info/english/song.htm
@@ -92,7 +85,12 @@ Chanson populaire de la fin du XIXe siècle, née parmi les journalières agrico
 Le Canzoniere delle Lame, groupe de Bologne lié au mouvement de redécouverte du chant populaire des années 1970, l'a enregistrée dans ses « Chants révolutionnaires italiens ».
 
 ## 7FBAbC3MV9vTiz4070Sh10 · Les journées de Mai — Jacques Marchais, Vanessa Hachloum
-statut: à documenter
+statut: brouillon
+note: texte de Debord sur un air espagnol ; LP 1974 produit par Jacques Le Glou
+
+Texte de Guy Debord, figure de l'Internationale situationniste, chanté sur un air espagnol et publié en 1974 sur le disque « Pour en finir avec le travail. Chansons du prolétariat révolutionnaire », produit par Jacques Le Glou.
+
+La chanson raconte les journées de mai 1937 à Barcelone : pendant la guerre civile, le gouvernement républicain et les communistes alignés sur Moscou attaquent le central téléphonique tenu par la CNT. Anarchistes et militants du POUM résistent plusieurs jours sur les barricades avant d'être désarmés, puis réprimés. Debord y voit la fin de la révolution espagnole.
 
 ## 4gzgfMQwr2bTClOSoMTnr4 · No pasarán — Rolando Alarcón
 statut: brouillon
@@ -101,15 +99,6 @@ statut: brouillon
 
 Rolando Alarcón, figure de la « Nueva canción » chilienne, a enregistré dans les années 1960 deux albums de chants de la guerre d'Espagne, un geste politique dans l'Amérique latine de l'époque.
 note: à vérifier : auteur de cette chanson précise.
-
-## 1g6deCPEMyapxnFkqBU6lR · La Libertat (Cançon de nèrvi) — Corala Occitania Lodova
-statut: brouillon
-sources: https://www.ildeposito.org/canti/2803/pdf/testo
-
-Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.
-
-Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc.
-note: auteur et contenu à confirmer ; ildeposito.org est bloqué par le réseau de la session de recherche.
 
 ## 2pe2ycdPpE5MWgRp6oiFAl · Arbetlozer marsh — Bente Kahan
 statut: brouillon
@@ -179,13 +168,6 @@ statut: brouillon
 Pendant la Commune de Paris (mars-mai 1871), les insurgés reprennent l'air de « La Marseillaise » avec de nouvelles paroles qui opposent la Commune au gouvernement de Versailles. La Marseillaise, née révolutionnaire, est ici réappropriée par les communards.
 
 L'album « Les femmes de la Commune de Paris » rappelle le rôle des communardes : ambulancières, combattantes, militantes comme Louise Michel ou Nathalie Le Mel.
-
-## 2lHLYMhOxBJpaKwNzyDOe1 · Bella ciao — Crivelli
-statut: brouillon
-
-La version partisane de « Bella ciao » : un résistant dit adieu à sa bien-aimée et demande à être enterré « à l'ombre d'une belle fleur ». Associée à la Résistance italienne contre le fascisme et l'occupation allemande (1943-1945), elle a en réalité surtout été diffusée après la guerre.
-
-Devenue l'hymne antifasciste par excellence, elle a connu une seconde vie mondiale après 2017 grâce à la série « La casa de papel », et se chante dans les manifestations du Chili à l'Iran.
 
 ## 3mrD89s4Ua9IS3Aw5kxMU7 · Miss Maggie — Renaud
 statut: brouillon
@@ -399,8 +381,12 @@ Hymne de la campagne présidentielle de Salvador Allende et de l'Unité populair
 Après le coup d'État de 1973, la chanson est interdite au Chili et chantée en exil comme symbole de l'espoir déçu de l'Unité populaire.
 
 ## 1qJ2FWK2nJMKKE0abGuo2A · Arizona (shoot) — Tmoin, Achille
-statut: à documenter
-note: Achille, jeune rappeur indépendant bruxellois, avec Tmoin (Bandcamp). Aucun lien avec une lutte trouvé.
+statut: brouillon
+sources: https://www.matribune.be/achille-tmoin-entre-rap-et-barricades/
+
+Morceau des rappeurs bruxellois Tmoin et Achille, sorti le 31 mars 2025. Il vise le gouvernement fédéral belge dit « Arizona » (d'après les couleurs des partis de la coalition), formé début 2025 autour de mesures d'austérité : retraites, chômage limité dans le temps, services publics.
+
+La chanson tourne dans les cortèges des grèves et manifestations syndicales qui se succèdent en Belgique au printemps 2025.
 
 ## 2dOMGYKzJpnlFJRSa8dvwL · Grândola, Vila Morena — José Afonso
 statut: brouillon
@@ -424,10 +410,6 @@ Ballade irlandaise sur la répression de la rébellion des Irlandais unis de 179
 
 Les Wolfe Tones, groupe républicain irlandais, tirent leur nom de Theobald Wolfe Tone, l'un des chefs de 1798.
 
-## 2UevfJmTi7FodUAWprhuvU · Tanbou Lou — The Souljazz Orchestra
-statut: à documenter
-note: « tambour lourd » en créole ; morceau de Pierre Chrétien (Souljazz Orchestra, Canada), album Solidarity 2012. Aucun lien avec une lutte trouvé : à discuter.
-
 ## 3mH0Lmh3xjk16INiPISHq7 · A luta continua — Miriam Makeba
 statut: brouillon
 sources: https://en.wikipedia.org/wiki/A_luta_continua ; https://pan-african-music.com/en/miriam-makeba-and-the-fight-goes-on/
@@ -442,10 +424,6 @@ statut: brouillon
 Sorti en 1976 au Nigeria, alors sous régime militaire, « Zombie » compare les soldats à des zombies qui obéissent aveuglément aux ordres. Le public reprend le morceau pour narguer les militaires dans la rue.
 
 En représailles, en 1977, un millier de soldats attaquent la « République de Kalakuta », la maison-communauté de Fela, qui est incendiée. Sa mère, militante féministe, est jetée par une fenêtre et meurt de ses blessures.
-
-## 7bqXRQ1XT2uAECGKcyvRza · Libérez l'Algérie — Ghiles Zikioue
-statut: à documenter
-note: ce titre de 2015 n'est PAS l'hymne du Hirak « Libérez l'Algérie » (2 mars 2019, collectif Jam, Amel Zen, Idir Benaibouche, Aboubakr Maatallah). Chercher cet hymne sur Spotify pour le remplacer.
 
 ## 0UO6j3Nyor7zuJdB3ldNxQ · A Piece of Ground — Miriam Makeba
 statut: brouillon
@@ -506,15 +484,6 @@ Les paroles polonaises de la « Warszawianka » sont écrites en 1879 par Wacła
 
 Traduit dans de nombreuses langues, il fait le tour du mouvement ouvrier ; en Espagne, son air devient celui de « A las barricadas ».
 
-## 05VQCQ0wA5hJBlYao2FoAa · La Libertat — Lo Cor de la Plana
-statut: brouillon
-sources: https://www.ildeposito.org/canti/2803/pdf/testo
-
-Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.
-
-Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc.
-note: auteur et contenu à confirmer ; ildeposito.org est bloqué par le réseau de la session de recherche.
-
 ## 4Dgus4Z1Dtbkv3BOnuwFf5 · This Is Not a Song, It's an Outburst: Or, the Establishment Blues — Rodriguez
 statut: brouillon
 
@@ -523,7 +492,12 @@ Sixto Rodriguez, ouvrier et chanteur de Detroit, enregistre en 1970 l'album « C
 L'album devient culte en Afrique du Sud, où certaines chansons sont censurées et où une partie de la jeunesse blanche opposée à l'apartheid en fait un symbole, comme le raconte le documentaire « Searching for Sugar Man » (2012).
 
 ## 2WfXI9I4MgPmJXQpH6G3X0 · Adékalom — Danyèl Waro
-statut: à documenter
+statut: brouillon
+note: sens du titre et du texte à documenter
+
+Danyèl Waro est la grande voix du maloya, musique née chez les esclaves et les engagés des plantations de La Réunion. Longtemps méprisé et associé aux militants autonomistes, le maloya n'est presque pas diffusé à la radio jusqu'au début des années 1980.
+
+Waro, objecteur de conscience emprisonné dans les années 1970 pour avoir refusé le service militaire, chante en créole réunionnais l'identité, la mémoire de l'esclavage et la dignité des petites gens. Le maloya est inscrit au patrimoine culturel immatériel de l'UNESCO en 2009.
 
 ## 52CeRs25zJwj0kDUxGibym · A desalambrar — Víctor Jara
 statut: brouillon
@@ -548,12 +522,22 @@ Chanson en dialecte de Terni, écrite par Lucilla Galeazzi et Valentino Paparell
 Lucilla Galeazzi, née à Terni en 1950, a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville industrielle.
 note: année d'écriture inconnue.
 
-## 5IhvrGqi5fRkBKprD3mijC · El Payandé — Lucha Reyes
-statut: à documenter
-note: composé par le Colombien Vicente Olguín (El Comercio) ; aucun lien avec une lutte trouvé : à discuter.
+## 5IhvrGqi5fRkBKprD3mijC · El payandé — Lucha Reyes
+statut: brouillon
+note: auteur et date inconnus
+
+Chanson de la côte caraïbe colombienne, interprétée ici par la chanteuse péruvienne Lucha Reyes. La narratrice, née esclave au bord du fleuve Magdalena, rêve de se venger du maître qui l'exploite.
+
+Elle appartient au répertoire afro-américain du Pacifique et des Caraïbes qui garde la mémoire de l'esclavage. Auteur et date d'origine restent à établir.
 
 ## 4LTNAjsm2FA8BkvmELvDvt · Kan ar Kann — Tri Yann
-statut: à documenter
+statut: brouillon
+sources: https://www.laka.org/music-from-anti-nuclear-movement/france
+note: piste actuelle = version live avec orchestre
+
+Deuxième partie de « An Heol a zo glaz » (« Le soleil est vert »), suite de Tri Yann parue en 1981 et consacrée à Plogoff, commune du cap Sizun où l'État voulait construire une centrale nucléaire.
+
+De 1978 à 1981, les habitants s'opposent à l'enquête publique : barricades, affrontements quotidiens avec les gendarmes mobiles, soutien de toute la Bretagne. François Mitterrand abandonne le projet après son élection en 1981. Plogoff reste un symbole de la lutte antinucléaire en France.
 
 ## 52V0laIHD3rvFZrwqDPHFe · Shosholoza — Ipi Ntombi (troupe de 1975)
 statut: brouillon
@@ -570,8 +554,12 @@ Chanson de protestation espagnole de l'entre-deux-guerres, anticléricale, sur l
 note: auteur et date inconnus ; contenu à vérifier.
 
 ## 4kuVdlsLbfQyfn71k9umvI · Casca l'uliva — Serena Rispoli, Debora Di Gilio
-statut: à documenter
-note: chanson populaire italienne (variante « Cade l'uliva »), album de comptines ; aucun lien avec une lutte trouvé : à discuter.
+statut: brouillon
+note: origine et date à documenter
+
+Chant traditionnel des cueilleuses d'olives du Sud de l'Italie, interprété ici par Serena Rispoli et Debora Di Gilio.
+
+Ces chants accompagnaient un travail saisonnier pénible et mal payé, souvent fait par des femmes, et en racontaient la dureté. Le texte et la date d'origine restent à documenter.
 
 ## 4dHzBEg7c46vcm5R6ZxJla · Die Gedanken sind frei — Pete Seeger
 statut: brouillon
@@ -610,13 +598,6 @@ En 1970, sous la dictature militaire brésilienne, Chico Buarque écrit ce qui r
 
 Quand le régime comprend que le « toi » désigne la dictature, la chanson est interdite et les disques retirés. Elle reste un symbole de la résistance par la métaphore.
 
-## 6mrwHoafWEfB7iJYnNIGMn · Электричка (Elektrichka) — Kino
-statut: brouillon
-
-Viktor Tsoï, chanteur du groupe Kino, figure du rock soviétique non officiel des années 1980. « Le train de banlieue », enregistrée dès 1982 sur le premier album du groupe, raconte un homme emporté là où il ne veut pas aller : une métaphore de la vie sans choix en URSS.
-
-Le lien à la lutte est plus net dans « Хочу перемен » (Je veux du changement), devenu un hymne de la perestroïka puis des manifestations en Russie et en Biélorussie.
-
 ## 0huTXMuytB0jdah8wapKE7 · Treaty — Yothu Yindi
 statut: brouillon
 
@@ -624,8 +605,13 @@ En 1988, le Premier ministre australien Bob Hawke promet un traité avec les peu
 
 C'est le premier succès d'un groupe aborigène dans les classements australiens, et un hymne de la lutte pour les droits fonciers et la reconnaissance des peuples autochtones.
 
-## 7Hgn9jJrVR340hgROuUp68 · Guevara Mate — Nūn
-statut: à documenter
+## 7Hgn9jJrVR340hgROuUp68 · جيفارا مات — Nūn
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Sheikh_Imam
+
+Écrite en 1967 par le poète Ahmed Fouad Negm et mise en musique par Cheikh Imam, chanteur aveugle du Caire, après l'annonce de la mort de Che Guevara en Bolivie.
+
+Le duo chante la colère des quartiers pauvres et se moque du pouvoir de Nasser puis de Sadate : tous deux passent des années en prison. Leurs chansons reviennent sur la place Tahrir en 2011. La version de la carte est une reprise de 2026.
 
 ## 4aDCdCD9rfUoQ6FlWCF6nd · 임을 위한 행진곡 (Marche pour le bien-aimé) — 노래를 찾는 사람들
 statut: brouillon
@@ -698,9 +684,13 @@ En septembre 2022, la mort en détention de Mahsa Jina Amini, arrêtée par la p
 
 Vue des dizaines de millions de fois en deux jours, la chanson devient l'hymne du mouvement. Hajipour est arrêté, puis condamné. Elle reçoit en 2023 le premier Grammy de la chanson pour le changement social.
 
-## 0ApurVd4mTOSaiYksHC71q · Podustunna Poddunadugu — Jadala Ramesh
-statut: à documenter
-note: titre proche de « Podustunna Poddumeeda », chanson de Gaddar pour le mouvement pour l'État du Telangana (film Jai Bolo Telangana, 2011). Vérifier s'il s'agit de la même chanson.
+## 0ApurVd4mTOSaiYksHC71q · పొడుస్తున్న పొద్దు — Jadala Ramesh
+statut: brouillon
+note: titre probablement repris de « Podusthunna Poddu Meeda » de Gaddar (2011) : attribution à vérifier
+
+Chant folk en télougou interprété par Jadala Ramesh. Le titre reprend celui d'un chant célèbre du mouvement pour le Telangana, attribué au chanteur révolutionnaire Gaddar.
+
+Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier.
 
 ## 6dN5MTGByJz4DRQ8SCiWh6 · 一无所有 (Je n'ai rien) — Cui Jian
 statut: brouillon
@@ -708,3 +698,309 @@ statut: brouillon
 Cui Jian, considéré comme le père du rock chinois, chante « Je n'ai rien » pour la première fois en 1986 à Pékin. Une chanson d'amour en apparence, que toute une génération entend comme le cri d'une jeunesse sans perspectives ni liberté.
 
 En mai 1989, il la chante sur la place Tiananmen devant les étudiants en grève de la faim, avant la répression sanglante du 4 juin. Elle reste associée au mouvement démocratique chinois.
+
+## 0OrdlzQYmrBPzdVE7RfGMZ · L'Internationale — Marc Ogeret
+statut: brouillon
+sources: https://fr.wikipedia.org/wiki/L%27Internationale
+
+Eugène Pottier, membre de la Commune de Paris, écrit le texte en juin 1871, caché après la Semaine sanglante. Il est publié en 1887. Un an plus tard, l'ouvrier lillois Pierre Degeyter le met en musique pour une chorale ouvrière.
+
+Le chant devient l'hymne du mouvement ouvrier, socialiste, communiste et anarchiste dans le monde entier. Il est traduit dans des dizaines de langues et sert d'hymne national à l'URSS jusqu'en 1944.
+
+## 2Hl50csyVez5puPS17tgfj · Le Temps des cerises — Yves Montand
+statut: brouillon
+sources: https://fr.wikipedia.org/wiki/Le_Temps_des_cerises
+
+Jean-Baptiste Clément écrit cette chanson d'amour en 1866, musique d'Antoine Renard. Rien de politique au départ.
+
+Clément devient communard. En 1882, il dédie la chanson à Louise, une ambulancière qu'il a vue sur une barricade pendant la Semaine sanglante de mai 1871. Depuis, la chanson est associée à la mémoire de la Commune.
+
+## 2cCkoE9Y52cfxXT3PJk7wT · Gloire au 17e — Montéhus
+statut: brouillon
+sources: https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907
+
+En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. À Béziers, le 20 juin, les soldats du 17e régiment d'infanterie, recrutés sur place, se mutinent et refusent de tirer sur la foule.
+
+Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste.
+
+## 1quPFZke59YbFxEEvpZIIw · L'Alouette en colère — Félix Leclerc
+statut: brouillon
+
+Félix Leclerc, pionnier de la chanson québécoise, écrit « L'Alouette en colère » en 1972, deux ans après la crise d'Octobre 1970 : enlèvements par le FLQ, Loi sur les mesures de guerre, armée dans les rues et centaines d'arrestations sans mandat.
+
+La chanson parle d'un fils emprisonné et d'un peuple qui se sent étranger chez lui. Elle accompagne la montée du mouvement indépendantiste.
+
+## 75QrWlg89oZH1hEpEKaqNI · We Shall Overcome — Pete Seeger
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/We_Shall_Overcome
+
+En 1945, des ouvrières noires du tabac en grève à Charleston (Caroline du Sud) chantent un gospel, « I'll Overcome Someday ». Zilphia Horton l'apprend et l'enseigne à la Highlander Folk School, une école de formation syndicale. Pete Seeger, puis Guy Carawan, l'adaptent.
+
+Au début des années 1960, la chanson devient l'hymne du mouvement des droits civiques. Martin Luther King la cite dans son dernier sermon, et Lyndon Johnson reprend son titre devant le Congrès en 1965.
+
+## 4GZOw5mE61BZid485bfRbd · Mississippi Goddam — Nina Simone
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Mississippi_Goddam
+
+Nina Simone écrit la chanson en 1963, après l'assassinat du militant Medgar Evers dans le Mississippi et l'attentat contre une église de Birmingham (Alabama) qui tue quatre fillettes noires.
+
+Sous un air faussement joyeux, elle rejette la patience qu'on demande aux Noirs. La chanson est boycottée dans plusieurs États du Sud. Simone la chante à l'arrivée de la marche de Selma à Montgomery en 1965.
+
+## 1Ci7v79XQBELdASl5foNUV · Glad to Be Gay — Tom Robinson Band
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Glad_to_Be_Gay
+
+Tom Robinson écrit la chanson en 1976 pour la marche des fiertés de Londres. Elle dénonce les descentes de police dans les bars gays, la presse homophobe et la violence de rue, alors que l'homosexualité n'est dépénalisée que partiellement au Royaume-Uni.
+
+Enregistrée en 1978 par le Tom Robinson Band, elle est interdite d'antenne par la BBC mais entre dans les classements. Elle devient l'hymne des militants gays britanniques.
+
+## 0b6ZXYZlEiEyVR8QBZ9Ca1 · Between the Wars — Billy Bragg
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Between_the_Wars_(song)
+
+Billy Bragg écrit la chanson pendant la grande grève des mineurs britanniques de 1984-1985, déclenchée contre la fermeture des puits voulue par le gouvernement de Margaret Thatcher.
+
+Bragg joue dans des concerts de soutien aux familles de grévistes. La chanson défend l'État social d'après-guerre. Elle paraît en 1985, quelques jours avant que les mineurs, vaincus, reprennent le travail.
+
+## 2WVge5wMPAEwa17DVP3WA5 · Sonny's Lettah — Linton Kwesi Johnson
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Sonny%27s_Lettah
+
+Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère a été tué en prison après une arrestation au titre de la « sus law ».
+
+Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en 1981, après les émeutes de Brixton.
+
+## 2ACMWl2uBOK14qhLCVY1n2 · The Freedom Come-All-Ye — Hamish Henderson
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/The_Freedom_Come-All-Ye
+
+Hamish Henderson, poète et collecteur de chants populaires, écrit ce chant en scots en 1960 pour les marches pour la paix.
+
+Il dénonce l'Empire britannique et la part qu'y ont prise les Écossais, et rêve d'un monde fraternel. Il est souvent proposé comme hymne national alternatif de l'Écosse.
+
+## 4GbNnmstDDDRPPI61PuTu7 · Yma o Hyd — Dafydd Iwan
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Yma_o_Hyd
+
+Dafydd Iwan, chanteur et militant nationaliste gallois, écrit « Yma o Hyd » (« Toujours là ») en 1983, au moment où le chômage et la désindustrialisation frappent le pays de Galles.
+
+La chanson affirme que le peuple et la langue galloise ont survécu à tout depuis les Romains. En 2022, les supporters de l'équipe de football du pays de Galles la reprennent, et elle accompagne la première qualification en Coupe du monde depuis 1958.
+
+## 4X5nq5swAfwEMqDOOJpEA8 · Biko — Peter Gabriel
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Biko_(song)
+
+Steve Biko, fondateur du mouvement de la Conscience noire en Afrique du Sud, meurt le 12 septembre 1977 des coups reçus pendant sa détention par la police de l'apartheid.
+
+Peter Gabriel lui consacre « Biko » en 1980. La chanson, interdite en Afrique du Sud, contribue à faire connaître la lutte contre l'apartheid au public occidental.
+
+## 7orMDtonp7rZMRdQAsdnZj · Soweto Blues — Miriam Makeba
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Soweto_Blues
+
+Le 16 juin 1976, des milliers d'élèves de Soweto manifestent contre l'obligation d'étudier en afrikaans. La police tire, et la répression du soulèvement fait des centaines de morts.
+
+Hugh Masekela écrit « Soweto Blues » en 1977 et la chante avec Miriam Makeba, son ex-épouse, exilée comme lui. Elle devient un pilier de leurs concerts contre l'apartheid.
+
+## 5CL8CLF5vkYpCdaGwgQjGK · Brigadier Sabari — Alpha Blondy
+statut: brouillon
+
+Alpha Blondy raconte un contrôle de police à Abidjan où il est roué de coups par des agents. Le refrain « Brigadier Sabari » interpelle le policier.
+
+Sortie en 1982 sur l'album « Jah Glory », la chanson lance le reggae ivoirien et dénonce les violences policières au temps du parti unique.
+
+## 53PkKMYPmpGoocpiiWHbyJ · La Casa del Mouradia — Ouled El Bahdja
+statut: brouillon
+
+Ouled El Bahdja, groupe de supporters de l'USM Alger, compose ce chant en 2018. La « Casa del Mouradia » désigne le palais présidentiel d'El Mouradia, et le titre fait référence à la série « La Casa de papel ». Il raconte les mandats successifs d'Abdelaziz Bouteflika, malade et invisible, et la jeunesse sans avenir.
+
+En février 2019, quand Bouteflika annonce une candidature à un 5e mandat, le chant passe des stades à la rue. Il devient un hymne du Hirak, le mouvement qui obtient sa démission en avril 2019.
+
+## 0cMaMqufVDYahIgLUUfbe5 · رئيس البلاد — El Général
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Rais_Lebled
+
+En novembre 2010, le rappeur tunisien Hamada Ben Amor, dit El Général, publie sur internet « Rais Lebled » (« Président du pays »). Il s'adresse directement à Ben Ali et lui décrit la misère, le chômage et la corruption.
+
+Pendant la révolution déclenchée par l'immolation de Mohamed Bouazizi, il est arrêté le 6 janvier 2011 puis relâché. Ben Ali fuit le 14 janvier. La chanson est reprise en Égypte et ailleurs pendant les printemps arabes.
+
+## 48esvnmfLlj5CWn5h0gQ66 · جواز السفر — Marcel Khalifé
+statut: brouillon
+note: dates du poème et de l'enregistrement à vérifier
+
+Poème de Mahmoud Darwich, poète national palestinien. Le narrateur, sur une photo d'identité, n'est plus reconnu : il décrit l'exilé privé de papiers et de terre.
+
+Le chanteur et oudiste libanais Marcel Khalifé le met en musique dans les années 1970. Il a été poursuivi pour avoir chanté un poème de Darwich citant le Coran.
+
+## 3fXR8073ElSAksK8xEyHEl · زهرة المدائن — Fairouz
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Zahrat_al-Mada%27en
+
+Écrite et composée par les frères Assi et Mansour Rahbani en 1967, juste après la guerre des Six Jours et la prise de Jérusalem-Est par Israël.
+
+Chantée par Fairouz, elle pleure Jérusalem, « fleur des villes », et promet son retour. Elle reste l'une des chansons les plus connues du monde arabe sur la Palestine.
+
+## 1HOM6L86kIRs0TaPBkQOZp · ہم دیکھیں گے — Iqbal Bano
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Hum_Dekhenge
+
+Faiz Ahmed Faiz, poète ourdou communiste, écrit « Hum dekhenge » (« Nous verrons ») en 1979, pendant la dictature islamiste du général Zia ul-Haq.
+
+En 1986, la chanteuse Iqbal Bano le chante à Lahore devant une foule immense, vêtue d'un sari noir, interdit par le régime. L'enregistrement circule clandestinement. Le poème revient en Inde dans les manifestations contre la loi sur la citoyenneté en 2019-2020.
+
+## 2wUO0qAbOldULbFt1hXXLL · আমার ভাইয়ের রক্তে রাঙানো — Abdul Gaffar Choudhury
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano
+
+En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca.
+
+Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.
+
+## 4uZrEi9OP8VW1LbBRl61fd · 島嶼天光 — Fire EX.
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Island%27s_Sunrise
+
+En mars 2014, des étudiants occupent le Parlement de Taïwan pendant 24 jours contre un accord commercial avec la Chine adopté sans débat : c'est le mouvement des Tournesols.
+
+Le groupe punk Fire EX. écrit « 島嶼天光 » (« Le jour se lève sur l'île ») pour les occupants. Chantée en taïwanais, elle devient l'hymne du mouvement.
+
+## 1f7YBz1mbr8EnFSiOoCEd2 · Хочу перемен — Kino
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Khochu_peremen!
+
+Viktor Tsoï, chanteur du groupe Kino, écrit « Хочу перемен! » (« Je veux du changement ! ») vers 1986, pendant la perestroïka. Elle devient célèbre grâce au film « Assa » (1987).
+
+Tsoï meurt en 1990. La chanson reste un cri de ralliement : elle est chantée dans les manifestations en Biélorussie en 2020, où des DJ sont arrêtés pour l'avoir diffusée, et en Russie.
+
+## 51y6ZWWPy4vI9Ob6jIdLxQ · Mury — Jacek Kaczmarski
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Mury_(song)
+
+En 1978, le Polonais Jacek Kaczmarski écrit un texte sur la mélodie de « L'estaca » de Lluís Llach : un chanteur appelle à abattre les murs, mais la foule fait de son chant un nouvel hymne obéissant.
+
+Malgré ce sens amer, « Mury » devient en 1980 l'hymne officieux du syndicat Solidarność. Kaczmarski, en exil après l'état de guerre de 1981, la chante sur Radio Free Europe.
+
+## 68glVrjxlFKiFYuSh9LXrk · Modlitba pro Martu — Marta Kubišová
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Modlitba_pro_Martu
+
+Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : que le gouvernement de ton peuple te revienne.
+
+La chanson est interdite et Kubišová, signataire de la Charte 77, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours.
+
+## 4HQKeLiSi1NZ9xOyT5vAaW · Rauch-Haus-Song — Ton Steine Scherben
+statut: brouillon
+sources: https://de.wikipedia.org/wiki/Rauch-Haus-Song
+
+En décembre 1971, après un concert de Ton Steine Scherben à Berlin-Ouest, des jeunes occupent un ancien hôpital de Kreuzberg et le baptisent Georg-von-Rauch-Haus, du nom d'un militant tué par la police.
+
+Rio Reiser écrit la chanson en 1972. Elle raconte l'occupation et le refus de l'expulsion, et devient l'hymne du mouvement des squats allemands. La maison est toujours un centre autogéré.
+
+## 6xpSAkcNCoXbnfb59m1jcb · Ой у лузі червона калина — Andriy Khlyvnyuk
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Oi_u_luzi_chervona_kalyna
+
+Chant des fusiliers de la Sitch, unité de volontaires ukrainiens de l'armée austro-hongroise, écrit en 1914 par Stepan Tcharnetsky. La viorne rouge (kalyna) symbolise l'Ukraine. Le chant est interdit sous l'URSS.
+
+Fin février 2022, au début de l'invasion russe, Andriy Khlyvnyuk, chanteur du groupe Boombox engagé dans la défense territoriale, le chante a cappella en uniforme à Kyiv. La vidéo fait le tour du monde.
+
+## 0HmpLLNCHGKwZ2EAs23Xey · Fischia il vento — Modena City Ramblers
+statut: brouillon
+sources: https://it.wikipedia.org/wiki/Fischia_il_vento
+
+Le médecin Felice Cascione, chef partisan communiste en Ligurie, écrit le texte fin 1943 sur l'air de la chanson soviétique « Katioucha ». Il est tué par les fascistes en janvier 1944.
+
+Avec « Bella ciao », c'est le grand chant de la Résistance italienne, plus marqué politiquement (« le soleil de l'avenir »). La version de la carte est celle du groupe folk-rock Modena City Ramblers (1994).
+
+## 3JvrelQ6lXF8Z3GnMRSiQF · Contessa — Paolo Pietrangeli
+statut: brouillon
+sources: https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli)
+
+Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966 après avoir entendu des bourgeois se plaindre d'une grève ouvrière.
+
+Le refrain appelle les ouvriers à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années suivantes.
+
+## 3lMdlg0BOahD6CEL1NIt1u · E depois do adeus — Paulo de Carvalho
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/E_Depois_do_Adeus
+
+Chanson d'amour représentant le Portugal à l'Eurovision 1974. Rien de politique dans le texte.
+
+Le 24 avril 1974 à 22 h 55, sa diffusion sur une radio de Lisbonne sert de premier signal aux militaires du Mouvement des forces armées pour lancer le coup d'État. Peu après minuit, « Grândola, Vila Morena » confirme le déclenchement de la révolution des Œillets.
+
+## 0HpSdqXsMkUB5z0GmXybYy · Al vent — Raimon
+statut: brouillon
+sources: https://ca.wikipedia.org/wiki/Al_vent
+
+Raimon, jeune chanteur de Xàtiva (pays valencien), écrit « Al vent » en 1959, en catalan, langue réprimée par le franquisme.
+
+La chanson lance la Nova Cançó, mouvement de chanson en catalan contre la dictature, dont fera partie Lluís Llach. Raimon est souvent censuré et ses concerts interdits.
+
+## 0vJWiAk6lOEsYEwF4pyZLf · ¡Me gritaron negra! — Victoria Santa Cruz
+statut: brouillon
+note: année à vérifier
+
+Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à sept ans, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.
+
+Ce poème scandé, accompagné de percussions et d'un chœur, est devenu un texte de référence contre le racisme en Amérique latine.
+
+## 53WTHioMa93rWTmLKdtuyV · Techos de cartón — Alí Primera
+statut: brouillon
+
+Alí Primera, surnommé le « chanteur du peuple », décrit les ranchos, les bidonvilles de carton accrochés aux collines de Caracas, alors que le pétrole enrichit le Venezuela.
+
+Militant communiste, souvent censuré, il meurt en 1985 dans un accident de voiture que certains de ses proches jugent suspect.
+
+## 23ibUqoOsNdiOymw2fqGeH · Sólo le pido a Dios — León Gieco
+statut: brouillon
+sources: https://es.wikipedia.org/wiki/S%C3%B3lo_le_pido_a_Dios
+
+León Gieco écrit la chanson en 1978, sous la dictature militaire argentine, au moment où l'Argentine et le Chili sont au bord de la guerre pour le canal de Beagle.
+
+Il demande de ne pas rester indifférent à la guerre et à l'injustice. Menacé, Gieco s'exile un temps aux États-Unis. La chanson est reprise par Mercedes Sosa et devient un hymne pacifiste latino-américain.
+
+## 1JQ5psBVuuFwP3P9PyJfzH · Cuando tenga la tierra — Mercedes Sosa
+statut: brouillon
+
+Écrite par Daniel Toro et Ariel Petrocelli, la chanson parle d'un paysan qui rêve de posséder la terre qu'il travaille. Elle porte la revendication de réforme agraire dans le nord-ouest argentin.
+
+Mercedes Sosa, voix du Nuevo Cancionero, l'enregistre. Arrêtée en plein concert en 1979, elle doit s'exiler jusqu'à la fin de la dictature.
+
+## 33nztJSpoZityjQp6rMT22 · El derecho de vivir en paz — Víctor Jara
+statut: brouillon
+sources: https://es.wikipedia.org/wiki/El_derecho_de_vivir_en_paz
+
+Víctor Jara écrit la chanson en 1971 en hommage à Hô Chi Minh et au peuple vietnamien sous les bombardements américains.
+
+Militant communiste et soutien de Salvador Allende, Víctor Jara est arrêté lors du coup d'État du 11 septembre 1973, torturé et assassiné au stade de Santiago.
+
+## 2jyi1Y6NDZWLNnkQkzrggE · Cálice — Chico Buarque, Milton Nascimento
+statut: brouillon
+sources: https://pt.wikipedia.org/wiki/C%C3%A1lice_(can%C3%A7%C3%A3o)
+
+Chico Buarque et Gilberto Gil écrivent « Cálice » en 1973 pour un festival, sous la dictature militaire brésilienne. « Pai, afasta de mim esse cálice » (« Père, éloigne de moi ce calice ») s'entend aussi « cale-se » : « tais-toi ».
+
+La censure coupe les micros quand ils tentent de la chanter. Elle ne sort qu'en 1978, enregistrée par Chico Buarque et Milton Nascimento.
+
+## 3Xx06WzioypZaMOzxQ3xyc · Pra não dizer que não falei das flores — Geraldo Vandré
+statut: brouillon
+sources: https://pt.wikipedia.org/wiki/Pra_N%C3%A3o_Dizer_que_N%C3%A3o_Falei_das_Flores
+
+Geraldo Vandré la présente au festival de la chanson de 1968, quelques mois avant l'Acte institutionnel n° 5 qui durcit la dictature. Le refrain appelle à ne pas attendre que les choses arrivent.
+
+Le public la préfère à la gagnante. La chanson est interdite et Vandré doit s'exiler. Elle reste un hymne de la résistance à la dictature brésilienne.
+
+## 7osKUmwWUDQT2esVjNyBTO · Gula Gula — Mari Boine
+statut: brouillon
+
+Mari Boine, chanteuse same du nord de la Norvège, a grandi à une époque où l'école imposait le norvégien et apprenait aux enfants sames à avoir honte de leur langue et de leurs traditions.
+
+Avec « Gula Gula » (1989), elle appelle à écouter la voix des ancêtres et à respecter la terre. La chanson accompagne le renouveau culturel et politique same, après la lutte contre le barrage de l'Alta (1979-1981).
+
+## 1S29RfjpARVjPc3qafRZSL · Đelem, đelem — Jarko Jovanović
+statut: brouillon
+sources: https://en.wikipedia.org/wiki/Gelem,_Gelem
+
+Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1969 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).
+
+En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge.

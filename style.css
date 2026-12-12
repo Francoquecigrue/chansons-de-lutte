@@ -22,6 +22,8 @@ button:disabled { opacity: .45; cursor: default; }
 .verso .annee { font-size: 2.6rem; font-weight: 800; color: var(--rouge); line-height: 1.1; margin-top: .3rem; }
 .alerte { font-size: .65rem; color: var(--rouge); border: 1px solid var(--rouge); padding: 0 .3rem; }
 .verso .titre { font-weight: 700; margin-top: .5rem; overflow-wrap: anywhere; }
+.verso .sous-titre, .verso .auteur { font-size: .75rem; color: #555; }
+.verso .sous-titre { font-style: italic; }
 .verso .artistes { font-size: .85rem; color: #333; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .verso .contexte { font-size: .75rem; color: #333; overflow: auto; margin: .4rem 0; }
 .verso .causes { margin-top: auto; font-size: .7rem; color: var(--gris); }

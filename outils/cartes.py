@@ -112,16 +112,22 @@ def lire_chansons():
             tardive = force == "oui"
         else:
             tardive = bool(compo and enreg) and int(enreg) - int(compo) >= ECART_TARDIF
+        incertaine = r.get("annee_incertaine", "").strip().lower() == "oui"
         cartes.append({
             "num": num,
             "id": r["id"],
             "titre": r["titre_carte"],
+            "titre_translit": r.get("titre_translit", ""),
+            "titre_fr": r.get("titre_fr", ""),
             "artistes": r["artistes"],
+            "auteur_texte": r.get("auteur_texte", ""),
             "annee": compo or r["annee_album"],
             "annee_source": "composition" if compo else "album",
             "annee_album": r["annee_album"],
+            "annee_incertaine": incertaine,
             "annee_version": enreg,
             "version_tardive": tardive,
+            "lieu": r.get("lieu", ""),
             "pays": r["pays"],
             "langue": r["langue"],
             "causes": [c for c in r["cause"].split("|") if c],
@@ -202,22 +208,29 @@ def recto(c, svg):
 
 def verso(c):
     e = html.escape
-    lieu = " · ".join(x for x in (c["pays"], c["langue"]) if x)
+    lieu = " / ".join(dict.fromkeys(x for x in (c["lieu"], c["pays"]) if x))
+    lieu = " · ".join(x for x in (lieu, c["langue"]) if x)
+    annee = c["annee"] + (" ?" if c["annee_incertaine"] else "")
     if c["annee_source"] != "composition":
         annee_note = '<div class="alerte">date d\'album, à vérifier</div>'
     elif c["annee_version"] and c["annee_version"] != c["annee"]:
-        annee_note = f'<div class="version">écrite en {e(c["annee"])} · cette version : {e(c["annee_version"])}</div>'
+        annee_note = f'<div class="version">écrite en {e(annee)} · cette version : {e(c["annee_version"])}</div>'
     elif c["version_tardive"]:
         annee_note = '<div class="version">cette version a été enregistrée bien plus tard</div>'
     else:
         annee_note = ""
+    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_fr"] and f"« {c['titre_fr']} »") if x)
+    sous_titre = f'<div class="sous-titre">{e(sous_titre)}</div>' if sous_titre else ""
+    auteur = ""
+    if c["auteur_texte"] and c["auteur_texte"] != c["artistes"]:
+        auteur = f'<div class="auteur">texte : {e(c["auteur_texte"])}</div>'
     causes = " · ".join(c["causes"])
     explicite = '<span class="explicite">E</span>' if c["explicite"] else ""
     return f"""<div class="carte verso">
   <div class="lieu">{e(lieu)}</div>
-  <div class="annee">{e(c['annee'])}</div>{annee_note}
-  <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>
-  <div class="artistes" style="font-size:{taille_artistes(c['artistes'])}mm">{e(c['artistes'])}</div>
+  <div class="annee">{e(annee)}</div>{annee_note}
+  <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{sous_titre}
+  <div class="artistes" style="font-size:{taille_artistes(c['artistes'])}mm">{e(c['artistes'])}</div>{auteur}
   <div class="contexte">{e(c['contexte'])}</div>
   <div class="pied"><span>{e(causes)}</span><span>n° {c['num']}</span></div>
 </div>"""
@@ -245,6 +258,8 @@ body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto 
 .verso .annee {{ font-size: 17mm; font-weight: 800; line-height: 1; margin: 3mm 0 1mm; color: #b3261e; }}
 .verso .alerte {{ font-size: 2.4mm; color: #b3261e; border: 0.2mm solid #b3261e; padding: 0 1mm; }}
 .verso .titre {{ font-weight: 700; margin-top: 3mm; line-height: 1.15; overflow-wrap: anywhere; }}
+.verso .sous-titre {{ font-size: 2.5mm; color: #555; margin-top: 0.8mm; font-style: italic; }}
+.verso .auteur {{ font-size: 2.4mm; color: #555; margin-top: 0.6mm; }}
 .verso .artistes {{ margin-top: 1.5mm; color: #333; line-height: 1.2; overflow-wrap: anywhere; }}
 .verso .contexte {{ font-size: 2.6mm; margin-top: 2.5mm; color: #333; line-height: 1.3; flex: 1; overflow: hidden; }}
 .verso .pied {{ width: 100%; display: flex; justify-content: space-between; font-size: 2.3mm; color: #777; gap: 2mm; text-align: left; }}

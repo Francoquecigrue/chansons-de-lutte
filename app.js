@@ -5,6 +5,9 @@ const etat = { cartes: [], revelees: new Set() };
 
 // « France (Corse) » est filtré sous « France ».
 const paysBase = (p) => (p || "").replace(/\s*\(.*\)$/, "");
+// Lieu à deux niveaux : unité territoriale / pays actuel (un seul si identiques).
+const lieuCarte = (c) => [...new Set([c.lieu, c.pays].filter(Boolean))].join(" / ");
+const anneeCarte = (c) => (c.annee || "?") + (c.annee_incertaine ? " ?" : "");
 const langues = (l) => (l || "").split(",").map((x) => x.trim()).filter(Boolean);
 
 function remplir(select, valeurs) {
@@ -29,13 +32,16 @@ function carte(c) {
     el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
     el("span", { class: "num" }, `n° ${c.num}`));
-  const lieu = [c.pays, c.langue].filter(Boolean).join(" · ");
+  const lieu = [lieuCarte(c), c.langue].filter(Boolean).join(" · ");
+  const sousTitre = [c.titre_translit, c.titre_fr && `« ${c.titre_fr} »`].filter(Boolean).join(" · ");
   const verso = el("div", { class: "face verso" },
     el("div", { class: "lieu" }, lieu),
-    el("div", { class: "annee" }, c.annee || "?"),
+    el("div", { class: "annee" }, anneeCarte(c)),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
     el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
+    sousTitre ? el("div", { class: "sous-titre" }, sousTitre) : null,
     el("div", { class: "artistes" }, c.artistes),
+    c.auteur_texte && c.auteur_texte !== c.artistes ? el("div", { class: "auteur" }, `texte : ${c.auteur_texte}`) : null,
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,
     c.histoire && c.histoire.length ? el("details", { class: "histoire" },
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),

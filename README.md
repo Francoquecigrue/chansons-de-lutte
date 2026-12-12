@@ -1,6 +1,6 @@
 # Chansons de lutte
 
-Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'artiste, le pays, la langue et le contexte. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
+Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'artiste, l'auteur du texte, le lieu, la langue et le contexte. Point bonus si un joueur trouve la langue et le lieu. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
 
 Projet indépendant, sans lien avec aucun jeu commercial existant.
 
@@ -22,19 +22,39 @@ Projet indépendant, sans lien avec aucun jeu commercial existant.
 
 Colonnes :
 
-- `id`, `uri`, `isrc`, `titre_spotify`, `album`, `date_album`, `annee_album`, `explicite`, `duree_s`, `label`, `ligne_source` : issus de l'export Spotify (`ligne_source` = numéro de ligne dans le CSV 2).
-- `titre_carte` : titre imprimé (suffixes « Remastered », « Live »… retirés). Modifiable.
-- `artistes` : séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
-- `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
+- `id`, `uri`, `isrc`, `titre_spotify`, `album`, `date_album`, `annee_album`, `explicite`, `duree_s`, `label` : métadonnées Spotify. Pour un nouveau titre, saisir seulement `id` et `uri` puis lancer `outils/spotify.py` (voir « Ajouter des titres »).
+- `ligne_source` : ordre des cartes (numéro de ligne dans le CSV d'origine ; 200 + n pour les titres ajoutés hors playlist).
+- `titre_carte` : titre imprimé, dans la langue et l'écriture d'origine (arabe, cyrillique, hébreu…).
+- `titre_translit`, `titre_fr` : translittération en alphabet latin et traduction française, affichées sous le titre. Vides si inutiles.
+- `auteur_texte` : auteur du texte (et du compositeur entre parenthèses si utile). Affiché « texte : … » s'il diffère de l'interprète.
+- `artistes` : interprètes de la version jouée, séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
+- `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Une année incertaine s'écrit quand même (année la plus probable) avec `annee_incertaine` = `oui` : le verso affiche « 1975 ? ». Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
 - `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture, le verso indique « écrite en X · cette version : Y ».
 - `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Version tardive » apparaît au recto des cartes et pendant l'écoute.
 - Ces trois colonnes ont été **pré-remplies de mémoire** pour 58 et 56 chansons : à vérifier (voir `a_verifier`).
-- `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. `pays` = pays ou région de la lutte évoquée, pas celui de l'interprète. Plusieurs causes séparées par `|`. Champ vide = inconnu.
+- `lieu` : unité territoriale la plus pertinente pour la lutte évoquée (Pays basque, Empire russe, Galicie…), pas celle de l'interprète.
+- `pays` : pays actuel correspondant (Espagne, Ukraine…). Le verso affiche « lieu / pays » ; les deux sont acceptés comme réponse.
+- `langue`, `cause` : à relire. Plusieurs causes séparées par `|`. Champ vide = inconnu.
 - `contexte` : vide, texte court du verso (environ 200 caractères maximum).
 - `verifie` : mettre `oui` une fois la ligne relue.
 - `a_verifier` : remarques (dates placeholder, titres explicites, titres à discuter, Kino, Corse, Burning Spear).
 
 Ouvrir et enregistrer en UTF-8 (LibreOffice : « Unicode (UTF-8) », séparateur virgule). Excel peut abîmer les caractères non latins.
+
+## Ajouter des titres (sans la playlist)
+
+Le jeu ne dépend plus de la playlist d'origine. Pour ajouter un titre :
+
+1. Ajouter une ligne dans `data/chansons.csv` avec `id` (identifiant Spotify du morceau, dans `open.spotify.com/track/<id>`), `uri` (`spotify:track:<id>`) et les champs éditoriaux.
+2. Remplir les métadonnées avec l'API Spotify. Les identifiants ne sont jamais commités : ils passent par l'environnement.
+
+```
+export SPOTIFY_CLIENT_ID=...       # application du tableau de bord Spotify
+export SPOTIFY_CLIENT_SECRET=...
+python3 outils/spotify.py --essai  # vérifier
+python3 outils/spotify.py          # complète les lignes dont l'isrc est vide
+python3 outils/cartes.py
+```
 
 ## Les histoires `data/histoires.md`
 
