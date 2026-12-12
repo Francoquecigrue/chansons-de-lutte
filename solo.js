@@ -38,6 +38,7 @@ function suivante() {
   solo.courante = solo.pioche.pop();
   solo.phase = "ecoute";
   etat.idCourant = solo.courante.id;
+  etat.joue = false; disques(false);
   afficherSolo();
   if (appareilCible()) lire(); // le clic sur le bouton vaut geste utilisateur
 }
@@ -89,16 +90,19 @@ function el(tag, attrs = {}, ...enfants) {
 
 function afficherSolo() {
   const record = localStorage.getItem(CLE_RECORD);
-  $("#solo-score").textContent = solo.phase === "attente"
-    ? (record !== null ? `Record : 10 chansons avec ${record} erreur(s).` : "")
-    : `${solo.places}/${OBJECTIF} placées · ${solo.erreurs} erreur${solo.erreurs > 1 ? "s" : ""}`;
+  const case_ = (valeur, nom) => el("div", {}, el("b", {}, String(valeur)), el("span", {}, nom));
+  $("#solo-score").replaceChildren(...(solo.phase === "attente"
+    ? (record !== null ? [case_(record, "erreurs (record)")] : [])
+    : [case_(`${solo.places}/${OBJECTIF}`, "placées"), case_(solo.erreurs, solo.erreurs > 1 ? "erreurs" : "erreur"),
+       ...(record !== null ? [case_(record, "record")] : [])]));
+  $("#solo-nouvelle").textContent = solo.phase === "attente" ? "Nouvelle partie" : "Recommencer";
 
   const ecoute = solo.phase === "ecoute";
   $("#solo-mystere").hidden = !ecoute;
   $("#solo-tardive").hidden = !(ecoute && solo.courante?.version_tardive);
   $("#solo-aide").textContent = appareilCible()
-    ? "Choisissez « Placer ici » à l'endroit où cette chanson se situe dans le temps."
-    : "Connectez-vous et choisissez où jouer le son (étapes 1 et 2) pour entendre la chanson.";
+    ? "Touchez « Placer ici » à l'endroit où cette chanson se situe dans le temps."
+    : "Ouvrez les Réglages pour vous connecter et choisir où jouer le son.";
 
   // Résultat de la dernière carte, avec son histoire.
   const res = $("#solo-resultat");
@@ -138,11 +142,9 @@ function afficherSolo() {
 function soloMajBoutons() {
   const pret = !!appareilCible() && solo.phase === "ecoute";
   $("#solo-lecture").disabled = !pret;
-  $("#solo-pause").disabled = !pret;
 }
 
 $("#solo-nouvelle").addEventListener("click", nouvellePartie);
 $("#solo-suivante").addEventListener("click", suivante);
-$("#solo-lecture").addEventListener("click", lire);
-$("#solo-pause").addEventListener("click", pause);
+$("#solo-lecture").addEventListener("click", lecturePause);
 afficherSolo();

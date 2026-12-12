@@ -3,73 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c8102e">
 <title>Chansons de lutte — jouer</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="entete">
-  <h1>Chansons de lutte</h1>
-  <p>Lecture à l'aveugle : le titre n'est affiché qu'à la demande. <a href="./">Voir les cartes</a></p>
+  <h1><a href="./">Chansons de lutte</a></h1>
 </header>
 
 <main class="jeu">
-  <section class="bloc" id="bloc-connexion">
-    <h2>1. Connexion Spotify (compte Premium)</h2>
+  <div class="barre" id="barre">
+    <span class="voyant" aria-hidden="true"></span>
+    <span id="resume">Non connecté à Spotify.</span>
+    <button type="button" id="ouvrir-reglages">Réglages</button>
+  </div>
+
+  <div class="message" id="message" role="alert" hidden>
+    <span id="message-texte"></span>
+    <button type="button" class="secondaire" id="fermer-message" aria-label="Fermer">×</button>
+  </div>
+
+  <details class="bloc reglages" id="reglages">
+    <summary>Réglages</summary>
+
+    <h3>Connexion Spotify (compte Premium)</h3>
     <div class="ligne" id="ligne-client">
       <input type="text" id="client-id" placeholder="Client ID de l'application Spotify" autocomplete="off" spellcheck="false">
     </div>
-    <p class="etat">URI de redirection à déclarer dans le tableau de bord Spotify :<br><code id="uri-redirection"></code></p>
+    <p class="etat" id="note-redirection">URI de redirection à déclarer dans le tableau de bord Spotify :<br><code id="uri-redirection"></code></p>
     <div class="ligne">
       <button type="button" id="connexion">Se connecter</button>
       <button type="button" id="deconnexion" class="secondaire cache">Se déconnecter</button>
       <span class="etat" id="etat-connexion">Non connecté.</span>
     </div>
-  </section>
 
-  <section class="bloc">
-    <h2>2. Où jouer le son</h2>
-    <div class="ligne">
-      <label><input type="radio" name="mode" value="sdk" checked> Dans ce navigateur (Web Playback SDK)</label>
+    <h3>Où jouer le son</h3>
+    <div class="choix">
+      <label><input type="radio" name="mode" value="sdk" checked> Dans ce navigateur (ordinateur)</label>
       <label><input type="radio" name="mode" value="connect"> Sur un appareil Spotify (téléphone, enceinte)</label>
     </div>
-    <div class="ligne" id="ligne-appareils" hidden>
+    <div class="ligne" id="ligne-appareils" style="margin-top:.6rem" hidden>
       <select id="appareils"></select>
       <button type="button" id="rafraichir-appareils" class="secondaire">Actualiser</button>
     </div>
     <p class="etat" id="etat-lecteur">Lecteur non initialisé.</p>
-  </section>
+  </details>
 
-  <section class="bloc">
-    <h2>3. Mode de jeu</h2>
-    <div class="ligne">
-      <label><input type="radio" name="jeu" value="cartes" checked> Avec les cartes imprimées</label>
-      <label><input type="radio" name="jeu" value="solo"> Solo : classer 10 chansons</label>
-    </div>
-  </section>
+  <div class="onglets" role="radiogroup" aria-label="Mode de jeu">
+    <label><input type="radio" name="jeu" value="cartes" checked> Avec les cartes</label>
+    <label><input type="radio" name="jeu" value="solo"> Solo</label>
+  </div>
 
   <div id="partie-cartes">
   <section class="bloc">
-    <h2>4. Choisir une carte</h2>
-    <div class="ligne">
-      <button type="button" id="scanner">Scanner un QR code</button>
-      <button type="button" id="hasard" class="secondaire">Carte au hasard</button>
-    </div>
+    <button type="button" id="scanner" class="grand">Scanner une carte</button>
     <video id="video" class="cache" playsinline muted></video>
-    <div class="ligne" style="margin-top:.6rem">
-      <input type="text" id="saisie" placeholder="ou coller un lien, une URI ou un identifiant Spotify" spellcheck="false">
-      <button type="button" id="valider" class="secondaire">OK</button>
-    </div>
-    <p class="etat" id="etat-carte">Aucune carte choisie.</p>
+    <details class="autres">
+      <summary>Autres façons de choisir</summary>
+      <div class="ligne centre">
+        <button type="button" id="hasard" class="secondaire">Carte au hasard</button>
+      </div>
+      <div class="ligne">
+        <input type="text" id="saisie" placeholder="Coller un lien ou une URI Spotify" spellcheck="false">
+        <button type="button" id="valider" class="secondaire">OK</button>
+      </div>
+    </details>
   </section>
 
   <section class="bloc">
-    <h2>5. Écouter, deviner, révéler</h2>
+    <p id="etat-carte">Aucune carte choisie</p>
     <div class="disque" id="disque" aria-hidden="true"></div>
-    <p class="badge-tardive" id="tardive" hidden><strong><svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg> Version tardive</strong> : la chanson a été écrite au moins 20 ans avant cet enregistrement.</p>
-    <div class="ligne" style="justify-content:center">
-      <button type="button" id="lecture" disabled>Lire</button>
-      <button type="button" id="pause" class="secondaire" disabled>Pause</button>
-      <button type="button" id="reveler" class="secondaire" disabled>Révéler</button>
+    <p class="badge-tardive" id="tardive" hidden><strong><svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg> Version tardive</strong><br>écrite au moins 20 ans avant cet enregistrement</p>
+    <div class="commandes">
+      <button type="button" id="lecture" class="grand" disabled>Lire</button>
+      <button type="button" id="reveler" class="grand noir" disabled>Révéler</button>
     </div>
     <div id="revelation" class="cache revelation"></div>
   </section>
@@ -77,34 +85,29 @@
 
   <div id="partie-solo" hidden>
   <section class="bloc">
-    <h2>4. Solo</h2>
-    <p class="etat" id="solo-consigne">Écoutez chaque chanson et placez-la au bon endroit de votre ligne du temps. On classe l'année d'écriture de la chanson, pas celle de l'enregistrement : le sablier signale les versions enregistrées au moins 20 ans après l'écriture. Objectif : 10 chansons bien placées, avec le moins d'erreurs possible.</p>
-    <div class="ligne">
-      <button type="button" id="solo-nouvelle">Nouvelle partie</button>
-      <span class="etat" id="solo-score"></span>
-    </div>
+    <h2>Solo : 10 chansons</h2>
+    <p class="etat" id="solo-consigne">Écoutez chaque chanson et placez-la sur votre ligne du temps. On classe l'année d'écriture, pas celle de l'enregistrement. Objectif : 10 chansons bien placées, avec le moins d'erreurs possible.</p>
+    <div class="score" id="solo-score"></div>
+    <button type="button" id="solo-nouvelle" class="grand">Nouvelle partie</button>
   </section>
 
   <section class="bloc" id="solo-jeu" hidden>
     <div id="solo-mystere">
       <div class="disque" id="solo-disque" aria-hidden="true"></div>
-      <div class="ligne" style="justify-content:center">
-        <button type="button" id="solo-lecture">Lire</button>
-        <button type="button" id="solo-pause" class="secondaire">Pause</button>
-      </div>
-      <p class="badge-tardive" id="solo-tardive" hidden><strong><svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg> Version tardive</strong> : la chanson a été écrite au moins 20 ans avant cet enregistrement.</p>
+      <p class="badge-tardive" id="solo-tardive" hidden><strong><svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg> Version tardive</strong><br>écrite au moins 20 ans avant cet enregistrement</p>
+      <button type="button" id="solo-lecture" class="grand">Lire</button>
       <p class="etat" id="solo-aide" style="text-align:center"></p>
     </div>
     <div id="solo-resultat" class="revelation" hidden></div>
-    <div class="ligne" style="justify-content:center"><button type="button" id="solo-suivante" hidden>Chanson suivante</button></div>
+    <button type="button" id="solo-suivante" class="grand" style="margin-top:1rem" hidden>Chanson suivante</button>
     <h3 class="sous-titre">Ma ligne du temps</h3>
     <ol id="solo-ligne" class="frise"></ol>
   </section>
   </div>
 
-  <section class="bloc">
+  <section class="bloc" id="bloc-journal" hidden>
     <h2>Journal de test</h2>
-    <p class="etat">Ne contient jamais le titre joué. À copier pour signaler un problème.</p>
+    <p class="etat">Ne contient jamais le titre joué. À copier pour signaler un problème. Affiché grâce à <code>?debug</code> ; <code>?debug=0</code> le masque.</p>
     <div id="journal"></div>
     <div class="ligne" style="margin-top:.5rem"><button type="button" id="copier-journal" class="secondaire">Copier le journal</button></div>
   </section>

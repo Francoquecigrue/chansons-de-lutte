@@ -24,6 +24,7 @@ function el(tag, attrs = {}, ...enfants) {
 function carte(c) {
   const visible = !$("#f-cacher").checked || etat.revelees.has(c.id);
   const recto = el("div", { class: "face recto" },
+    el("span", { class: "marque" }, "Chansons de lutte"),
     el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
     el("span", { class: "num" }, `n° ${c.num}`));
@@ -39,7 +40,7 @@ function carte(c) {
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),
       c.histoire.map((t) => el("p", {}, t)),
       c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, "Texte provisoire, en cours de vérification.") : null) : null,
-    blocCauses(c));
+    (() => { const b = blocCauses(c); b.append(el("span", { class: "num-carte" }, `n° ${c.num}`)); return b; })());
   return el("article", { class: "carte" + (visible ? " revelee" : ""), "data-id": c.id },
     visible ? verso : recto,
     el("div", { class: "actions" },

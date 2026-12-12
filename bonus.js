@@ -10,14 +10,14 @@ function blocBonus(c) {
   };
   const ligne = (cls, code, txt) => { const s = n("span", cls); s.append(drapeau(code), txt); return s; };
   const lieu = n("div", "case-bonus");
-  lieu.append(n("span", "etiquette", "📍 Lieu"));
+  lieu.append(n("span", "etiquette", "Lieu"));
   if (c.lieu && c.pays && c.lieu !== c.pays) {
     lieu.append(ligne("valeur", c.drapeau_lieu, c.lieu), ligne("sous", c.drapeau_pays, c.pays));
   } else {
     lieu.append(ligne("valeur", c.lieu ? c.drapeau_lieu : c.drapeau_pays, c.lieu || c.pays || "—"));
   }
   const langue = n("div", "case-bonus");
-  langue.append(n("span", "etiquette", "💬 Langue"), n("span", "valeur", c.langue || "—"));
+  langue.append(n("span", "etiquette", "Langue"), n("span", "valeur", c.langue || "—"));
   const b = n("div", "bonus");
   b.append(lieu, langue);
   return b;
@@ -42,15 +42,19 @@ function blocPersonnes(c) {
   return d;
 }
 
-// Pictogrammes des causes (vendor/icones), le nom de la cause en infobulle.
+// Causes comme au verso imprimé : pastille noire, pictogramme rouge (vendor/icones) et nom.
 function blocCauses(c) {
   const d = document.createElement("div"); d.className = "causes";
   (c.causes || []).forEach((cause, i) => {
+    const s = document.createElement("span"); s.className = "cause";
     const nom = (c.icones || [])[i];
-    if (!nom) return;
-    const img = document.createElement("img");
-    img.src = `vendor/icones/${nom}.svg`; img.alt = cause; img.title = cause; img.className = "picto";
-    d.append(img);
+    if (nom) {
+      const p = document.createElement("span"); p.className = "picto"; p.setAttribute("aria-hidden", "true");
+      p.style.setProperty("--icone", `url("vendor/icones/${nom}.svg")`);
+      s.append(p);
+    }
+    s.append(cause);
+    d.append(s);
   });
   return d;
 }
