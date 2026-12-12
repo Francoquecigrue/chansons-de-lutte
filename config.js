@@ -1,6 +1,5 @@
 // Client ID de l'application Spotify (tableau de bord développeur).
-// Règle du projet : aucun identifiant Spotify n'est commité. Laisser vide :
-// le Client ID se saisit une fois dans les Réglages de jouer.html et reste
-// mémorisé dans ce navigateur. Ne jamais mettre ici le « Client secret » :
-// le flux PKCE n'en a pas besoin.
-window.SPOTIFY_CLIENT_ID = "";
+// Ce n'est pas un secret : Arnaud a autorisé sa publication (12/12/2026).
+// Ne jamais mettre ici le « Client secret » ni un jeton : le flux PKCE n'en a pas besoin.
+// Laisser vide pour saisir le Client ID dans les Réglages (il est alors gardé dans ce navigateur).
+window.SPOTIFY_CLIENT_ID = "a275ef72170f430eb257d9452e198e42";
