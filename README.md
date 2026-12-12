@@ -25,8 +25,8 @@ Colonnes :
 - `id`, `uri`, `isrc`, `titre_spotify`, `album`, `date_album`, `annee_album`, `explicite`, `duree_s`, `label` : métadonnées Spotify. Pour un nouveau titre, saisir seulement `id` et `uri` puis lancer `outils/spotify.py` (voir « Ajouter des titres »).
 - `ligne_source` : ordre des cartes (numéro de ligne dans le CSV d'origine ; 200 + n pour les titres ajoutés hors playlist).
 - `titre_carte` : titre imprimé, dans la langue et l'écriture d'origine (arabe, cyrillique, hébreu…).
-- `titre_translit`, `titre_fr` : translittération en alphabet latin et traduction française, affichées sous le titre. Vides si inutiles.
-- `auteur_texte` : auteur du texte (et du compositeur entre parenthèses si utile). Affiché « texte : … » s'il diffère de l'interprète.
+- `titre_translit`, `titre_traduit` : translittération en alphabet latin et traduction française, affichées sous le titre. Vides si inutiles.
+- `auteurs` : auteur du texte (et du compositeur entre parenthèses si utile). Affiché « texte : … » s'il diffère de l'interprète.
 - `artistes` : interprètes de la version jouée, séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
 - `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Une année incertaine s'écrit quand même (année la plus probable) avec `annee_incertaine` = `oui` : le verso affiche « 1975 ? ». Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
 - `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture, le verso indique « écrite en X · cette version : Y ».

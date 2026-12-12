@@ -118,9 +118,9 @@ def lire_chansons():
             "id": r["id"],
             "titre": r["titre_carte"],
             "titre_translit": r.get("titre_translit", ""),
-            "titre_fr": r.get("titre_fr", ""),
+            "titre_traduit": r.get("titre_traduit", ""),
             "artistes": r["artistes"],
-            "auteur_texte": r.get("auteur_texte", ""),
+            "auteurs": r.get("auteurs", ""),
             "annee": compo or r["annee_album"],
             "annee_source": "composition" if compo else "album",
             "annee_album": r["annee_album"],
@@ -219,11 +219,11 @@ def verso(c):
         annee_note = '<div class="version">cette version a été enregistrée bien plus tard</div>'
     else:
         annee_note = ""
-    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_fr"] and f"« {c['titre_fr']} »") if x)
+    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_traduit"] and f"« {c['titre_traduit']} »") if x)
     sous_titre = f'<div class="sous-titre">{e(sous_titre)}</div>' if sous_titre else ""
     auteur = ""
-    if c["auteur_texte"] and c["auteur_texte"] != c["artistes"]:
-        auteur = f'<div class="auteur">texte : {e(c["auteur_texte"])}</div>'
+    if c["auteurs"] and c["auteurs"] != c["artistes"]:
+        auteur = f'<div class="auteur">texte : {e(c["auteurs"])}</div>'
     causes = " · ".join(c["causes"])
     explicite = '<span class="explicite">E</span>' if c["explicite"] else ""
     return f"""<div class="carte verso">

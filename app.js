@@ -33,7 +33,7 @@ function carte(c) {
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
     el("span", { class: "num" }, `n° ${c.num}`));
   const lieu = [lieuCarte(c), c.langue].filter(Boolean).join(" · ");
-  const sousTitre = [c.titre_translit, c.titre_fr && `« ${c.titre_fr} »`].filter(Boolean).join(" · ");
+  const sousTitre = [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · ");
   const verso = el("div", { class: "face verso" },
     el("div", { class: "lieu" }, lieu),
     el("div", { class: "annee" }, anneeCarte(c)),
@@ -41,7 +41,7 @@ function carte(c) {
     el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
     sousTitre ? el("div", { class: "sous-titre" }, sousTitre) : null,
     el("div", { class: "artistes" }, c.artistes),
-    c.auteur_texte && c.auteur_texte !== c.artistes ? el("div", { class: "auteur" }, `texte : ${c.auteur_texte}`) : null,
+    c.auteurs && c.auteurs !== c.artistes ? el("div", { class: "auteur" }, `texte : ${c.auteurs}`) : null,
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,
     c.histoire && c.histoire.length ? el("details", { class: "histoire" },
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),
