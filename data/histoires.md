@@ -286,10 +286,14 @@ Traduit dans de nombreuses langues, il fait le tour du mouvement ouvrier ; en Es
 
 ## 4Dgus4Z1Dtbkv3BOnuwFf5 · This Is Not a Song, It's an Outburst: Or, the Establishment Blues — Rodriguez
 statut: brouillon
+sources: https://www.okayafrica.com/rodriguez-and-the-south-african-legacy-of-cold-fact/216455 ; https://mg.co.za/friday/2023-08-24-the-bittersweet-taste-left-by-sugar-man ; https://en.wikipedia.org/wiki/Cold_Fact
+note: l'influence sur les musiciens afrikaners contestataires vient surtout du documentaire « Searching for Sugar Man » ; public surtout blanc
 
-Sixto Rodriguez, ouvrier et chanteur de Detroit, enregistre en 1970 l'album « Cold Fact », qui ne se vend pas aux États-Unis. Cette chanson est un catalogue rageur des injustices de l'Amérique de l'époque : racisme, guerre, pouvoir de l'argent.
+Sixto Rodriguez, ouvrier et chanteur de Detroit, enregistre en 1970 l'album « Cold Fact ». Cette chanson de deux minutes est un coup de gueule contre l'ordre établi : racisme, guerre, police, pouvoir de l'argent. L'album ne se vend presque pas aux États-Unis.
 
-L'album devient culte en Afrique du Sud, où certaines chansons sont censurées et où une partie de la jeunesse blanche opposée à l'apartheid en fait un symbole, comme le raconte le documentaire « Searching for Sugar Man » (2012).
+En Afrique du Sud, il sort en 1971 et circule de main en main. La SABC, radio d'État de l'apartheid, l'interdit, officiellement à cause de la drogue évoquée dans « Sugar Man », et des disques promotionnels sont rayés pour rendre certains titres impossibles à diffuser. Dans un pays coupé du monde par la censure, puis par le boycott culturel voté par l'ONU en 1980, l'interdiction rend le disque encore plus recherché.
+
+« The Establishment Blues » devient un hymne pour une partie de la jeunesse, surtout blanche, qui rejette l'apartheid et le conservatisme. D'après le documentaire « Searching for Sugar Man » (2012), des musiciens afrikaners contestataires des années 1980 disent lui devoir leur envie de se révolter. Rodriguez, que les Sud-Africains croyaient mort, y fait une tournée triomphale en 1998.
 
 ## 2WfXI9I4MgPmJXQpH6G3X0 · Adékalom — Danyèl Waro
 statut: brouillon
