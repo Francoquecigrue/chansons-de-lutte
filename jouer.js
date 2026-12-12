@@ -19,7 +19,8 @@ const etat = { cartes: [], idCourant: null, player: null, deviceSdk: null, flux:
   if (p.has("debug")) {
     if (p.get("debug") === "0") localStorage.removeItem("cdl.debug"); else localStorage.setItem("cdl.debug", "1");
   }
-  $("#bloc-journal").hidden = localStorage.getItem("cdl.debug") !== "1";
+  const bloc = $("#bloc-journal");
+  if (bloc) bloc.hidden = localStorage.getItem("cdl.debug") !== "1";
 })();
 
 function log(msg, niveau = "info") {
@@ -32,6 +33,7 @@ function log(msg, niveau = "info") {
 }
 
 function afficherMessage(texte) {
+  if (!$("#message")) return; // ancienne page encore en cache
   $("#message-texte").textContent = texte;
   $("#message").hidden = !texte;
 }
@@ -338,6 +340,7 @@ function majBoutons() {
 
 // Barre d'état : connexion et appareil. Les réglages restent ouverts tant que le jeu n'est pas prêt.
 function majBarre() {
+  if (!$("#barre")) return; // ancienne page encore en cache
   const appareil = appareilCible();
   let texte;
   if (!etat.connecte) texte = "Non connecté à Spotify.";
@@ -352,7 +355,7 @@ function majBarre() {
 async function majConnexion() {
   const t = await jeton();
   etat.connecte = !!t;
-  $("#note-redirection").hidden = !!t;
+  if ($("#note-redirection")) $("#note-redirection").hidden = !!t;
   majBarre();
   $("#connexion").classList.toggle("cache", !!t);
   $("#deconnexion").classList.toggle("cache", !t);
@@ -413,11 +416,11 @@ async function demarrer() {
   $("#valider").addEventListener("click", () => choisir(extraireId($("#saisie").value), "saisie"));
   $("#saisie").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#valider").click(); });
   $("#lecture").addEventListener("click", lecturePause);
-  $("#ouvrir-reglages").addEventListener("click", () => {
+  $("#ouvrir-reglages")?.addEventListener("click", () => {
     const r = $("#reglages"); r.open = !r.open;
     if (r.open) r.scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  $("#fermer-message").addEventListener("click", () => afficherMessage(""));
+  $("#fermer-message")?.addEventListener("click", () => afficherMessage(""));
   $("#reveler").addEventListener("click", reveler);
   $("#copier-journal").addEventListener("click", () => navigator.clipboard.writeText($("#journal").textContent).then(() => log("Journal copié.")));
   window.addEventListener("hashchange", () => { const id = extraireId(location.hash); if (id && id !== etat.idCourant) choisir(id, "lien"); });
