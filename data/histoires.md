@@ -685,14 +685,6 @@ Chanson d'amour représentant le Portugal à l'Eurovision 1974. Rien de politiqu
 
 Le 24 avril 1974 à 22 h 55, sa diffusion sur une radio de Lisbonne sert de premier signal aux militaires du Mouvement des forces armées pour lancer le coup d'État. Peu après minuit, « Grândola, Vila Morena » confirme le déclenchement de la révolution des Œillets.
 
-## 0HpSdqXsMkUB5z0GmXybYy · Al vent — Raimon
-statut: brouillon
-sources: https://ca.wikipedia.org/wiki/Al_vent
-
-Raimon, jeune chanteur de Xàtiva (pays valencien), écrit « Al vent » en 1959, en catalan, langue réprimée par le franquisme.
-
-La chanson lance la Nova Cançó, mouvement de chanson en catalan contre la dictature, dont fera partie Lluís Llach. Raimon est souvent censuré et ses concerts interdits.
-
 ## 0vJWiAk6lOEsYEwF4pyZLf · ¡Me gritaron negra! — Victoria Santa Cruz
 statut: brouillon
 note: année à vérifier

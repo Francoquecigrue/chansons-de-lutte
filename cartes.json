@@ -2780,39 +2780,6 @@
  },
  {
   "num": 90,
-  "id": "0HpSdqXsMkUB5z0GmXybYy",
-  "titre": "Al vent",
-  "titre_translit": "",
-  "titre_traduit": "Au vent",
-  "artistes": "Raimon",
-  "auteurs": "Raimon",
-  "annee": "1959",
-  "annee_source": "composition",
-  "annee_album": "",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Pays valencien",
-  "pays": "Espagne",
-  "langue": "catalan",
-  "causes": [
-   "dictature et répression",
-   "langues et peuples minorisés"
-  ],
-  "contexte": "Première chanson de la Nova Cançó, mouvement de chanson en catalan contre le franquisme.",
-  "explicite": false,
-  "histoire": [
-   "Raimon, jeune chanteur de Xàtiva (pays valencien), écrit « Al vent » en 1959, en catalan, langue réprimée par le franquisme.",
-   "La chanson lance la Nova Cançó, mouvement de chanson en catalan contre la dictature, dont fera partie Lluís Llach. Raimon est souvent censuré et ses concerts interdits."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://ca.wikipedia.org/wiki/Al_vent"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 91,
   "id": "0vJWiAk6lOEsYEwF4pyZLf",
   "titre": "¡Me gritaron negra!",
   "titre_translit": "",
@@ -2842,7 +2809,7 @@
   "qr_version": 6
  },
  {
-  "num": 92,
+  "num": 91,
   "id": "53WTHioMa93rWTmLKdtuyV",
   "titre": "Techos de cartón",
   "titre_translit": "",
@@ -2873,7 +2840,7 @@
   "qr_version": 6
  },
  {
-  "num": 93,
+  "num": 92,
   "id": "23ibUqoOsNdiOymw2fqGeH",
   "titre": "Sólo le pido a Dios",
   "titre_translit": "",
@@ -2906,7 +2873,7 @@
   "qr_version": 6
  },
  {
-  "num": 94,
+  "num": 93,
   "id": "2jyi1Y6NDZWLNnkQkzrggE",
   "titre": "Cálice",
   "titre_translit": "",
@@ -2938,7 +2905,7 @@
   "qr_version": 6
  },
  {
-  "num": 95,
+  "num": 94,
   "id": "3Xx06WzioypZaMOzxQ3xyc",
   "titre": "Pra não dizer que não falei das flores",
   "titre_translit": "",
@@ -2970,7 +2937,7 @@
   "qr_version": 6
  },
  {
-  "num": 96,
+  "num": 95,
   "id": "7osKUmwWUDQT2esVjNyBTO",
   "titre": "Gula Gula",
   "titre_translit": "",
@@ -3001,7 +2968,7 @@
   "qr_version": 6
  },
  {
-  "num": 97,
+  "num": 96,
   "id": "1S29RfjpARVjPc3qafRZSL",
   "titre": "Đelem, đelem",
   "titre_translit": "",
@@ -3034,7 +3001,7 @@
   "qr_version": 6
  },
  {
-  "num": 98,
+  "num": 97,
   "id": "77mF010KCnHfBoIOYDcUwS",
   "titre": "Go Down Moses",
   "titre_translit": "",
@@ -3066,7 +3033,7 @@
   "qr_version": 6
  },
  {
-  "num": 99,
+  "num": 98,
   "id": "52PY6oFEWD1ayhU3GZXSVv",
   "titre": "Le Chant des ouvriers",
   "titre_translit": "",
@@ -3098,7 +3065,7 @@
   "qr_version": 6
  },
  {
-  "num": 100,
+  "num": 99,
   "id": "4pwt5yTg2kIiAzmMvKzEmL",
   "titre": "La Adelita",
   "titre_translit": "",
@@ -3131,7 +3098,7 @@
   "qr_version": 6
  },
  {
-  "num": 101,
+  "num": 100,
   "id": "4195rtDurqMQNTumiEuQLK",
   "titre": "Смело, товарищи, в ногу",
   "titre_translit": "Smelo, tovarichtchi, v nogou",
@@ -3164,7 +3131,7 @@
   "qr_version": 6
  },
  {
-  "num": 102,
+  "num": 101,
   "id": "277rtLKNLyqm5cx1tvlMBU",
   "titre": "قسما",
   "titre_translit": "Qassaman",
@@ -3197,7 +3164,7 @@
   "qr_version": 6
  },
  {
-  "num": 103,
+  "num": 102,
   "id": "3aGU0SQ05rKVm0hX52yYub",
   "titre": "À bas l'État policier",
   "titre_translit": "",
@@ -3228,7 +3195,7 @@
   "qr_version": 6
  },
  {
-  "num": 104,
+  "num": 103,
   "id": "4CuIXsZWfy6ozGNOkLSFjf",
   "titre": "Gia tài của mẹ",
   "titre_translit": "",
@@ -3260,7 +3227,7 @@
   "qr_version": 6
  },
  {
-  "num": 105,
+  "num": 104,
   "id": "0CkyQsfOn19oBcLO83NFHR",
   "titre": "שיר לשלום",
   "titre_translit": "Shir LaShalom",
@@ -3292,7 +3259,7 @@
   "qr_version": 6
  },
  {
-  "num": 106,
+  "num": 105,
   "id": "0nITh1pXAthtYxfl4nwiLK",
   "titre": "Kalfou Danjere",
   "titre_translit": "",
@@ -3322,7 +3289,7 @@
   "qr_version": 6
  },
  {
-  "num": 107,
+  "num": 106,
   "id": "0uV5k4guT9K6hBRR73Md7P",
   "titre": "Bury My Heart at Wounded Knee",
   "titre_translit": "",
@@ -3352,7 +3319,7 @@
   "qr_version": 6
  },
  {
-  "num": 108,
+  "num": 107,
   "id": "18wklfmBgSFXM3gq3cazOn",
   "titre": "Darah Juang",
   "titre_translit": "",
@@ -3382,7 +3349,7 @@
   "qr_version": 6
  },
  {
-  "num": 109,
+  "num": 108,
   "id": "4dovvvSA1ImJfHvbxb1wgE",
   "titre": "Clandestino",
   "titre_translit": "",
@@ -3413,7 +3380,7 @@
   "qr_version": 6
  },
  {
-  "num": 110,
+  "num": 109,
   "id": "4LATmdLm6VtLmhIMfsdeRT",
   "titre": "Douce France",
   "titre_translit": "",
@@ -3446,7 +3413,7 @@
   "qr_version": 6
  },
  {
-  "num": 111,
+  "num": 110,
   "id": "6WgBIPHwkQhCqMNnR5hQCN",
   "titre": "Streets of Philadelphia",
   "titre_translit": "",
@@ -3476,7 +3443,7 @@
   "qr_version": 6
  },
  {
-  "num": 112,
+  "num": 111,
   "id": "01uqI4H13Gsd8Lyl1EYd8H",
   "titre": "Same Love",
   "titre_translit": "",
@@ -3508,7 +3475,7 @@
   "qr_version": 6
  },
  {
-  "num": 113,
+  "num": 112,
   "id": "0aEIxHe0MJRIMmdYs1t9D6",
   "titre": "Tencere Tava Havası",
   "titre_translit": "",
@@ -3538,7 +3505,7 @@
   "qr_version": 6
  },
  {
-  "num": 114,
+  "num": 113,
   "id": "3KkrS7aK3FC5XF478utUeZ",
   "titre": "Un violador en tu camino",
   "titre_translit": "",
@@ -3570,7 +3537,7 @@
   "qr_version": 6
  },
  {
-  "num": 115,
+  "num": 114,
   "id": "3iVcZ5G6tvkXZkZKlMpIUs",
   "titre": "Alright",
   "titre_translit": "",
@@ -3602,7 +3569,7 @@
   "qr_version": 6
  },
  {
-  "num": 116,
+  "num": 115,
   "id": "1CtAzw53AIXKjAemxy4b1j",
   "titre": "Beds Are Burning",
   "titre_translit": "",
@@ -3635,7 +3602,7 @@
   "qr_version": 6
  },
  {
-  "num": 117,
+  "num": 116,
   "id": "7y6JN3h9lQNaODRPzxtAKu",
   "titre": "J'ai deux passions (la fanfare, la révolution)",
   "titre_translit": "",
