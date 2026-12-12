@@ -337,14 +337,6 @@ Deuxième partie de « An Heol a zo glaz » (« Le soleil est vert »), suite de
 
 De 1978 à 1981, les habitants s'opposent à l'enquête publique : barricades, affrontements quotidiens avec les gendarmes mobiles, soutien de toute la Bretagne. François Mitterrand abandonne le projet après son élection en 1981. Plogoff reste un symbole de la lutte antinucléaire en France.
 
-## 4kuVdlsLbfQyfn71k9umvI · Casca l'uliva — Serena Rispoli, Debora Di Gilio
-statut: brouillon
-note: origine et date à documenter
-
-Chant traditionnel des cueilleuses d'olives du Sud de l'Italie, interprété ici par Serena Rispoli et Debora Di Gilio.
-
-Ces chants accompagnaient un travail saisonnier pénible et mal payé, souvent fait par des femmes, et en racontaient la dureté. Le texte et la date d'origine restent à documenter.
-
 ## 4dHzBEg7c46vcm5R6ZxJla · Die Gedanken sind frei — Pete Seeger
 statut: brouillon
 
@@ -651,6 +643,14 @@ sources: https://en.wikipedia.org/wiki/Oi_u_luzi_chervona_kalyna
 Chant des fusiliers de la Sitch, unité de volontaires ukrainiens de l'armée austro-hongroise, écrit en 1914 par Stepan Tcharnetsky. La viorne rouge (kalyna) symbolise l'Ukraine. Le chant est interdit sous l'URSS.
 
 Fin février 2022, au début de l'invasion russe, Andriy Khlyvnyuk, chanteur du groupe Boombox engagé dans la défense territoriale, le chante a cappella en uniforme à Kyiv. La vidéo fait le tour du monde.
+
+## 0HmpLLNCHGKwZ2EAs23Xey · Fischia il vento — Modena City Ramblers
+statut: brouillon
+sources: https://it.wikipedia.org/wiki/Fischia_il_vento
+
+Le médecin Felice Cascione, chef partisan communiste en Ligurie, écrit le texte fin 1943 sur l'air de la chanson soviétique « Katioucha ». Il est tué par les fascistes en janvier 1944.
+
+Avec « Bella ciao », c'est le grand chant de la Résistance italienne, plus marqué politiquement (« le soleil de l'avenir »). La version de la carte est celle du groupe folk-rock Modena City Ramblers (1994).
 
 ## 3JvrelQ6lXF8Z3GnMRSiQF · Contessa — Paolo Pietrangeli
 statut: brouillon

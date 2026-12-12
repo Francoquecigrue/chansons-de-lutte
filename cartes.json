@@ -1340,37 +1340,6 @@
  },
  {
   "num": 44,
-  "id": "4kuVdlsLbfQyfn71k9umvI",
-  "titre": "Casca l'uliva",
-  "titre_translit": "",
-  "titre_traduit": "L'olive tombe",
-  "artistes": "Serena Rispoli, Debora Di Gilio",
-  "auteurs": "traditionnel",
-  "annee": "1950",
-  "annee_source": "composition",
-  "annee_album": "2025",
-  "annee_incertaine": true,
-  "annee_version": "2025",
-  "version_tardive": true,
-  "lieu": "Italie du Sud",
-  "pays": "Italie",
-  "langue": "italien",
-  "causes": [
-   "mouvement ouvrier",
-   "féminisme"
-  ],
-  "contexte": "Chant des cueilleuses d'olives du Sud de l'Italie.",
-  "explicite": false,
-  "histoire": [
-   "Chant traditionnel des cueilleuses d'olives du Sud de l'Italie, interprété ici par Serena Rispoli et Debora Di Gilio.",
-   "Ces chants accompagnaient un travail saisonnier pénible et mal payé, souvent fait par des femmes, et en racontaient la dureté. Le texte et la date d'origine restent à documenter."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 45,
   "id": "4dHzBEg7c46vcm5R6ZxJla",
   "titre": "Die Gedanken sind frei",
   "titre_translit": "",
@@ -1400,7 +1369,7 @@
   "qr_version": 6
  },
  {
-  "num": 46,
+  "num": 45,
   "id": "3PfqCDBnk0uqgMnX0FubQB",
   "titre": "Dissan na m'bera",
   "titre_translit": "",
@@ -1433,7 +1402,7 @@
   "qr_version": 6
  },
  {
-  "num": 47,
+  "num": 46,
   "id": "5L9MdJjYonYyktDQk2Ei6b",
   "titre": "Mona ki ngi xica",
   "titre_translit": "",
@@ -1463,7 +1432,7 @@
   "qr_version": 6
  },
  {
-  "num": 48,
+  "num": 47,
   "id": "4dlOK5lQLMTS66QEGZKsRc",
   "titre": "TERITORYO",
   "titre_translit": "",
@@ -1496,7 +1465,7 @@
   "qr_version": 6
  },
  {
-  "num": 49,
+  "num": 48,
   "id": "0huTXMuytB0jdah8wapKE7",
   "titre": "Treaty",
   "titre_translit": "",
@@ -1526,7 +1495,7 @@
   "qr_version": 6
  },
  {
-  "num": 50,
+  "num": 49,
   "id": "7Hgn9jJrVR340hgROuUp68",
   "titre": "جيفارا مات",
   "titre_translit": "Guevara mat",
@@ -1558,7 +1527,7 @@
   "qr_version": 6
  },
  {
-  "num": 51,
+  "num": 50,
   "id": "4aDCdCD9rfUoQ6FlWCF6nd",
   "titre": "임을 위한 행진곡",
   "titre_translit": "Imeul wihan haengjingok",
@@ -1591,7 +1560,7 @@
   "qr_version": 6
  },
  {
-  "num": 52,
+  "num": 51,
   "id": "33CTv3UT9kRPUrYBVJGCyk",
   "titre": "Ey Reqîb",
   "titre_translit": "",
@@ -1624,7 +1593,7 @@
   "qr_version": 6
  },
  {
-  "num": 53,
+  "num": 52,
   "id": "5QOLYYcJHuMBUNHjpshCxV",
   "titre": "Bandera",
   "titre_translit": "",
@@ -1653,7 +1622,7 @@
   "qr_version": 6
  },
  {
-  "num": 54,
+  "num": 53,
   "id": "4tCmDV359N1JIJ10BP3T9d",
   "titre": "Nkosi Sikelel' iAfrika",
   "titre_translit": "",
@@ -1683,7 +1652,7 @@
   "qr_version": 6
  },
  {
-  "num": 55,
+  "num": 54,
   "id": "19IMseaUnXysasvdWzg14e",
   "titre": "Joe Hill",
   "titre_translit": "",
@@ -1713,7 +1682,7 @@
   "qr_version": 6
  },
  {
-  "num": 56,
+  "num": 55,
   "id": "1q1l887xA1xEmReGHFvp7d",
   "titre": "Bayan ko",
   "titre_translit": "",
@@ -1744,7 +1713,7 @@
   "qr_version": 6
  },
  {
-  "num": 57,
+  "num": 56,
   "id": "7qZg6ZNvhds5bcWgjWoWsT",
   "titre": "برای",
   "titre_translit": "Baraye",
@@ -1775,7 +1744,7 @@
   "qr_version": 6
  },
  {
-  "num": 58,
+  "num": 57,
   "id": "0ApurVd4mTOSaiYksHC71q",
   "titre": "పొడుస్తున్న పొద్దు",
   "titre_translit": "Podustunna poddu",
@@ -1805,7 +1774,7 @@
   "qr_version": 6
  },
  {
-  "num": 59,
+  "num": 58,
   "id": "6dN5MTGByJz4DRQ8SCiWh6",
   "titre": "一无所有",
   "titre_translit": "Yi wu suo you",
@@ -1835,7 +1804,7 @@
   "qr_version": 6
  },
  {
-  "num": 60,
+  "num": 59,
   "id": "0OrdlzQYmrBPzdVE7RfGMZ",
   "titre": "L'Internationale",
   "titre_translit": "",
@@ -1868,7 +1837,7 @@
   "qr_version": 6
  },
  {
-  "num": 61,
+  "num": 60,
   "id": "2Hl50csyVez5puPS17tgfj",
   "titre": "Le Temps des cerises",
   "titre_translit": "",
@@ -1900,7 +1869,7 @@
   "qr_version": 6
  },
  {
-  "num": 62,
+  "num": 61,
   "id": "2cCkoE9Y52cfxXT3PJk7wT",
   "titre": "Gloire au 17e",
   "titre_translit": "",
@@ -1933,7 +1902,7 @@
   "qr_version": 6
  },
  {
-  "num": 63,
+  "num": 62,
   "id": "1quPFZke59YbFxEEvpZIIw",
   "titre": "L'Alouette en colère",
   "titre_translit": "",
@@ -1963,7 +1932,7 @@
   "qr_version": 6
  },
  {
-  "num": 64,
+  "num": 63,
   "id": "75QrWlg89oZH1hEpEKaqNI",
   "titre": "We Shall Overcome",
   "titre_translit": "",
@@ -1995,7 +1964,7 @@
   "qr_version": 6
  },
  {
-  "num": 65,
+  "num": 64,
   "id": "4GZOw5mE61BZid485bfRbd",
   "titre": "Mississippi Goddam",
   "titre_translit": "",
@@ -2027,7 +1996,7 @@
   "qr_version": 6
  },
  {
-  "num": 66,
+  "num": 65,
   "id": "1Ci7v79XQBELdASl5foNUV",
   "titre": "Glad to Be Gay",
   "titre_translit": "",
@@ -2059,7 +2028,7 @@
   "qr_version": 6
  },
  {
-  "num": 67,
+  "num": 66,
   "id": "0b6ZXYZlEiEyVR8QBZ9Ca1",
   "titre": "Between the Wars",
   "titre_translit": "",
@@ -2091,7 +2060,7 @@
   "qr_version": 6
  },
  {
-  "num": 68,
+  "num": 67,
   "id": "2WVge5wMPAEwa17DVP3WA5",
   "titre": "Sonny's Lettah",
   "titre_translit": "",
@@ -2123,7 +2092,7 @@
   "qr_version": 6
  },
  {
-  "num": 69,
+  "num": 68,
   "id": "2ACMWl2uBOK14qhLCVY1n2",
   "titre": "The Freedom Come-All-Ye",
   "titre_translit": "",
@@ -2156,7 +2125,7 @@
   "qr_version": 6
  },
  {
-  "num": 70,
+  "num": 69,
   "id": "4GbNnmstDDDRPPI61PuTu7",
   "titre": "Yma o Hyd",
   "titre_translit": "",
@@ -2188,7 +2157,7 @@
   "qr_version": 6
  },
  {
-  "num": 71,
+  "num": 70,
   "id": "7orMDtonp7rZMRdQAsdnZj",
   "titre": "Soweto Blues",
   "titre_translit": "",
@@ -2220,7 +2189,7 @@
   "qr_version": 6
  },
  {
-  "num": 72,
+  "num": 71,
   "id": "5CL8CLF5vkYpCdaGwgQjGK",
   "titre": "Brigadier Sabari",
   "titre_translit": "",
@@ -2250,7 +2219,7 @@
   "qr_version": 6
  },
  {
-  "num": 73,
+  "num": 72,
   "id": "53PkKMYPmpGoocpiiWHbyJ",
   "titre": "La Casa del Mouradia",
   "titre_translit": "",
@@ -2280,7 +2249,7 @@
   "qr_version": 6
  },
  {
-  "num": 74,
+  "num": 73,
   "id": "0cMaMqufVDYahIgLUUfbe5",
   "titre": "رئيس البلاد",
   "titre_translit": "Raïs lebled",
@@ -2312,7 +2281,7 @@
   "qr_version": 6
  },
  {
-  "num": 75,
+  "num": 74,
   "id": "48esvnmfLlj5CWn5h0gQ66",
   "titre": "جواز السفر",
   "titre_translit": "Jawaz al-safar",
@@ -2343,7 +2312,7 @@
   "qr_version": 6
  },
  {
-  "num": 76,
+  "num": 75,
   "id": "3fXR8073ElSAksK8xEyHEl",
   "titre": "زهرة المدائن",
   "titre_translit": "Zahrat al-mada'in",
@@ -2375,7 +2344,7 @@
   "qr_version": 6
  },
  {
-  "num": 77,
+  "num": 76,
   "id": "1HOM6L86kIRs0TaPBkQOZp",
   "titre": "ہم دیکھیں گے",
   "titre_translit": "Hum dekhenge",
@@ -2407,7 +2376,7 @@
   "qr_version": 6
  },
  {
-  "num": 78,
+  "num": 77,
   "id": "2wUO0qAbOldULbFt1hXXLL",
   "titre": "আমার ভাইয়ের রক্তে রাঙানো",
   "titre_translit": "Amar bhaier rokte rangano",
@@ -2439,7 +2408,7 @@
   "qr_version": 6
  },
  {
-  "num": 79,
+  "num": 78,
   "id": "4uZrEi9OP8VW1LbBRl61fd",
   "titre": "島嶼天光",
   "titre_translit": "Tó-sū thinn-kng",
@@ -2471,7 +2440,7 @@
   "qr_version": 6
  },
  {
-  "num": 80,
+  "num": 79,
   "id": "1f7YBz1mbr8EnFSiOoCEd2",
   "titre": "Хочу перемен",
   "titre_translit": "Khotchou peremen",
@@ -2503,7 +2472,7 @@
   "qr_version": 6
  },
  {
-  "num": 81,
+  "num": 80,
   "id": "51y6ZWWPy4vI9Ob6jIdLxQ",
   "titre": "Mury",
   "titre_translit": "",
@@ -2535,7 +2504,7 @@
   "qr_version": 6
  },
  {
-  "num": 82,
+  "num": 81,
   "id": "68glVrjxlFKiFYuSh9LXrk",
   "titre": "Modlitba pro Martu",
   "titre_translit": "",
@@ -2567,7 +2536,7 @@
   "qr_version": 6
  },
  {
-  "num": 83,
+  "num": 82,
   "id": "4HQKeLiSi1NZ9xOyT5vAaW",
   "titre": "Rauch-Haus-Song",
   "titre_translit": "",
@@ -2600,7 +2569,7 @@
   "qr_version": 6
  },
  {
-  "num": 84,
+  "num": 83,
   "id": "6xpSAkcNCoXbnfb59m1jcb",
   "titre": "Ой у лузі червона калина",
   "titre_translit": "Oï ou louzi tchervona kalyna",
@@ -2628,6 +2597,38 @@
   "histoire_statut": "brouillon",
   "sources": [
    "https://en.wikipedia.org/wiki/Oi_u_luzi_chervona_kalyna"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 84,
+  "id": "0HmpLLNCHGKwZ2EAs23Xey",
+  "titre": "Fischia il vento",
+  "titre_translit": "",
+  "titre_traduit": "Le vent siffle",
+  "artistes": "Modena City Ramblers",
+  "auteurs": "Felice Cascione",
+  "annee": "1943",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1994",
+  "version_tardive": true,
+  "lieu": "Ligurie",
+  "pays": "Italie",
+  "langue": "italien",
+  "causes": [
+   "antifascisme"
+  ],
+  "contexte": "Chant des partisans communistes écrit par Felice Cascione sur l'air de Katioucha.",
+  "explicite": false,
+  "histoire": [
+   "Le médecin Felice Cascione, chef partisan communiste en Ligurie, écrit le texte fin 1943 sur l'air de la chanson soviétique « Katioucha ». Il est tué par les fascistes en janvier 1944.",
+   "Avec « Bella ciao », c'est le grand chant de la Résistance italienne, plus marqué politiquement (« le soleil de l'avenir »). La version de la carte est celle du groupe folk-rock Modena City Ramblers (1994)."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Fischia_il_vento"
   ],
   "qr_version": 6
  },
