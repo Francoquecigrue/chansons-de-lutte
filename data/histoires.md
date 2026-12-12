@@ -187,13 +187,6 @@ Sotiris Petroulas, étudiant et militant de la jeunesse de gauche, est tué le 2
 Deux ans plus tard, la dictature des colonels (1967-1974) interdit la musique de Theodorakis, emprisonné puis exilé.
 note: parolier discuté (Theodorakis ou Iakovos Kambanellis).
 
-## 4eGkvQWYpLwxL9H7Va13x7 · L'Affiche rouge — Feu! Chatterton
-statut: brouillon
-
-En 1944, l'occupant nazi placarde une affiche rouge présentant comme des « terroristes étrangers » les membres du groupe de résistants FTP-MOI de Missak Manouchian, fusillés le 21 février au mont Valérien. En 1955, Louis Aragon leur rend hommage dans un poème, mis en musique par Léo Ferré en 1959.
-
-Feu! Chatterton en a donné cette version en 2024, l'année de l'entrée de Missak et Mélinée Manouchian au Panthéon.
-
 ## 6qa36OkEeQqGaWlOcpjlGD · Sunday Bloody Sunday — U2
 statut: brouillon
 
