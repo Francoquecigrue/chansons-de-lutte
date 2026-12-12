@@ -28,10 +28,10 @@ function carte(c) {
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
     el("span", { class: "num" }, `n° ${c.num}`));
   const verso = el("div", { class: "face verso" },
-    el("div", { class: "annee" }, c.annee || "?"),
+    el("div", { class: "annee" }, (c.annee || "?") + (c.annee_incertaine ? " ?" : "")),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
     el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
-    c.titre_traduit ? el("div", { class: "traduction" }, `« ${c.titre_traduit} »`) : null,
+    c.titre_translit || c.titre_traduit ? el("div", { class: "traduction" }, [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · ")) : null,
     blocPersonnes(c),
     blocBonus(c),
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,

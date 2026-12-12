@@ -148,10 +148,12 @@ def lire_chansons():
             "titre": r["titre_carte"],
             "titre_traduit": "" if r.get("titre_traduit", "").strip().lower() == r["titre_carte"].strip().lower()
                              else r.get("titre_traduit", "").strip(),
+            "titre_translit": r.get("titre_translit", "").strip(),
             "artistes": r["artistes"],
             "auteurs": r.get("auteurs", "").strip(),
             "annee": compo or r["annee_album"],
             "annee_source": "composition" if compo else "album",
+            "annee_incertaine": r.get("annee_incertaine", "").strip().lower() == "oui",
             "annee_album": r["annee_album"],
             "annee_version": enreg,
             "version_tardive": tardive,
@@ -277,11 +279,13 @@ def verso(c):
     e = html.escape
     annee_note = f'<div class="alerte">{T["album"]}</div>' if c["annee_source"] != "composition" else ""
     taille = taille_artistes(c["artistes"])
-    traduction = f'<div class="traduction">« {e(c["titre_traduit"])} »</div>' if c["titre_traduit"] else ""
+    annee = c["annee"] + (" ?" if c["annee_incertaine"] else "")
+    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_traduit"] and f"« {c['titre_traduit']} »") if x)
+    traduction = f'<div class="traduction">{e(sous_titre)}</div>' if sous_titre else ""
     if deux_dates(c):
         # Chanson écrite bien avant cet enregistrement : écriture (auteurs) puis interprétation (artistes).
         quand_v = T["interpretee"].format(v=e(c["annee_version"])) if c["annee_version"] else T["interpretee_tard"]
-        lignes = [(ICONE_PLUME, T["ecrite"].format(a=e(c["annee"])), c["auteurs"]),
+        lignes = [(ICONE_PLUME, T["ecrite"].format(a=e(annee)), c["auteurs"]),
                   (ICONE_MICRO, quand_v, c["artistes"])]
         personnes = '<div class="deux-dates">' + "".join(
             f'<div class="ligne-date" style="font-size:{min(taille, 3.2)}mm">{ico}<span class="quand">{quand}</span>'
@@ -306,7 +310,7 @@ def verso(c):
              f'<div class="case-bonus"><span class="etiquette">{ICONE_LANGUE}{T["langue"]}</span>'
              f'<span class="valeur">{e(c["langue"]) or "—"}</span></div>')
     return f"""<div class="carte verso">
-  <div class="annee">{e(c['annee'])}</div>{annee_note}
+  <div class="annee">{e(annee)}</div>{annee_note}
   <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{traduction}
   {personnes}
   <div class="bonus">{bonus}</div>

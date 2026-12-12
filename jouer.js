@@ -221,10 +221,10 @@ function choisir(id, origine) {
 function ficheCarte(c) {
   const f = document.createDocumentFragment();
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
-  ajout("div", c.annee || "?", "annee");
+  ajout("div", (c.annee || "?") + (c.annee_incertaine ? " ?" : ""), "annee");
   if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
   ajout("strong", c.titre, "titre-fiche");
-  if (c.titre_traduit) ajout("div", `« ${c.titre_traduit} »`, "traduction");
+  if (c.titre_translit || c.titre_traduit) ajout("div", [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · "), "traduction");
   f.append(blocPersonnes(c));
   f.append(blocBonus(c));
   if (c.contexte) ajout("p", c.contexte);
