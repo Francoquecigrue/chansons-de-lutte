@@ -94,69 +94,6 @@
  },
  {
   "num": 4,
-  "id": "2XdbtpBw3XiGGkyJGX89WG",
-  "titre": "La semaine sanglante",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "Francesca Solleville",
-  "auteurs": "Jean-Baptiste Clément",
-  "annee": "1871",
-  "annee_source": "composition",
-  "annee_album": "2016",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": true,
-  "lieu": "Paris (Commune)",
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "Écrite en juin 1871 par un communard caché, juste après l'écrasement de la Commune par l'armée versaillaise. Chantée chaque année au mur des Fédérés.",
-  "explicite": false,
-  "histoire": [
-   "Paroles de Jean-Baptiste Clément, communard, écrites en 1871 juste après la « Semaine sanglante » (21-28 mai), l'écrasement de la Commune de Paris par l'armée versaillaise, qui fit des milliers de morts. Clément, qui s'était caché pendant la répression, y dénonce les exécutions sommaires et promet le retour de la révolte.",
-   "Elle est chantée chaque année au mur des Fédérés, au cimetière du Père-Lachaise, où furent fusillés les derniers communards. Francesca Solleville, grande interprète de la chanson engagée française, l'a enregistrée parmi d'autres chants de la Commune."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 5,
-  "id": "6R8R2nEtGQiAeAOTZTRwgS",
-  "titre": "Table ronde",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "Grand Kalle Et l'African Jazz",
-  "auteurs": "Joseph Kabasele (Grand Kallé)",
-  "annee": "1960",
-  "annee_source": "composition",
-  "annee_album": "2013",
-  "annee_incertaine": false,
-  "annee_version": "1960",
-  "version_tardive": false,
-  "lieu": "Congo belge",
-  "pays": "RD Congo",
-  "langue": "lingala",
-  "causes": [
-   "anticolonialisme"
-  ],
-  "contexte": "Enregistrée à Bruxelles pendant la conférence de la Table ronde de 1960, qui fixe l'indépendance du Congo au 30 juin.",
-  "explicite": false,
-  "histoire": [
-   "La « Table ronde » est la conférence réunie à Bruxelles en janvier et février 1960 entre la Belgique et les dirigeants congolais, qui fixe l'indépendance du Congo au 30 juin 1960. Grand Kallé (Joseph Kabasele) et l'African Jazz, venus à Bruxelles pour l'occasion, y jouent et y enregistrent plusieurs chansons sur l'événement.",
-   "Plus revendicative que « Indépendance Cha-Cha », sa jumelle festive, « Table ronde », en lingala et en français, soutient la cause de l'indépendance congolaise."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Table_Ronde",
-   "https://pan-african-music.com/en/round-table-independence-cha-cha/"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 6,
   "id": "78y0EW6Pr5xe0w1cdX7feC",
   "titre": "Ah ! Ça ira",
   "titre_translit": "",
@@ -186,7 +123,7 @@
   "qr_version": 6
  },
  {
-  "num": 7,
+  "num": 5,
   "id": "72I4PYnCQqdPnx1YgpBmUS",
   "titre": "Bella ciao (version des mondine)",
   "titre_translit": "",
@@ -216,7 +153,7 @@
   "qr_version": 6
  },
  {
-  "num": 8,
+  "num": 6,
   "id": "49CsG63iEYAQhViMyLfQqC",
   "titre": "Le Chant des partisans",
   "titre_translit": "",
@@ -246,38 +183,7 @@
   "qr_version": 6
  },
  {
-  "num": 9,
-  "id": "3uBdKN2jLwvUuXCIiBhqOd",
-  "titre": "La Lega",
-  "titre_translit": "",
-  "titre_traduit": "La Ligue",
-  "artistes": "Canzoniere delle Lame",
-  "auteurs": "traditionnel",
-  "annee": "1900",
-  "annee_source": "composition",
-  "annee_album": "1972",
-  "annee_incertaine": true,
-  "annee_version": "1972",
-  "version_tardive": true,
-  "lieu": "Plaine du Pô",
-  "pays": "Italie",
-  "langue": "italien",
-  "causes": [
-   "mouvement ouvrier",
-   "féminisme"
-  ],
-  "contexte": "Chant des journalières agricoles au temps des premières ligues paysannes : « même si nous sommes des femmes, nous n'avons pas peur ».",
-  "explicite": false,
-  "histoire": [
-   "Chanson populaire de la fin du XIXe siècle, née parmi les journalières agricoles et les mondine de la plaine du Pô, au moment où se forment les « ligues » paysannes, premières organisations syndicales des ouvriers agricoles. Son refrain affirme : « Même si nous sommes des femmes, nous n'avons pas peur ».",
-   "Le Canzoniere delle Lame, groupe de Bologne lié au mouvement de redécouverte du chant populaire des années 1970, l'a enregistrée dans ses « Chants révolutionnaires italiens »."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 10,
+  "num": 7,
   "id": "7FBAbC3MV9vTiz4070Sh10",
   "titre": "Les journées de Mai",
   "titre_translit": "",
@@ -308,37 +214,7 @@
   "qr_version": 6
  },
  {
-  "num": 11,
-  "id": "4gzgfMQwr2bTClOSoMTnr4",
-  "titre": "No pasarán",
-  "titre_translit": "",
-  "titre_traduit": "Ils ne passeront pas",
-  "artistes": "Rolando Alarcon",
-  "auteurs": "anonyme",
-  "annee": "1936",
-  "annee_source": "composition",
-  "annee_album": "1967",
-  "annee_incertaine": true,
-  "annee_version": "1967",
-  "version_tardive": true,
-  "lieu": "Madrid",
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "Le cri de la Pasionaria pour défendre Madrid en 1936, devenu chanson. Le Chilien Rolando Alarcón enregistre les chants de la guerre d'Espagne en 1967.",
-  "explicite": false,
-  "histoire": [
-   "« ¡No pasarán! » est le cri lancé par la dirigeante communiste Dolores Ibárruri, « la Pasionaria », en juillet 1936, au début de la guerre d'Espagne, pour appeler à défendre Madrid contre les troupes franquistes. Le slogan est devenu universel dans les luttes antifascistes.",
-   "Rolando Alarcón, figure de la « Nueva canción » chilienne, a enregistré dans les années 1960 deux albums de chants de la guerre d'Espagne, un geste politique dans l'Amérique latine de l'époque."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 12,
+  "num": 8,
   "id": "2pe2ycdPpE5MWgRp6oiFAl",
   "titre": "ארבעטלאָזער מאַרש",
   "titre_translit": "Arbetlozer marsh",
@@ -371,7 +247,7 @@
   "qr_version": 6
  },
  {
-  "num": 13,
+  "num": 9,
   "id": "0OwzvKPNtHGzClvHHhWdTd",
   "titre": "דירה־געלט",
   "titre_translit": "Dire-gelt",
@@ -405,7 +281,7 @@
   "qr_version": 6
  },
  {
-  "num": 14,
+  "num": 10,
   "id": "254yDyF55hkUIkP6HZiMb9",
   "titre": "Prohibido olvidar",
   "titre_translit": "",
@@ -435,40 +311,7 @@
   "qr_version": 6
  },
  {
-  "num": 15,
-  "id": "18h1qlsxljVsQSUsuw11k1",
-  "titre": "Leve Palestina",
-  "titre_translit": "",
-  "titre_traduit": "Vive la Palestine",
-  "artistes": "KOFIA",
-  "auteurs": "George Totari",
-  "annee": "1978",
-  "annee_source": "composition",
-  "annee_album": "2023",
-  "annee_incertaine": false,
-  "annee_version": "1978",
-  "version_tardive": false,
-  "lieu": "Palestine",
-  "pays": "Palestine",
-  "langue": "suédois",
-  "causes": [
-   "libération nationale"
-  ],
-  "contexte": "Écrite en Suède par un musicien né à Nazareth. Oubliée pendant 40 ans, elle redevient virale dans les manifestations à partir de 2023.",
-  "explicite": false,
-  "histoire": [
-   "Écrite en suédois par George Totari, musicien né à Nazareth et installé en Suède, pour son groupe Kofia, formé pour soutenir la cause palestinienne. Elle paraît en 1978 ou 1979. Le refrain « Leve Palestina » (Vive la Palestine) est suivi d'un appel à « écraser le sionisme ».",
-   "Oubliée pendant des décennies, elle est redevenue virale sur les réseaux sociaux et dans les manifestations à partir de 2023, pendant la guerre à Gaza. Ses paroles font débat."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.com/wiki/Leve_Palestina",
-   "https://www.aljazeera.com/features/2024/8/11/leve-palestina-the-1970s-song-that-became-an-antiwar-anthem-in-sweden"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 16,
+  "num": 11,
   "id": "7mMC7vXmOB5jkZUUvRigRm",
   "titre": "La Libertat",
   "titre_translit": "",
@@ -501,38 +344,7 @@
   "qr_version": 6
  },
  {
-  "num": 17,
-  "id": "2VSK5qzKisNvwnJszk3Ofx",
-  "titre": "Das Einheitsfrontlied",
-  "titre_translit": "",
-  "titre_traduit": "Le chant du front unique",
-  "artistes": "Hanns Eisler, Ernst Busch, Grigori Schneerson",
-  "auteurs": "Bertolt Brecht (musique : Hanns Eisler)",
-  "annee": "1934",
-  "annee_source": "composition",
-  "annee_album": "2010",
-  "annee_incertaine": false,
-  "annee_version": "1960",
-  "version_tardive": true,
-  "lieu": "Allemagne nazie",
-  "pays": "Allemagne",
-  "langue": "allemand",
-  "causes": [
-   "mouvement ouvrier",
-   "antifascisme"
-  ],
-  "contexte": "Brecht, en exil, appelle communistes et socialistes à s'unir contre le nazisme. Ernst Busch le chante jusqu'aux Brigades internationales.",
-  "explicite": false,
-  "histoire": [
-   "Écrit en 1934 par Bertolt Brecht et mis en musique par Hanns Eisler, tous deux exilés par le nazisme. Le « Chant du front unique » appelle les ouvriers, communistes et sociaux-démocrates, à s'unir contre le fascisme, après que leur division a facilité l'arrivée de Hitler au pouvoir.",
-   "Ernst Busch, chanteur et acteur communiste, l'a chanté dans toute l'Europe, notamment aux Brigades internationales pendant la guerre d'Espagne. Cet enregistrement en public date de 1960, à Berlin-Est."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 18,
+  "num": 12,
   "id": "0A6nzrnr0lUreHRTx3fRru",
   "titre": "Hasta siempre",
   "titre_translit": "",
@@ -562,68 +374,7 @@
   "qr_version": 6
  },
  {
-  "num": 19,
-  "id": "2erv2e2OOASfQCLHRDGQvP",
-  "titre": "La Marseillaise de la Commune",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "Pauline Floury, Séverin Valière",
-  "auteurs": "anonyme",
-  "annee": "1871",
-  "annee_source": "composition",
-  "annee_album": "2020",
-  "annee_incertaine": false,
-  "annee_version": "2020",
-  "version_tardive": true,
-  "lieu": "Paris (Commune)",
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution",
-   "féminisme"
-  ],
-  "contexte": "Les communards reprennent l'air de la Marseillaise contre le gouvernement de Versailles. Version de l'album « Les femmes de la Commune ».",
-  "explicite": false,
-  "histoire": [
-   "Pendant la Commune de Paris (mars-mai 1871), les insurgés reprennent l'air de « La Marseillaise » avec de nouvelles paroles qui opposent la Commune au gouvernement de Versailles. La Marseillaise, née révolutionnaire, est ici réappropriée par les communards.",
-   "L'album « Les femmes de la Commune de Paris » rappelle le rôle des communardes : ambulancières, combattantes, militantes comme Louise Michel ou Nathalie Le Mel."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 20,
-  "id": "3mrD89s4Ua9IS3Aw5kxMU7",
-  "titre": "Miss Maggie",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "Renaud",
-  "auteurs": "Renaud",
-  "annee": "1985",
-  "annee_source": "composition",
-  "annee_album": "2010",
-  "annee_incertaine": false,
-  "annee_version": "1985",
-  "version_tardive": false,
-  "lieu": "Royaume-Uni",
-  "pays": "Royaume-Uni",
-  "langue": "français",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "Après le drame du Heysel, Renaud épargne toutes les femmes sauf Margaret Thatcher, qui vient de briser la grève des mineurs.",
-  "explicite": false,
-  "histoire": [
-   "Renaud écrit la chanson en 1985 après le drame du Heysel, où des violences de supporters avant un match de football à Bruxelles causent la mort de 39 personnes. Il y salue les femmes, étrangères à ces violences masculines, à une exception : Margaret Thatcher.",
-   "La Première ministre britannique incarne alors la répression de la grande grève des mineurs (1984-1985) et l'intransigeance face aux grévistes de la faim irlandais morts en prison en 1981. La chanson est un pamphlet contre elle."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 21,
+  "num": 13,
   "id": "3QIwQYHBVWXSBFJIuCbSCj",
   "titre": "Porcherie",
   "titre_translit": "",
@@ -653,7 +404,7 @@
   "qr_version": 6
  },
  {
-  "num": 22,
+  "num": 14,
   "id": "49cfQW8wnSTOeNuPZsmqXf",
   "titre": "Indépendance cha-cha",
   "titre_translit": "",
@@ -683,7 +434,7 @@
   "qr_version": 6
  },
  {
-  "num": 23,
+  "num": 15,
   "id": "4WLTwrvhyLxX8Y9Pvoj20s",
   "titre": "Die Moorsoldaten",
   "titre_translit": "",
@@ -713,7 +464,7 @@
   "qr_version": 6
  },
  {
-  "num": 24,
+  "num": 16,
   "id": "3HjvhL3o0RQoI6oyFhda3j",
   "titre": "Debout les femmes (L'Hymne des femmes)",
   "titre_translit": "",
@@ -746,7 +497,7 @@
   "qr_version": 6
  },
  {
-  "num": 25,
+  "num": 17,
   "id": "0TZsy6XheL9cSxuX7yYqCO",
   "titre": "Which Side Are You On?",
   "titre_translit": "",
@@ -776,36 +527,7 @@
   "qr_version": 6
  },
  {
-  "num": 26,
-  "id": "649Zk1kqe5TpkMYSCr0sI6",
-  "titre": "Tear the Fascists Down",
-  "titre_translit": "",
-  "titre_traduit": "Abattons les fascistes",
-  "artistes": "Woody Guthrie",
-  "auteurs": "Woody Guthrie",
-  "annee": "1944",
-  "annee_source": "composition",
-  "annee_album": "2009",
-  "annee_incertaine": true,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "États-Unis",
-  "pays": "États-Unis",
-  "langue": "anglais",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "Pendant la Seconde Guerre mondiale, Guthrie, dont la guitare porte « Cette machine tue les fascistes », appelle à abattre le fascisme.",
-  "explicite": false,
-  "histoire": [
-   "Woody Guthrie, chanteur folk des travailleurs pauvres de la Grande Dépression, écrit pendant la Seconde Guerre mondiale plusieurs chansons appelant à combattre le fascisme. Sa guitare portait l'inscription « This machine kills fascists » (Cette machine tue les fascistes)."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 27,
+  "num": 18,
   "id": "1CTex49P0iWwzUGsMNjgaV",
   "titre": "Strange Fruit",
   "titre_translit": "",
@@ -835,7 +557,7 @@
   "qr_version": 6
  },
  {
-  "num": 28,
+  "num": 19,
   "id": "5R2hZPXRuw06PUltadE4Ub",
   "titre": "Le Déserteur",
   "titre_translit": "",
@@ -865,37 +587,7 @@
   "qr_version": 6
  },
  {
-  "num": 29,
-  "id": "3vznV0MslxjK9gA0yUgqrm",
-  "titre": "De Cuba traigo un cantar",
-  "titre_translit": "",
-  "titre_traduit": "De Cuba j'apporte un chant",
-  "artistes": "Carlos Puebla Y Sus Tradicionales",
-  "auteurs": "Carlos Puebla",
-  "annee": "1965",
-  "annee_source": "composition",
-  "annee_album": "1965",
-  "annee_incertaine": true,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Cuba",
-  "pays": "Cuba",
-  "langue": "espagnol",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "Carlos Puebla, chantre de la révolution cubaine, chante la fierté du peuple après la victoire de 1959.",
-  "explicite": false,
-  "histoire": [
-   "Carlos Puebla, surnommé « le chanteur de la révolution cubaine », met en chansons les années qui suivent la victoire de 1959 : réforme agraire, alphabétisation, nationalisations, résistance aux États-Unis. L'album « Y en eso llegó Fidel » (1965) rassemble ces chroniques.",
-   "Cette chanson présente Cuba au monde comme un exemple révolutionnaire."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 30,
+  "num": 20,
   "id": "5EJjXLsPeogH6qMBxHr0x7",
   "titre": "Les Canuts",
   "titre_translit": "",
@@ -925,41 +617,7 @@
   "qr_version": 6
  },
  {
-  "num": 31,
-  "id": "7hxxWP5ubdnIzsIEScPvr2",
-  "titre": "A la huelga",
-  "titre_translit": "",
-  "titre_traduit": "À la grève",
-  "artistes": "Rolando Alarcon",
-  "auteurs": "Chicho Sánchez Ferlosio",
-  "annee": "1962",
-  "annee_source": "composition",
-  "annee_album": "1967",
-  "annee_incertaine": true,
-  "annee_version": "1967",
-  "version_tardive": false,
-  "lieu": "Asturies",
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "mouvement ouvrier",
-   "dictature et répression"
-  ],
-  "contexte": "Chant clandestin né des grèves des mineurs asturiens de 1962 contre Franco.",
-  "explicite": false,
-  "histoire": [
-   "« A la huelga, compañeros » appelle à la grève générale contre la dictature franquiste. Elle naît au moment des grandes grèves des mineurs des Asturies de 1962-1963, et circule parmi les chansons clandestines de la résistance antifranquiste ; un premier enregistrement est réalisé clandestinement à Madrid en 1963.",
-   "Le Chilien Rolando Alarcón l'a enregistrée dans ses albums de chants espagnols."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Chicho_S%C3%A1nchez_Ferlosio",
-   "https://en.wikipedia.com/wiki/Asturian_miners%27_strike_of_1962"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 32,
+  "num": 21,
   "id": "7MqEJ4W7SnlIXFx6JhFfFX",
   "titre": "¡Ay Carmela!",
   "titre_translit": "",
@@ -989,37 +647,7 @@
   "qr_version": 6
  },
  {
-  "num": 33,
-  "id": "04f9gX1GwN02SpvYeSks9j",
-  "titre": "Arroja la bomba",
-  "titre_translit": "",
-  "titre_traduit": "Lance la bombe",
-  "artistes": "Frente Popular",
-  "auteurs": "anonyme",
-  "annee": "1900",
-  "annee_source": "composition",
-  "annee_album": "1936",
-  "annee_incertaine": true,
-  "annee_version": "1936",
-  "version_tardive": true,
-  "lieu": "Espagne",
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "anarchisme"
-  ],
-  "contexte": "Vieux chant anarchiste espagnol, repris par les milices de la CNT pendant la guerre civile.",
-  "explicite": false,
-  "histoire": [
-   "Chant anarchiste espagnol, dont les paroles violentes appellent à l'insurrection contre l'État, l'Église et la bourgeoisie. Il appartient au répertoire de la CNT et de la FAI, très puissantes en Catalogne et en Aragon au moment de la guerre civile.",
-   "L'enregistrement est daté de 1936, au début de la révolution sociale qui accompagne la guerre."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 34,
+  "num": 22,
   "id": "5w3AsUEGoaCuBhDp14umuy",
   "titre": "Canción sin miedo",
   "titre_translit": "",
@@ -1049,7 +677,7 @@
   "qr_version": 6
  },
  {
-  "num": 35,
+  "num": 23,
   "id": "1zBpuHWodpDufPON9nnxLY",
   "titre": "Bread and Roses",
   "titre_translit": "",
@@ -1080,7 +708,7 @@
   "qr_version": 6
  },
  {
-  "num": 36,
+  "num": 24,
   "id": "7MK5PBuGOKdlCPVHONHtcQ",
   "titre": "Σωτήρης Πέτρουλας",
   "titre_translit": "Sotiris Petroulas",
@@ -1113,37 +741,7 @@
   "qr_version": 6
  },
  {
-  "num": 37,
-  "id": "5kn0LKQhQVtyMzQN6vh6MZ",
-  "titre": "Santa Bárbara bendita",
-  "titre_translit": "",
-  "titre_traduit": "Sainte Barbe bénie",
-  "artistes": "Coral San Martin De Sotronio",
-  "auteurs": "traditionnel",
-  "annee": "1934",
-  "annee_source": "composition",
-  "annee_album": "2016",
-  "annee_incertaine": true,
-  "annee_version": "2016",
-  "version_tardive": true,
-  "lieu": "Asturies",
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "Chant des mineurs asturiens, lié aux grèves et à la répression de 1934 puis de 1962.",
-  "explicite": false,
-  "histoire": [
-   "Chanson traditionnelle des mineurs des Asturies, aussi appelée « En el pozo María Luisa ». Elle raconte un coup de grisou au fond du puits ; sainte Barbe est la patronne des mineurs. Le refrain « Tranlará » est repris par tous.",
-   "Elle devient un chant de lutte lors de la grande grève des mineurs asturiens de 1962, l'un des premiers défis ouverts à la dictature franquiste, puis un hymne des luttes minières jusqu'à aujourd'hui."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 38,
+  "num": 25,
   "id": "38a5MkKOALxgDWJHxqlWnj",
   "titre": "Άσμα ασμάτων",
   "titre_translit": "Asma asmaton",
@@ -1173,7 +771,7 @@
   "qr_version": 6
  },
  {
-  "num": 39,
+  "num": 26,
   "id": "4eGkvQWYpLwxL9H7Va13x7",
   "titre": "L'Affiche rouge",
   "titre_translit": "",
@@ -1203,7 +801,7 @@
   "qr_version": 6
  },
  {
-  "num": 40,
+  "num": 27,
   "id": "6qa36OkEeQqGaWlOcpjlGD",
   "titre": "Sunday Bloody Sunday",
   "titre_translit": "",
@@ -1233,7 +831,7 @@
   "qr_version": 6
  },
  {
-  "num": 41,
+  "num": 28,
   "id": "0dOg1ySSI7NkpAe89Zo0b9",
   "titre": "Born in the U.S.A.",
   "titre_translit": "",
@@ -1266,97 +864,7 @@
   "qr_version": 6
  },
  {
-  "num": 42,
-  "id": "7EZC6E7UjZe63f1jRmkWxt",
-  "titre": "Zombie",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "The Cranberries",
-  "auteurs": "Dolores O'Riordan",
-  "annee": "1993",
-  "annee_source": "composition",
-  "annee_album": "1994",
-  "annee_incertaine": false,
-  "annee_version": "1994",
-  "version_tardive": false,
-  "lieu": "Irlande du Nord",
-  "pays": "Royaume-Uni",
-  "langue": "anglais",
-  "causes": [
-   "antimilitarisme"
-  ],
-  "contexte": "Écrite après l'attentat de l'IRA à Warrington en 1993, qui tue deux enfants.",
-  "explicite": false,
-  "histoire": [
-   "Dolores O'Riordan écrit « Zombie » après l'attentat de l'IRA à Warrington, en Angleterre, en mars 1993, qui tue deux enfants. La chanson dénonce la violence qui se perpétue en Irlande du Nord, au nom d'une guerre héritée de 1916.",
-   "Sortie en 1994, l'année du cessez-le-feu de l'IRA, elle devient un succès mondial et une chanson emblématique contre la guerre."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 43,
-  "id": "61Tfx6zfjRe7XqJSFrXBR3",
-  "titre": "The Foggy Dew",
-  "titre_translit": "",
-  "titre_traduit": "La rosée brumeuse",
-  "artistes": "The Chieftains, Sinéad O'Connor",
-  "auteurs": "Charles O'Neill",
-  "annee": "1919",
-  "annee_source": "composition",
-  "annee_album": "2006",
-  "annee_incertaine": false,
-  "annee_version": "1995",
-  "version_tardive": true,
-  "lieu": "Dublin",
-  "pays": "Irlande",
-  "langue": "anglais",
-  "causes": [
-   "libération nationale"
-  ],
-  "contexte": "Écrite en 1919 sur l'insurrection de Pâques 1916 contre la domination britannique.",
-  "explicite": false,
-  "histoire": [
-   "Écrite vers 1919 par le prêtre Charles O'Neill, en hommage à l'insurrection de Pâques 1916 à Dublin contre la domination britannique. La chanson reproche aux Irlandais d'être morts pour la Grande-Bretagne pendant la Première Guerre mondiale plutôt que pour l'Irlande.",
-   "C'est l'une des ballades nationalistes irlandaises les plus chantées. La version des Chieftains avec Sinéad O'Connor date de 1995."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 44,
-  "id": "1uJw3GDkiUsRXMk2TiYO32",
-  "titre": "Venceremos",
-  "titre_translit": "",
-  "titre_traduit": "Nous vaincrons",
-  "artistes": "Quilapayún",
-  "auteurs": "Claudio Iturra (musique : Sergio Ortega)",
-  "annee": "1970",
-  "annee_source": "composition",
-  "annee_album": "1990",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Chili",
-  "pays": "Chili",
-  "langue": "espagnol",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "Hymne de la campagne de l'Unité populaire de Salvador Allende en 1970.",
-  "explicite": false,
-  "histoire": [
-   "Hymne de la campagne présidentielle de Salvador Allende et de l'Unité populaire en 1970 au Chili, composé par Sergio Ortega. Le titre (« Nous vaincrons ») devient le slogan du gouvernement socialiste élu.",
-   "Après le coup d'État de 1973, la chanson est interdite au Chili et chantée en exil comme symbole de l'espoir déçu de l'Unité populaire."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 45,
+  "num": 29,
   "id": "1qJ2FWK2nJMKKE0abGuo2A",
   "titre": "Arizona (shoot)",
   "titre_translit": "",
@@ -1388,7 +896,7 @@
   "qr_version": 6
  },
  {
-  "num": 46,
+  "num": 30,
   "id": "2dOMGYKzJpnlFJRSa8dvwL",
   "titre": "Grândola, Vila Morena",
   "titre_translit": "",
@@ -1421,7 +929,7 @@
   "qr_version": 6
  },
  {
-  "num": 47,
+  "num": 31,
   "id": "25u53mEJMoUkHcBWYavOVT",
   "titre": "Asimbonanga",
   "titre_translit": "",
@@ -1451,7 +959,7 @@
   "qr_version": 6
  },
  {
-  "num": 48,
+  "num": 32,
   "id": "09laSLQxhzSksqWaYmY53j",
   "titre": "The Wearing of the Green",
   "titre_translit": "",
@@ -1481,7 +989,7 @@
   "qr_version": 6
  },
  {
-  "num": 49,
+  "num": 33,
   "id": "3mH0Lmh3xjk16INiPISHq7",
   "titre": "A Luta Continua",
   "titre_translit": "",
@@ -1514,7 +1022,7 @@
   "qr_version": 6
  },
  {
-  "num": 50,
+  "num": 34,
   "id": "3RZoPvPHZsPTTc94DfWSCL",
   "titre": "Zombie",
   "titre_translit": "",
@@ -1544,40 +1052,7 @@
   "qr_version": 6
  },
  {
-  "num": 51,
-  "id": "0UO6j3Nyor7zuJdB3ldNxQ",
-  "titre": "A Piece of Ground",
-  "titre_translit": "",
-  "titre_traduit": "Un bout de terre",
-  "artistes": "Miriam Makeba",
-  "auteurs": "Jeremy Taylor",
-  "annee": "1962",
-  "annee_source": "composition",
-  "annee_album": "2017",
-  "annee_incertaine": true,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Afrique du Sud",
-  "pays": "Afrique du Sud",
-  "langue": "anglais",
-  "causes": [
-   "anticolonialisme"
-  ],
-  "contexte": "La terre volée aux Noirs par les colons, chantée par Miriam Makeba, exilée.",
-  "explicite": false,
-  "histoire": [
-   "Écrite en 1962 par le Sud-Africain Jeremy Taylor pour la revue musicale « Wait a Minim », la chanson parle de la dépossession des terres des Noirs d'Afrique du Sud par les colons, puis par les lois de l'apartheid qui réservent l'essentiel du territoire à la minorité blanche.",
-   "Miriam Makeba, exilée depuis 1960, l'enregistre à partir de 1966. Elle devient un chant de ralliement des mouvements noirs de protestation des années 1970 et 1980."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://jeremytaylormusic.com/schools.html",
-   "https://miriammakeba.co.za/releases/Tracks-Less-Travelled-1958-1998"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 52,
+  "num": 35,
   "id": "7xzMrUmlooPa1Fmp88hlYc",
   "titre": "Sodade",
   "titre_translit": "",
@@ -1610,7 +1085,7 @@
   "qr_version": 6
  },
  {
-  "num": 53,
+  "num": 36,
   "id": "4BY0xCh2pnrudpZDB7SboM",
   "titre": "11'30 contre les lois racistes",
   "titre_translit": "",
@@ -1640,7 +1115,7 @@
   "qr_version": 6
  },
  {
-  "num": 54,
+  "num": 37,
   "id": "5uuvRfL6yhUu6EwAyujRGY",
   "titre": "Nicaragua nicaragüita",
   "titre_translit": "",
@@ -1670,7 +1145,7 @@
   "qr_version": 6
  },
  {
-  "num": 55,
+  "num": 38,
   "id": "1Ou4ok09iAKdlog6tX27d0",
   "titre": "La Varsovienne",
   "titre_translit": "",
@@ -1700,7 +1175,7 @@
   "qr_version": 6
  },
  {
-  "num": 56,
+  "num": 39,
   "id": "4Dgus4Z1Dtbkv3BOnuwFf5",
   "titre": "This Is Not a Song, It's an Outburst: Or, the Establishment Blues",
   "titre_translit": "",
@@ -1730,7 +1205,7 @@
   "qr_version": 6
  },
  {
-  "num": 57,
+  "num": 40,
   "id": "2WfXI9I4MgPmJXQpH6G3X0",
   "titre": "Adékalom",
   "titre_translit": "",
@@ -1760,7 +1235,7 @@
   "qr_version": 6
  },
  {
-  "num": 58,
+  "num": 41,
   "id": "52CeRs25zJwj0kDUxGibym",
   "titre": "A desalambrar",
   "titre_translit": "",
@@ -1790,7 +1265,7 @@
   "qr_version": 6
  },
  {
-  "num": 59,
+  "num": 42,
   "id": "20EBvmb6LRpOqjcoTdkeME",
   "titre": "A las barricadas",
   "titre_translit": "",
@@ -1820,7 +1295,7 @@
   "qr_version": 6
  },
  {
-  "num": 60,
+  "num": 43,
   "id": "6IJIKoKYv71iF16hUiCg8i",
   "titre": "Cinturini",
   "titre_translit": "",
@@ -1852,7 +1327,7 @@
   "qr_version": 6
  },
  {
-  "num": 61,
+  "num": 44,
   "id": "5IhvrGqi5fRkBKprD3mijC",
   "titre": "El payandé",
   "titre_translit": "",
@@ -1882,7 +1357,7 @@
   "qr_version": 6
  },
  {
-  "num": 62,
+  "num": 45,
   "id": "4LTNAjsm2FA8BkvmELvDvt",
   "titre": "Kan ar Kann",
   "titre_translit": "",
@@ -1915,37 +1390,7 @@
   "qr_version": 6
  },
  {
-  "num": 63,
-  "id": "52V0laIHD3rvFZrwqDPHFe",
-  "titre": "Shosholoza",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "\"Ipi Ntombi\" 1975 Original Cast",
-  "auteurs": "traditionnel",
-  "annee": "1900",
-  "annee_source": "composition",
-  "annee_album": "1975",
-  "annee_incertaine": true,
-  "annee_version": "1975",
-  "version_tardive": true,
-  "lieu": "Afrique du Sud",
-  "pays": "Afrique du Sud",
-  "langue": "ndebele, zoulou",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "Chant des mineurs ndebele venus de Rhodésie travailler dans les mines sud-africaines.",
-  "explicite": false,
-  "histoire": [
-   "Chant de travail en langue nguni, chanté par les travailleurs migrants qui partaient par le train vers les mines d'Afrique du Sud, et par les ouvriers et les prisonniers pour rythmer les travaux pénibles. Il évoque le train qui avance (« Shosholoza ! »).",
-   "Chanté au bagne de Robben Island, il est devenu un symbole d'endurance face à l'apartheid, puis un hymne national officieux, notamment pendant la Coupe du monde de rugby de 1995."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 64,
+  "num": 46,
   "id": "4kuVdlsLbfQyfn71k9umvI",
   "titre": "Casca l'uliva",
   "titre_translit": "",
@@ -1976,7 +1421,7 @@
   "qr_version": 6
  },
  {
-  "num": 65,
+  "num": 47,
   "id": "4dHzBEg7c46vcm5R6ZxJla",
   "titre": "Die Gedanken sind frei",
   "titre_translit": "",
@@ -2006,7 +1451,7 @@
   "qr_version": 6
  },
  {
-  "num": 66,
+  "num": 48,
   "id": "3PfqCDBnk0uqgMnX0FubQB",
   "titre": "Dissan na m'bera",
   "titre_translit": "",
@@ -2039,7 +1484,7 @@
   "qr_version": 6
  },
  {
-  "num": 67,
+  "num": 49,
   "id": "5L9MdJjYonYyktDQk2Ei6b",
   "titre": "Mona ki ngi xica",
   "titre_translit": "",
@@ -2069,7 +1514,7 @@
   "qr_version": 6
  },
  {
-  "num": 68,
+  "num": 50,
   "id": "4dlOK5lQLMTS66QEGZKsRc",
   "titre": "TERITORYO",
   "titre_translit": "",
@@ -2102,37 +1547,7 @@
   "qr_version": 6
  },
  {
-  "num": 69,
-  "id": "2ZA0kk67dKL8E5UjEbA2rD",
-  "titre": "Apesar de você",
-  "titre_translit": "",
-  "titre_traduit": "Malgré toi",
-  "artistes": "Chico Buarque",
-  "auteurs": "Chico Buarque",
-  "annee": "1970",
-  "annee_source": "composition",
-  "annee_album": "2014",
-  "annee_incertaine": false,
-  "annee_version": "1970",
-  "version_tardive": false,
-  "lieu": "Brésil",
-  "pays": "Brésil",
-  "langue": "portugais",
-  "causes": [
-   "dictature et répression"
-  ],
-  "contexte": "Adressée à la dictature militaire. La censure la laisse passer, puis l'interdit.",
-  "explicite": false,
-  "histoire": [
-   "En 1970, sous la dictature militaire brésilienne, Chico Buarque écrit ce qui ressemble à une dispute amoureuse : « Malgré toi, demain sera un autre jour ». Les censeurs laissent passer la chanson, qui devient un succès.",
-   "Quand le régime comprend que le « toi » désigne la dictature, la chanson est interdite et les disques retirés. Elle reste un symbole de la résistance par la métaphore."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 70,
+  "num": 51,
   "id": "0huTXMuytB0jdah8wapKE7",
   "titre": "Treaty",
   "titre_translit": "",
@@ -2162,7 +1577,7 @@
   "qr_version": 6
  },
  {
-  "num": 71,
+  "num": 52,
   "id": "7Hgn9jJrVR340hgROuUp68",
   "titre": "جيفارا مات",
   "titre_translit": "Guevara mat",
@@ -2194,7 +1609,7 @@
   "qr_version": 6
  },
  {
-  "num": 72,
+  "num": 53,
   "id": "4aDCdCD9rfUoQ6FlWCF6nd",
   "titre": "임을 위한 행진곡",
   "titre_translit": "Imeul wihan haengjingok",
@@ -2227,7 +1642,7 @@
   "qr_version": 6
  },
  {
-  "num": 73,
+  "num": 54,
   "id": "33CTv3UT9kRPUrYBVJGCyk",
   "titre": "Ey Reqîb",
   "titre_translit": "",
@@ -2260,7 +1675,7 @@
   "qr_version": 6
  },
  {
-  "num": 74,
+  "num": 55,
   "id": "5QOLYYcJHuMBUNHjpshCxV",
   "titre": "Bandera",
   "titre_translit": "",
@@ -2289,7 +1704,7 @@
   "qr_version": 6
  },
  {
-  "num": 75,
+  "num": 56,
   "id": "4tCmDV359N1JIJ10BP3T9d",
   "titre": "Nkosi Sikelel' iAfrika",
   "titre_translit": "",
@@ -2319,7 +1734,7 @@
   "qr_version": 6
  },
  {
-  "num": 76,
+  "num": 57,
   "id": "19IMseaUnXysasvdWzg14e",
   "titre": "Joe Hill",
   "titre_translit": "",
@@ -2349,37 +1764,7 @@
   "qr_version": 6
  },
  {
-  "num": 77,
-  "id": "63Wmpa2EeZ4hGGBLBl3zo6",
-  "titre": "La Carmagnole",
-  "titre_translit": "",
-  "titre_traduit": "",
-  "artistes": "Toscani",
-  "auteurs": "anonyme",
-  "annee": "1792",
-  "annee_source": "composition",
-  "annee_album": "2004",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": true,
-  "lieu": "Paris",
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "Chantée en août 1792 lors de la chute de la monarchie.",
-  "explicite": false,
-  "histoire": [
-   "Chantée et dansée à Paris en 1792, après la chute de la monarchie le 10 août. Elle se moque de Louis XVI et Marie-Antoinette, « Monsieur et Madame Veto », et célèbre les sans-culottes.",
-   "La Carmagnole est devenue le symbole de la Révolution populaire ; elle a été reprise avec de nouvelles paroles en 1848 et sous la Commune."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 78,
+  "num": 58,
   "id": "1q1l887xA1xEmReGHFvp7d",
   "titre": "Bayan ko",
   "titre_translit": "",
@@ -2410,7 +1795,7 @@
   "qr_version": 6
  },
  {
-  "num": 79,
+  "num": 59,
   "id": "7qZg6ZNvhds5bcWgjWoWsT",
   "titre": "برای",
   "titre_translit": "Baraye",
@@ -2441,7 +1826,7 @@
   "qr_version": 6
  },
  {
-  "num": 80,
+  "num": 60,
   "id": "0ApurVd4mTOSaiYksHC71q",
   "titre": "పొడుస్తున్న పొద్దు",
   "titre_translit": "Podustunna poddu",
@@ -2471,7 +1856,7 @@
   "qr_version": 6
  },
  {
-  "num": 81,
+  "num": 61,
   "id": "6dN5MTGByJz4DRQ8SCiWh6",
   "titre": "一无所有",
   "titre_translit": "Yi wu suo you",
@@ -2501,7 +1886,7 @@
   "qr_version": 6
  },
  {
-  "num": 82,
+  "num": 62,
   "id": "0OrdlzQYmrBPzdVE7RfGMZ",
   "titre": "L'Internationale",
   "titre_translit": "",
@@ -2534,7 +1919,7 @@
   "qr_version": 6
  },
  {
-  "num": 83,
+  "num": 63,
   "id": "2Hl50csyVez5puPS17tgfj",
   "titre": "Le Temps des cerises",
   "titre_translit": "",
@@ -2566,7 +1951,7 @@
   "qr_version": 6
  },
  {
-  "num": 84,
+  "num": 64,
   "id": "2cCkoE9Y52cfxXT3PJk7wT",
   "titre": "Gloire au 17e",
   "titre_translit": "",
@@ -2599,7 +1984,7 @@
   "qr_version": 6
  },
  {
-  "num": 85,
+  "num": 65,
   "id": "1quPFZke59YbFxEEvpZIIw",
   "titre": "L'Alouette en colère",
   "titre_translit": "",
@@ -2629,7 +2014,7 @@
   "qr_version": 6
  },
  {
-  "num": 86,
+  "num": 66,
   "id": "75QrWlg89oZH1hEpEKaqNI",
   "titre": "We Shall Overcome",
   "titre_translit": "",
@@ -2661,7 +2046,7 @@
   "qr_version": 6
  },
  {
-  "num": 87,
+  "num": 67,
   "id": "4GZOw5mE61BZid485bfRbd",
   "titre": "Mississippi Goddam",
   "titre_translit": "",
@@ -2693,7 +2078,7 @@
   "qr_version": 6
  },
  {
-  "num": 88,
+  "num": 68,
   "id": "1Ci7v79XQBELdASl5foNUV",
   "titre": "Glad to Be Gay",
   "titre_translit": "",
@@ -2725,7 +2110,7 @@
   "qr_version": 6
  },
  {
-  "num": 89,
+  "num": 69,
   "id": "0b6ZXYZlEiEyVR8QBZ9Ca1",
   "titre": "Between the Wars",
   "titre_translit": "",
@@ -2757,7 +2142,7 @@
   "qr_version": 6
  },
  {
-  "num": 90,
+  "num": 70,
   "id": "2WVge5wMPAEwa17DVP3WA5",
   "titre": "Sonny's Lettah",
   "titre_translit": "",
@@ -2789,7 +2174,7 @@
   "qr_version": 6
  },
  {
-  "num": 91,
+  "num": 71,
   "id": "2ACMWl2uBOK14qhLCVY1n2",
   "titre": "The Freedom Come-All-Ye",
   "titre_translit": "",
@@ -2822,7 +2207,7 @@
   "qr_version": 6
  },
  {
-  "num": 92,
+  "num": 72,
   "id": "4GbNnmstDDDRPPI61PuTu7",
   "titre": "Yma o Hyd",
   "titre_translit": "",
@@ -2854,7 +2239,7 @@
   "qr_version": 6
  },
  {
-  "num": 93,
+  "num": 73,
   "id": "7orMDtonp7rZMRdQAsdnZj",
   "titre": "Soweto Blues",
   "titre_translit": "",
@@ -2886,7 +2271,7 @@
   "qr_version": 6
  },
  {
-  "num": 94,
+  "num": 74,
   "id": "5CL8CLF5vkYpCdaGwgQjGK",
   "titre": "Brigadier Sabari",
   "titre_translit": "",
@@ -2916,7 +2301,7 @@
   "qr_version": 6
  },
  {
-  "num": 95,
+  "num": 75,
   "id": "53PkKMYPmpGoocpiiWHbyJ",
   "titre": "La Casa del Mouradia",
   "titre_translit": "",
@@ -2946,7 +2331,7 @@
   "qr_version": 6
  },
  {
-  "num": 96,
+  "num": 76,
   "id": "0cMaMqufVDYahIgLUUfbe5",
   "titre": "رئيس البلاد",
   "titre_translit": "Raïs lebled",
@@ -2978,7 +2363,7 @@
   "qr_version": 6
  },
  {
-  "num": 97,
+  "num": 77,
   "id": "48esvnmfLlj5CWn5h0gQ66",
   "titre": "جواز السفر",
   "titre_translit": "Jawaz al-safar",
@@ -3009,7 +2394,7 @@
   "qr_version": 6
  },
  {
-  "num": 98,
+  "num": 78,
   "id": "3fXR8073ElSAksK8xEyHEl",
   "titre": "زهرة المدائن",
   "titre_translit": "Zahrat al-mada'in",
@@ -3041,7 +2426,7 @@
   "qr_version": 6
  },
  {
-  "num": 99,
+  "num": 79,
   "id": "1HOM6L86kIRs0TaPBkQOZp",
   "titre": "ہم دیکھیں گے",
   "titre_translit": "Hum dekhenge",
@@ -3073,7 +2458,7 @@
   "qr_version": 6
  },
  {
-  "num": 100,
+  "num": 80,
   "id": "2wUO0qAbOldULbFt1hXXLL",
   "titre": "আমার ভাইয়ের রক্তে রাঙানো",
   "titre_translit": "Amar bhaier rokte rangano",
@@ -3105,7 +2490,7 @@
   "qr_version": 6
  },
  {
-  "num": 101,
+  "num": 81,
   "id": "4uZrEi9OP8VW1LbBRl61fd",
   "titre": "島嶼天光",
   "titre_translit": "Tó-sū thinn-kng",
@@ -3137,7 +2522,7 @@
   "qr_version": 6
  },
  {
-  "num": 102,
+  "num": 82,
   "id": "1f7YBz1mbr8EnFSiOoCEd2",
   "titre": "Хочу перемен",
   "titre_translit": "Khotchou peremen",
@@ -3169,7 +2554,7 @@
   "qr_version": 6
  },
  {
-  "num": 103,
+  "num": 83,
   "id": "51y6ZWWPy4vI9Ob6jIdLxQ",
   "titre": "Mury",
   "titre_translit": "",
@@ -3201,7 +2586,7 @@
   "qr_version": 6
  },
  {
-  "num": 104,
+  "num": 84,
   "id": "68glVrjxlFKiFYuSh9LXrk",
   "titre": "Modlitba pro Martu",
   "titre_translit": "",
@@ -3233,7 +2618,7 @@
   "qr_version": 6
  },
  {
-  "num": 105,
+  "num": 85,
   "id": "4HQKeLiSi1NZ9xOyT5vAaW",
   "titre": "Rauch-Haus-Song",
   "titre_translit": "",
@@ -3266,7 +2651,7 @@
   "qr_version": 6
  },
  {
-  "num": 106,
+  "num": 86,
   "id": "6xpSAkcNCoXbnfb59m1jcb",
   "titre": "Ой у лузі червона калина",
   "titre_translit": "Oï ou louzi tchervona kalyna",
@@ -3298,7 +2683,7 @@
   "qr_version": 6
  },
  {
-  "num": 107,
+  "num": 87,
   "id": "0HmpLLNCHGKwZ2EAs23Xey",
   "titre": "Fischia il vento",
   "titre_translit": "",
@@ -3330,7 +2715,7 @@
   "qr_version": 6
  },
  {
-  "num": 108,
+  "num": 88,
   "id": "3JvrelQ6lXF8Z3GnMRSiQF",
   "titre": "Contessa",
   "titre_translit": "",
@@ -3362,7 +2747,7 @@
   "qr_version": 6
  },
  {
-  "num": 109,
+  "num": 89,
   "id": "3lMdlg0BOahD6CEL1NIt1u",
   "titre": "E depois do adeus",
   "titre_translit": "",
@@ -3394,7 +2779,7 @@
   "qr_version": 6
  },
  {
-  "num": 110,
+  "num": 90,
   "id": "0HpSdqXsMkUB5z0GmXybYy",
   "titre": "Al vent",
   "titre_translit": "",
@@ -3427,7 +2812,7 @@
   "qr_version": 6
  },
  {
-  "num": 111,
+  "num": 91,
   "id": "0vJWiAk6lOEsYEwF4pyZLf",
   "titre": "¡Me gritaron negra!",
   "titre_translit": "",
@@ -3457,7 +2842,7 @@
   "qr_version": 6
  },
  {
-  "num": 112,
+  "num": 92,
   "id": "53WTHioMa93rWTmLKdtuyV",
   "titre": "Techos de cartón",
   "titre_translit": "",
@@ -3488,7 +2873,7 @@
   "qr_version": 6
  },
  {
-  "num": 113,
+  "num": 93,
   "id": "23ibUqoOsNdiOymw2fqGeH",
   "titre": "Sólo le pido a Dios",
   "titre_translit": "",
@@ -3521,70 +2906,7 @@
   "qr_version": 6
  },
  {
-  "num": 114,
-  "id": "1JQ5psBVuuFwP3P9PyJfzH",
-  "titre": "Cuando tenga la tierra",
-  "titre_translit": "",
-  "titre_traduit": "Quand j'aurai la terre",
-  "artistes": "Mercedes Sosa",
-  "auteurs": "Ariel Petrocelli, Daniel Toro",
-  "annee": "1970",
-  "annee_source": "composition",
-  "annee_album": "",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Nord-ouest argentin",
-  "pays": "Argentine",
-  "langue": "espagnol",
-  "causes": [
-   "monde paysan"
-  ],
-  "contexte": "Chant pour la réforme agraire, écrit par Daniel Toro et Ariel Petrocelli. Mercedes Sosa sera exilée sous la dictature.",
-  "explicite": false,
-  "histoire": [
-   "Écrite par Daniel Toro et Ariel Petrocelli, la chanson parle d'un paysan qui rêve de posséder la terre qu'il travaille. Elle porte la revendication de réforme agraire dans le nord-ouest argentin.",
-   "Mercedes Sosa, voix du Nuevo Cancionero, l'enregistre. Arrêtée en plein concert en 1979, elle doit s'exiler jusqu'à la fin de la dictature."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 115,
-  "id": "33nztJSpoZityjQp6rMT22",
-  "titre": "El derecho de vivir en paz",
-  "titre_translit": "",
-  "titre_traduit": "Le droit de vivre en paix",
-  "artistes": "Víctor Jara",
-  "auteurs": "Víctor Jara",
-  "annee": "1971",
-  "annee_source": "composition",
-  "annee_album": "",
-  "annee_incertaine": false,
-  "annee_version": "1971",
-  "version_tardive": false,
-  "lieu": "Vietnam",
-  "pays": "Vietnam",
-  "langue": "espagnol",
-  "causes": [
-   "antimilitarisme",
-   "anticolonialisme"
-  ],
-  "contexte": "Hommage à Hô Chi Minh et au peuple vietnamien bombardé. Víctor Jara est assassiné en 1973 après le coup d'État.",
-  "explicite": false,
-  "histoire": [
-   "Víctor Jara écrit la chanson en 1971 en hommage à Hô Chi Minh et au peuple vietnamien sous les bombardements américains.",
-   "Militant communiste et soutien de Salvador Allende, Víctor Jara est arrêté lors du coup d'État du 11 septembre 1973, torturé et assassiné au stade de Santiago."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://es.wikipedia.org/wiki/El_derecho_de_vivir_en_paz"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 116,
+  "num": 94,
   "id": "2jyi1Y6NDZWLNnkQkzrggE",
   "titre": "Cálice",
   "titre_translit": "",
@@ -3616,7 +2938,7 @@
   "qr_version": 6
  },
  {
-  "num": 117,
+  "num": 95,
   "id": "3Xx06WzioypZaMOzxQ3xyc",
   "titre": "Pra não dizer que não falei das flores",
   "titre_translit": "",
@@ -3648,7 +2970,7 @@
   "qr_version": 6
  },
  {
-  "num": 118,
+  "num": 96,
   "id": "7osKUmwWUDQT2esVjNyBTO",
   "titre": "Gula Gula",
   "titre_translit": "",
@@ -3679,7 +3001,7 @@
   "qr_version": 6
  },
  {
-  "num": 119,
+  "num": 97,
   "id": "1S29RfjpARVjPc3qafRZSL",
   "titre": "Đelem, đelem",
   "titre_translit": "",
@@ -3712,7 +3034,7 @@
   "qr_version": 6
  },
  {
-  "num": 120,
+  "num": 98,
   "id": "77mF010KCnHfBoIOYDcUwS",
   "titre": "Go Down Moses",
   "titre_translit": "",
@@ -3744,7 +3066,7 @@
   "qr_version": 6
  },
  {
-  "num": 121,
+  "num": 99,
   "id": "52PY6oFEWD1ayhU3GZXSVv",
   "titre": "Le Chant des ouvriers",
   "titre_translit": "",
@@ -3776,7 +3098,7 @@
   "qr_version": 6
  },
  {
-  "num": 122,
+  "num": 100,
   "id": "4pwt5yTg2kIiAzmMvKzEmL",
   "titre": "La Adelita",
   "titre_translit": "",
@@ -3809,7 +3131,7 @@
   "qr_version": 6
  },
  {
-  "num": 123,
+  "num": 101,
   "id": "4195rtDurqMQNTumiEuQLK",
   "titre": "Смело, товарищи, в ногу",
   "titre_translit": "Smelo, tovarichtchi, v nogou",
@@ -3842,7 +3164,7 @@
   "qr_version": 6
  },
  {
-  "num": 124,
+  "num": 102,
   "id": "277rtLKNLyqm5cx1tvlMBU",
   "titre": "قسما",
   "titre_translit": "Qassaman",
@@ -3875,7 +3197,7 @@
   "qr_version": 6
  },
  {
-  "num": 125,
+  "num": 103,
   "id": "3aGU0SQ05rKVm0hX52yYub",
   "titre": "À bas l'État policier",
   "titre_translit": "",
@@ -3906,7 +3228,7 @@
   "qr_version": 6
  },
  {
-  "num": 126,
+  "num": 104,
   "id": "4CuIXsZWfy6ozGNOkLSFjf",
   "titre": "Gia tài của mẹ",
   "titre_translit": "",
@@ -3938,7 +3260,7 @@
   "qr_version": 6
  },
  {
-  "num": 127,
+  "num": 105,
   "id": "0CkyQsfOn19oBcLO83NFHR",
   "titre": "שיר לשלום",
   "titre_translit": "Shir LaShalom",
@@ -3970,7 +3292,7 @@
   "qr_version": 6
  },
  {
-  "num": 128,
+  "num": 106,
   "id": "0nITh1pXAthtYxfl4nwiLK",
   "titre": "Kalfou Danjere",
   "titre_translit": "",
@@ -4000,7 +3322,7 @@
   "qr_version": 6
  },
  {
-  "num": 129,
+  "num": 107,
   "id": "0uV5k4guT9K6hBRR73Md7P",
   "titre": "Bury My Heart at Wounded Knee",
   "titre_translit": "",
@@ -4030,7 +3352,7 @@
   "qr_version": 6
  },
  {
-  "num": 130,
+  "num": 108,
   "id": "18wklfmBgSFXM3gq3cazOn",
   "titre": "Darah Juang",
   "titre_translit": "",
@@ -4060,7 +3382,7 @@
   "qr_version": 6
  },
  {
-  "num": 131,
+  "num": 109,
   "id": "4dovvvSA1ImJfHvbxb1wgE",
   "titre": "Clandestino",
   "titre_translit": "",
@@ -4091,7 +3413,7 @@
   "qr_version": 6
  },
  {
-  "num": 132,
+  "num": 110,
   "id": "4LATmdLm6VtLmhIMfsdeRT",
   "titre": "Douce France",
   "titre_translit": "",
@@ -4124,7 +3446,7 @@
   "qr_version": 6
  },
  {
-  "num": 133,
+  "num": 111,
   "id": "6WgBIPHwkQhCqMNnR5hQCN",
   "titre": "Streets of Philadelphia",
   "titre_translit": "",
@@ -4154,7 +3476,7 @@
   "qr_version": 6
  },
  {
-  "num": 134,
+  "num": 112,
   "id": "01uqI4H13Gsd8Lyl1EYd8H",
   "titre": "Same Love",
   "titre_translit": "",
@@ -4186,7 +3508,7 @@
   "qr_version": 6
  },
  {
-  "num": 135,
+  "num": 113,
   "id": "0aEIxHe0MJRIMmdYs1t9D6",
   "titre": "Tencere Tava Havası",
   "titre_translit": "",
@@ -4216,7 +3538,7 @@
   "qr_version": 6
  },
  {
-  "num": 136,
+  "num": 114,
   "id": "3KkrS7aK3FC5XF478utUeZ",
   "titre": "Un violador en tu camino",
   "titre_translit": "",
@@ -4248,7 +3570,7 @@
   "qr_version": 6
  },
  {
-  "num": 137,
+  "num": 115,
   "id": "3iVcZ5G6tvkXZkZKlMpIUs",
   "titre": "Alright",
   "titre_translit": "",
@@ -4280,7 +3602,7 @@
   "qr_version": 6
  },
  {
-  "num": 138,
+  "num": 116,
   "id": "1CtAzw53AIXKjAemxy4b1j",
   "titre": "Beds Are Burning",
   "titre_translit": "",
@@ -4313,7 +3635,7 @@
   "qr_version": 6
  },
  {
-  "num": 139,
+  "num": 117,
   "id": "7y6JN3h9lQNaODRPzxtAKu",
   "titre": "J'ai deux passions (la fanfare, la révolution)",
   "titre_translit": "",
