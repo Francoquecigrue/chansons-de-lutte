@@ -187,13 +187,6 @@ Sotiris Petroulas, étudiant et militant de la jeunesse de gauche, est tué le 2
 Deux ans plus tard, la dictature des colonels (1967-1974) interdit la musique de Theodorakis, emprisonné puis exilé.
 note: parolier discuté (Theodorakis ou Iakovos Kambanellis).
 
-## 38a5MkKOALxgDWJHxqlWnj · Asma asmaton — Maria Farantouri
-statut: brouillon
-
-Extrait de la « Ballade de Mauthausen » (1965), cycle de chansons de Mikis Theodorakis sur des poèmes de Iakovos Kambanellis, survivant du camp de concentration de Mauthausen. Ce « Cantique des cantiques » décrit une jeune fille juive déportée, à la beauté intacte, dont plus personne ne sait où elle est.
-
-Maria Farantouri, voix de référence de Theodorakis, en est l'interprète historique. Le cycle est devenu une œuvre de mémoire de la déportation.
-
 ## 4eGkvQWYpLwxL9H7Va13x7 · L'Affiche rouge — Feu! Chatterton
 statut: brouillon
 

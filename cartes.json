@@ -742,36 +742,6 @@
  },
  {
   "num": 25,
-  "id": "38a5MkKOALxgDWJHxqlWnj",
-  "titre": "Άσμα ασμάτων",
-  "titre_translit": "Asma asmaton",
-  "titre_traduit": "Le cantique des cantiques",
-  "artistes": "Maria Farantouri",
-  "auteurs": "Iakovos Kambanellis (musique : Mikis Theodorakis)",
-  "annee": "1965",
-  "annee_source": "composition",
-  "annee_album": "2004",
-  "annee_incertaine": false,
-  "annee_version": "",
-  "version_tardive": false,
-  "lieu": "Mauthausen",
-  "pays": "Autriche",
-  "langue": "grec",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "Extrait de la Ballade de Mauthausen, écrite par un survivant du camp.",
-  "explicite": false,
-  "histoire": [
-   "Extrait de la « Ballade de Mauthausen » (1965), cycle de chansons de Mikis Theodorakis sur des poèmes de Iakovos Kambanellis, survivant du camp de concentration de Mauthausen. Ce « Cantique des cantiques » décrit une jeune fille juive déportée, à la beauté intacte, dont plus personne ne sait où elle est.",
-   "Maria Farantouri, voix de référence de Theodorakis, en est l'interprète historique. Le cycle est devenu une œuvre de mémoire de la déportation."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 26,
   "id": "4eGkvQWYpLwxL9H7Va13x7",
   "titre": "L'Affiche rouge",
   "titre_translit": "",
@@ -801,7 +771,7 @@
   "qr_version": 6
  },
  {
-  "num": 27,
+  "num": 26,
   "id": "6qa36OkEeQqGaWlOcpjlGD",
   "titre": "Sunday Bloody Sunday",
   "titre_translit": "",
@@ -831,7 +801,7 @@
   "qr_version": 6
  },
  {
-  "num": 28,
+  "num": 27,
   "id": "0dOg1ySSI7NkpAe89Zo0b9",
   "titre": "Born in the U.S.A.",
   "titre_translit": "",
@@ -864,7 +834,7 @@
   "qr_version": 6
  },
  {
-  "num": 29,
+  "num": 28,
   "id": "1qJ2FWK2nJMKKE0abGuo2A",
   "titre": "Arizona (shoot)",
   "titre_translit": "",
@@ -896,7 +866,7 @@
   "qr_version": 6
  },
  {
-  "num": 30,
+  "num": 29,
   "id": "2dOMGYKzJpnlFJRSa8dvwL",
   "titre": "Grândola, Vila Morena",
   "titre_translit": "",
@@ -929,7 +899,7 @@
   "qr_version": 6
  },
  {
-  "num": 31,
+  "num": 30,
   "id": "25u53mEJMoUkHcBWYavOVT",
   "titre": "Asimbonanga",
   "titre_translit": "",
@@ -959,7 +929,7 @@
   "qr_version": 6
  },
  {
-  "num": 32,
+  "num": 31,
   "id": "09laSLQxhzSksqWaYmY53j",
   "titre": "The Wearing of the Green",
   "titre_translit": "",
@@ -989,7 +959,7 @@
   "qr_version": 6
  },
  {
-  "num": 33,
+  "num": 32,
   "id": "3mH0Lmh3xjk16INiPISHq7",
   "titre": "A Luta Continua",
   "titre_translit": "",
@@ -1022,7 +992,7 @@
   "qr_version": 6
  },
  {
-  "num": 34,
+  "num": 33,
   "id": "3RZoPvPHZsPTTc94DfWSCL",
   "titre": "Zombie",
   "titre_translit": "",
@@ -1052,7 +1022,7 @@
   "qr_version": 6
  },
  {
-  "num": 35,
+  "num": 34,
   "id": "7xzMrUmlooPa1Fmp88hlYc",
   "titre": "Sodade",
   "titre_translit": "",
@@ -1085,7 +1055,7 @@
   "qr_version": 6
  },
  {
-  "num": 36,
+  "num": 35,
   "id": "4BY0xCh2pnrudpZDB7SboM",
   "titre": "11'30 contre les lois racistes",
   "titre_translit": "",
@@ -1115,7 +1085,7 @@
   "qr_version": 6
  },
  {
-  "num": 37,
+  "num": 36,
   "id": "5uuvRfL6yhUu6EwAyujRGY",
   "titre": "Nicaragua nicaragüita",
   "titre_translit": "",
@@ -1145,7 +1115,7 @@
   "qr_version": 6
  },
  {
-  "num": 38,
+  "num": 37,
   "id": "1Ou4ok09iAKdlog6tX27d0",
   "titre": "La Varsovienne",
   "titre_translit": "",
@@ -1175,7 +1145,7 @@
   "qr_version": 6
  },
  {
-  "num": 39,
+  "num": 38,
   "id": "4Dgus4Z1Dtbkv3BOnuwFf5",
   "titre": "This Is Not a Song, It's an Outburst: Or, the Establishment Blues",
   "titre_translit": "",
@@ -1205,7 +1175,7 @@
   "qr_version": 6
  },
  {
-  "num": 40,
+  "num": 39,
   "id": "2WfXI9I4MgPmJXQpH6G3X0",
   "titre": "Adékalom",
   "titre_translit": "",
@@ -1235,7 +1205,7 @@
   "qr_version": 6
  },
  {
-  "num": 41,
+  "num": 40,
   "id": "52CeRs25zJwj0kDUxGibym",
   "titre": "A desalambrar",
   "titre_translit": "",
@@ -1265,7 +1235,7 @@
   "qr_version": 6
  },
  {
-  "num": 42,
+  "num": 41,
   "id": "20EBvmb6LRpOqjcoTdkeME",
   "titre": "A las barricadas",
   "titre_translit": "",
@@ -1295,7 +1265,7 @@
   "qr_version": 6
  },
  {
-  "num": 43,
+  "num": 42,
   "id": "6IJIKoKYv71iF16hUiCg8i",
   "titre": "Cinturini",
   "titre_translit": "",
@@ -1327,7 +1297,7 @@
   "qr_version": 6
  },
  {
-  "num": 44,
+  "num": 43,
   "id": "5IhvrGqi5fRkBKprD3mijC",
   "titre": "El payandé",
   "titre_translit": "",
@@ -1361,7 +1331,7 @@
   "qr_version": 6
  },
  {
-  "num": 45,
+  "num": 44,
   "id": "4LTNAjsm2FA8BkvmELvDvt",
   "titre": "Kan ar Kann",
   "titre_translit": "",
@@ -1394,7 +1364,7 @@
   "qr_version": 6
  },
  {
-  "num": 46,
+  "num": 45,
   "id": "4kuVdlsLbfQyfn71k9umvI",
   "titre": "Casca l'uliva",
   "titre_translit": "",
@@ -1425,7 +1395,7 @@
   "qr_version": 6
  },
  {
-  "num": 47,
+  "num": 46,
   "id": "4dHzBEg7c46vcm5R6ZxJla",
   "titre": "Die Gedanken sind frei",
   "titre_translit": "",
@@ -1455,7 +1425,7 @@
   "qr_version": 6
  },
  {
-  "num": 48,
+  "num": 47,
   "id": "3PfqCDBnk0uqgMnX0FubQB",
   "titre": "Dissan na m'bera",
   "titre_translit": "",
@@ -1488,7 +1458,7 @@
   "qr_version": 6
  },
  {
-  "num": 49,
+  "num": 48,
   "id": "5L9MdJjYonYyktDQk2Ei6b",
   "titre": "Mona ki ngi xica",
   "titre_translit": "",
@@ -1518,7 +1488,7 @@
   "qr_version": 6
  },
  {
-  "num": 50,
+  "num": 49,
   "id": "4dlOK5lQLMTS66QEGZKsRc",
   "titre": "TERITORYO",
   "titre_translit": "",
@@ -1551,7 +1521,7 @@
   "qr_version": 6
  },
  {
-  "num": 51,
+  "num": 50,
   "id": "0huTXMuytB0jdah8wapKE7",
   "titre": "Treaty",
   "titre_translit": "",
@@ -1581,7 +1551,7 @@
   "qr_version": 6
  },
  {
-  "num": 52,
+  "num": 51,
   "id": "7Hgn9jJrVR340hgROuUp68",
   "titre": "جيفارا مات",
   "titre_translit": "Guevara mat",
@@ -1613,7 +1583,7 @@
   "qr_version": 6
  },
  {
-  "num": 53,
+  "num": 52,
   "id": "4aDCdCD9rfUoQ6FlWCF6nd",
   "titre": "임을 위한 행진곡",
   "titre_translit": "Imeul wihan haengjingok",
@@ -1646,7 +1616,7 @@
   "qr_version": 6
  },
  {
-  "num": 54,
+  "num": 53,
   "id": "33CTv3UT9kRPUrYBVJGCyk",
   "titre": "Ey Reqîb",
   "titre_translit": "",
@@ -1679,7 +1649,7 @@
   "qr_version": 6
  },
  {
-  "num": 55,
+  "num": 54,
   "id": "5QOLYYcJHuMBUNHjpshCxV",
   "titre": "Bandera",
   "titre_translit": "",
@@ -1708,7 +1678,7 @@
   "qr_version": 6
  },
  {
-  "num": 56,
+  "num": 55,
   "id": "4tCmDV359N1JIJ10BP3T9d",
   "titre": "Nkosi Sikelel' iAfrika",
   "titre_translit": "",
@@ -1738,7 +1708,7 @@
   "qr_version": 6
  },
  {
-  "num": 57,
+  "num": 56,
   "id": "19IMseaUnXysasvdWzg14e",
   "titre": "Joe Hill",
   "titre_translit": "",
@@ -1768,7 +1738,7 @@
   "qr_version": 6
  },
  {
-  "num": 58,
+  "num": 57,
   "id": "1q1l887xA1xEmReGHFvp7d",
   "titre": "Bayan ko",
   "titre_translit": "",
@@ -1799,7 +1769,7 @@
   "qr_version": 6
  },
  {
-  "num": 59,
+  "num": 58,
   "id": "7qZg6ZNvhds5bcWgjWoWsT",
   "titre": "برای",
   "titre_translit": "Baraye",
@@ -1830,7 +1800,7 @@
   "qr_version": 6
  },
  {
-  "num": 60,
+  "num": 59,
   "id": "0ApurVd4mTOSaiYksHC71q",
   "titre": "పొడుస్తున్న పొద్దు",
   "titre_translit": "Podustunna poddu",
@@ -1860,7 +1830,7 @@
   "qr_version": 6
  },
  {
-  "num": 61,
+  "num": 60,
   "id": "6dN5MTGByJz4DRQ8SCiWh6",
   "titre": "一无所有",
   "titre_translit": "Yi wu suo you",
@@ -1890,7 +1860,7 @@
   "qr_version": 6
  },
  {
-  "num": 62,
+  "num": 61,
   "id": "0OrdlzQYmrBPzdVE7RfGMZ",
   "titre": "L'Internationale",
   "titre_translit": "",
@@ -1923,7 +1893,7 @@
   "qr_version": 6
  },
  {
-  "num": 63,
+  "num": 62,
   "id": "2Hl50csyVez5puPS17tgfj",
   "titre": "Le Temps des cerises",
   "titre_translit": "",
@@ -1955,7 +1925,7 @@
   "qr_version": 6
  },
  {
-  "num": 64,
+  "num": 63,
   "id": "2cCkoE9Y52cfxXT3PJk7wT",
   "titre": "Gloire au 17e",
   "titre_translit": "",
@@ -1988,7 +1958,7 @@
   "qr_version": 6
  },
  {
-  "num": 65,
+  "num": 64,
   "id": "1quPFZke59YbFxEEvpZIIw",
   "titre": "L'Alouette en colère",
   "titre_translit": "",
@@ -2018,7 +1988,7 @@
   "qr_version": 6
  },
  {
-  "num": 66,
+  "num": 65,
   "id": "75QrWlg89oZH1hEpEKaqNI",
   "titre": "We Shall Overcome",
   "titre_translit": "",
@@ -2050,7 +2020,7 @@
   "qr_version": 6
  },
  {
-  "num": 67,
+  "num": 66,
   "id": "4GZOw5mE61BZid485bfRbd",
   "titre": "Mississippi Goddam",
   "titre_translit": "",
@@ -2082,7 +2052,7 @@
   "qr_version": 6
  },
  {
-  "num": 68,
+  "num": 67,
   "id": "1Ci7v79XQBELdASl5foNUV",
   "titre": "Glad to Be Gay",
   "titre_translit": "",
@@ -2114,7 +2084,7 @@
   "qr_version": 6
  },
  {
-  "num": 69,
+  "num": 68,
   "id": "0b6ZXYZlEiEyVR8QBZ9Ca1",
   "titre": "Between the Wars",
   "titre_translit": "",
@@ -2146,7 +2116,7 @@
   "qr_version": 6
  },
  {
-  "num": 70,
+  "num": 69,
   "id": "2WVge5wMPAEwa17DVP3WA5",
   "titre": "Sonny's Lettah",
   "titre_translit": "",
@@ -2178,7 +2148,7 @@
   "qr_version": 6
  },
  {
-  "num": 71,
+  "num": 70,
   "id": "2ACMWl2uBOK14qhLCVY1n2",
   "titre": "The Freedom Come-All-Ye",
   "titre_translit": "",
@@ -2211,7 +2181,7 @@
   "qr_version": 6
  },
  {
-  "num": 72,
+  "num": 71,
   "id": "4GbNnmstDDDRPPI61PuTu7",
   "titre": "Yma o Hyd",
   "titre_translit": "",
@@ -2243,7 +2213,7 @@
   "qr_version": 6
  },
  {
-  "num": 73,
+  "num": 72,
   "id": "7orMDtonp7rZMRdQAsdnZj",
   "titre": "Soweto Blues",
   "titre_translit": "",
@@ -2275,7 +2245,7 @@
   "qr_version": 6
  },
  {
-  "num": 74,
+  "num": 73,
   "id": "5CL8CLF5vkYpCdaGwgQjGK",
   "titre": "Brigadier Sabari",
   "titre_translit": "",
@@ -2305,7 +2275,7 @@
   "qr_version": 6
  },
  {
-  "num": 75,
+  "num": 74,
   "id": "53PkKMYPmpGoocpiiWHbyJ",
   "titre": "La Casa del Mouradia",
   "titre_translit": "",
@@ -2335,7 +2305,7 @@
   "qr_version": 6
  },
  {
-  "num": 76,
+  "num": 75,
   "id": "0cMaMqufVDYahIgLUUfbe5",
   "titre": "رئيس البلاد",
   "titre_translit": "Raïs lebled",
@@ -2367,7 +2337,7 @@
   "qr_version": 6
  },
  {
-  "num": 77,
+  "num": 76,
   "id": "48esvnmfLlj5CWn5h0gQ66",
   "titre": "جواز السفر",
   "titre_translit": "Jawaz al-safar",
@@ -2398,7 +2368,7 @@
   "qr_version": 6
  },
  {
-  "num": 78,
+  "num": 77,
   "id": "3fXR8073ElSAksK8xEyHEl",
   "titre": "زهرة المدائن",
   "titre_translit": "Zahrat al-mada'in",
@@ -2430,7 +2400,7 @@
   "qr_version": 6
  },
  {
-  "num": 79,
+  "num": 78,
   "id": "1HOM6L86kIRs0TaPBkQOZp",
   "titre": "ہم دیکھیں گے",
   "titre_translit": "Hum dekhenge",
@@ -2462,7 +2432,7 @@
   "qr_version": 6
  },
  {
-  "num": 80,
+  "num": 79,
   "id": "2wUO0qAbOldULbFt1hXXLL",
   "titre": "আমার ভাইয়ের রক্তে রাঙানো",
   "titre_translit": "Amar bhaier rokte rangano",
@@ -2494,7 +2464,7 @@
   "qr_version": 6
  },
  {
-  "num": 81,
+  "num": 80,
   "id": "4uZrEi9OP8VW1LbBRl61fd",
   "titre": "島嶼天光",
   "titre_translit": "Tó-sū thinn-kng",
@@ -2526,7 +2496,7 @@
   "qr_version": 6
  },
  {
-  "num": 82,
+  "num": 81,
   "id": "1f7YBz1mbr8EnFSiOoCEd2",
   "titre": "Хочу перемен",
   "titre_translit": "Khotchou peremen",
@@ -2558,7 +2528,7 @@
   "qr_version": 6
  },
  {
-  "num": 83,
+  "num": 82,
   "id": "51y6ZWWPy4vI9Ob6jIdLxQ",
   "titre": "Mury",
   "titre_translit": "",
@@ -2590,7 +2560,7 @@
   "qr_version": 6
  },
  {
-  "num": 84,
+  "num": 83,
   "id": "68glVrjxlFKiFYuSh9LXrk",
   "titre": "Modlitba pro Martu",
   "titre_translit": "",
@@ -2622,7 +2592,7 @@
   "qr_version": 6
  },
  {
-  "num": 85,
+  "num": 84,
   "id": "4HQKeLiSi1NZ9xOyT5vAaW",
   "titre": "Rauch-Haus-Song",
   "titre_translit": "",
@@ -2655,7 +2625,7 @@
   "qr_version": 6
  },
  {
-  "num": 86,
+  "num": 85,
   "id": "6xpSAkcNCoXbnfb59m1jcb",
   "titre": "Ой у лузі червона калина",
   "titre_translit": "Oï ou louzi tchervona kalyna",
@@ -2687,7 +2657,7 @@
   "qr_version": 6
  },
  {
-  "num": 87,
+  "num": 86,
   "id": "0HmpLLNCHGKwZ2EAs23Xey",
   "titre": "Fischia il vento",
   "titre_translit": "",
@@ -2719,7 +2689,7 @@
   "qr_version": 6
  },
  {
-  "num": 88,
+  "num": 87,
   "id": "3JvrelQ6lXF8Z3GnMRSiQF",
   "titre": "Contessa",
   "titre_translit": "",
@@ -2751,7 +2721,7 @@
   "qr_version": 6
  },
  {
-  "num": 89,
+  "num": 88,
   "id": "3lMdlg0BOahD6CEL1NIt1u",
   "titre": "E depois do adeus",
   "titre_translit": "",
@@ -2783,7 +2753,7 @@
   "qr_version": 6
  },
  {
-  "num": 90,
+  "num": 89,
   "id": "0vJWiAk6lOEsYEwF4pyZLf",
   "titre": "¡Me gritaron negra!",
   "titre_translit": "",
@@ -2813,7 +2783,7 @@
   "qr_version": 6
  },
  {
-  "num": 91,
+  "num": 90,
   "id": "53WTHioMa93rWTmLKdtuyV",
   "titre": "Techos de cartón",
   "titre_translit": "",
@@ -2844,7 +2814,7 @@
   "qr_version": 6
  },
  {
-  "num": 92,
+  "num": 91,
   "id": "23ibUqoOsNdiOymw2fqGeH",
   "titre": "Sólo le pido a Dios",
   "titre_translit": "",
@@ -2877,7 +2847,7 @@
   "qr_version": 6
  },
  {
-  "num": 93,
+  "num": 92,
   "id": "2jyi1Y6NDZWLNnkQkzrggE",
   "titre": "Cálice",
   "titre_translit": "",
@@ -2909,7 +2879,7 @@
   "qr_version": 6
  },
  {
-  "num": 94,
+  "num": 93,
   "id": "3Xx06WzioypZaMOzxQ3xyc",
   "titre": "Pra não dizer que não falei das flores",
   "titre_translit": "",
@@ -2941,7 +2911,7 @@
   "qr_version": 6
  },
  {
-  "num": 95,
+  "num": 94,
   "id": "7osKUmwWUDQT2esVjNyBTO",
   "titre": "Gula Gula",
   "titre_translit": "",
@@ -2972,7 +2942,7 @@
   "qr_version": 6
  },
  {
-  "num": 96,
+  "num": 95,
   "id": "1S29RfjpARVjPc3qafRZSL",
   "titre": "Đelem, đelem",
   "titre_translit": "",
@@ -3005,7 +2975,7 @@
   "qr_version": 6
  },
  {
-  "num": 97,
+  "num": 96,
   "id": "77mF010KCnHfBoIOYDcUwS",
   "titre": "Go Down Moses",
   "titre_translit": "",
@@ -3037,7 +3007,7 @@
   "qr_version": 6
  },
  {
-  "num": 98,
+  "num": 97,
   "id": "52PY6oFEWD1ayhU3GZXSVv",
   "titre": "Le Chant des ouvriers",
   "titre_translit": "",
@@ -3069,7 +3039,7 @@
   "qr_version": 6
  },
  {
-  "num": 99,
+  "num": 98,
   "id": "4pwt5yTg2kIiAzmMvKzEmL",
   "titre": "La Adelita",
   "titre_translit": "",
@@ -3102,7 +3072,7 @@
   "qr_version": 6
  },
  {
-  "num": 100,
+  "num": 99,
   "id": "4195rtDurqMQNTumiEuQLK",
   "titre": "Смело, товарищи, в ногу",
   "titre_translit": "Smelo, tovarichtchi, v nogou",
@@ -3135,7 +3105,7 @@
   "qr_version": 6
  },
  {
-  "num": 101,
+  "num": 100,
   "id": "277rtLKNLyqm5cx1tvlMBU",
   "titre": "قسما",
   "titre_translit": "Qassaman",
@@ -3168,7 +3138,7 @@
   "qr_version": 6
  },
  {
-  "num": 102,
+  "num": 101,
   "id": "3aGU0SQ05rKVm0hX52yYub",
   "titre": "À bas l'État policier",
   "titre_translit": "",
@@ -3199,7 +3169,7 @@
   "qr_version": 6
  },
  {
-  "num": 103,
+  "num": 102,
   "id": "4CuIXsZWfy6ozGNOkLSFjf",
   "titre": "Gia tài của mẹ",
   "titre_translit": "",
@@ -3231,7 +3201,7 @@
   "qr_version": 6
  },
  {
-  "num": 104,
+  "num": 103,
   "id": "0CkyQsfOn19oBcLO83NFHR",
   "titre": "שיר לשלום",
   "titre_translit": "Shir LaShalom",
@@ -3263,7 +3233,7 @@
   "qr_version": 6
  },
  {
-  "num": 105,
+  "num": 104,
   "id": "0nITh1pXAthtYxfl4nwiLK",
   "titre": "Kalfou Danjere",
   "titre_translit": "",
@@ -3293,7 +3263,7 @@
   "qr_version": 6
  },
  {
-  "num": 106,
+  "num": 105,
   "id": "0uV5k4guT9K6hBRR73Md7P",
   "titre": "Bury My Heart at Wounded Knee",
   "titre_translit": "",
@@ -3323,7 +3293,7 @@
   "qr_version": 6
  },
  {
-  "num": 107,
+  "num": 106,
   "id": "18wklfmBgSFXM3gq3cazOn",
   "titre": "Darah Juang",
   "titre_translit": "",
@@ -3353,7 +3323,7 @@
   "qr_version": 6
  },
  {
-  "num": 108,
+  "num": 107,
   "id": "4dovvvSA1ImJfHvbxb1wgE",
   "titre": "Clandestino",
   "titre_translit": "",
@@ -3384,7 +3354,7 @@
   "qr_version": 6
  },
  {
-  "num": 109,
+  "num": 108,
   "id": "4LATmdLm6VtLmhIMfsdeRT",
   "titre": "Douce France",
   "titre_translit": "",
@@ -3417,7 +3387,7 @@
   "qr_version": 6
  },
  {
-  "num": 110,
+  "num": 109,
   "id": "6WgBIPHwkQhCqMNnR5hQCN",
   "titre": "Streets of Philadelphia",
   "titre_translit": "",
@@ -3447,7 +3417,7 @@
   "qr_version": 6
  },
  {
-  "num": 111,
+  "num": 110,
   "id": "01uqI4H13Gsd8Lyl1EYd8H",
   "titre": "Same Love",
   "titre_translit": "",
@@ -3479,7 +3449,7 @@
   "qr_version": 6
  },
  {
-  "num": 112,
+  "num": 111,
   "id": "0aEIxHe0MJRIMmdYs1t9D6",
   "titre": "Tencere Tava Havası",
   "titre_translit": "",
@@ -3509,7 +3479,7 @@
   "qr_version": 6
  },
  {
-  "num": 113,
+  "num": 112,
   "id": "3KkrS7aK3FC5XF478utUeZ",
   "titre": "Un violador en tu camino",
   "titre_translit": "",
@@ -3541,7 +3511,7 @@
   "qr_version": 6
  },
  {
-  "num": 114,
+  "num": 113,
   "id": "3iVcZ5G6tvkXZkZKlMpIUs",
   "titre": "Alright",
   "titre_translit": "",
@@ -3573,7 +3543,7 @@
   "qr_version": 6
  },
  {
-  "num": 115,
+  "num": 114,
   "id": "1CtAzw53AIXKjAemxy4b1j",
   "titre": "Beds Are Burning",
   "titre_translit": "",
@@ -3606,7 +3576,7 @@
   "qr_version": 6
  },
  {
-  "num": 116,
+  "num": 115,
   "id": "7y6JN3h9lQNaODRPzxtAKu",
   "titre": "J'ai deux passions (la fanfare, la révolution)",
   "titre_translit": "",
