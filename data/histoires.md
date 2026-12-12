@@ -331,11 +331,12 @@ note: année d'écriture inconnue.
 
 ## 5IhvrGqi5fRkBKprD3mijC · El payandé — Lucha Reyes
 statut: brouillon
-note: auteur et date inconnus
+sources: https://criollosperuanos.com/letradecanciones/elpayande.htm ; http://centenariodelsocialismoperuano.blogspot.com/2014/05/el-payande.html ; https://en.wikipedia.org/wiki/La_Llorona_(Lhasa_de_Sela_album)
+note: auteurs et date (1867 ?) à confirmer ; certaines sources la datent d'avant l'abolition au Pérou (1854)
 
-Chanson de la côte caraïbe colombienne, interprétée ici par la chanteuse péruvienne Lucha Reyes. La narratrice, née esclave au bord du fleuve Magdalena, rêve de se venger du maître qui l'exploite.
+Danza péruvienne du XIXe siècle, attribuée à Vicente Holguín et Luis E. Albertini (Holguín serait un exilé colombien abolitionniste). La narratrice est née esclave sous un payandé, un arbre des rives du fleuve Magdalena en Colombie, fille d'une mère esclave. Elle décrit le fouet du maître et finit par jurer de se venger.
 
-Elle appartient au répertoire afro-américain du Pacifique et des Caraïbes qui garde la mémoire de l'esclavage. Auteur et date d'origine restent à établir.
+Presque inconnue hors du Pérou, la chanson y est restée au répertoire criollo et afro-péruvien. La chanteuse afro-péruvienne Lucha Reyes (1936-1973) l'enregistre, et la Mexicano-Américaine Lhasa de Sela la reprend en 1997 sur l'album « La Llorona ».
 
 ## 4LTNAjsm2FA8BkvmELvDvt · Kan ar Kann — Tri Yann
 statut: brouillon
