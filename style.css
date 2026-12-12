@@ -4,6 +4,8 @@ body { margin: 0; font-family: system-ui, "Noto Sans", sans-serif; background: v
 a { color: var(--rouge); }
 .entete { padding: 1.5rem 1rem 1rem; text-align: center; }
 .entete h1 { margin: 0; color: var(--rouge); text-transform: uppercase; letter-spacing: .08em; }
+.regles { max-width: 40rem; margin: 0 auto 1rem; text-align: left; }
+.regles summary { cursor: pointer; color: var(--rouge); font-weight: 700; text-align: center; }
 .entete p { margin: .4rem auto 1rem; max-width: 40rem; color: var(--gris); }
 .bouton, button { font: inherit; border: 2px solid var(--rouge); background: var(--rouge); color: #fff; padding: .45rem .9rem; border-radius: .4rem; cursor: pointer; text-decoration: none; display: inline-block; }
 button.secondaire, .actions button { background: #fff; color: var(--rouge); }
@@ -18,13 +20,24 @@ button:disabled { opacity: .45; cursor: default; }
 .recto { background: var(--rouge); color: #fff; justify-content: center; gap: .6rem; }
 .recto img { width: 80%; height: auto; background: #fff; border-radius: .3rem; }
 .num { font-size: .8rem; }
-.verso .lieu { font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gris); }
 .verso .annee { font-size: 2.6rem; font-weight: 800; color: var(--rouge); line-height: 1.1; margin-top: .3rem; }
 .alerte { font-size: .65rem; color: var(--rouge); border: 1px solid var(--rouge); padding: 0 .3rem; }
 .verso .titre { font-weight: 700; margin-top: .5rem; overflow-wrap: anywhere; }
 .verso .artistes { font-size: .85rem; color: #333; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .verso .contexte { font-size: .75rem; color: #333; overflow: auto; margin: .4rem 0; }
-.verso .causes { margin-top: auto; font-size: .7rem; color: var(--gris); }
+.verso .causes { margin-top: auto; display: flex; gap: .4rem; justify-content: center; }
+.picto { width: 1.1rem; height: 1.1rem; opacity: .75; }
+.traduction { font-size: .8rem; font-style: italic; color: var(--gris); }
+.deux-dates { font-size: .8rem; color: #333; margin-top: .2rem; }
+.ligne-date strong { color: var(--texte); }
+/* Cases du point bonus (lieu et langue) */
+.bonus { display: flex; gap: .4rem; width: 100%; margin-top: .5rem; text-align: center; }
+.case-bonus { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: .1rem;
+  border: 1px solid var(--rouge); border-radius: .35rem; background: #fbeceb; padding: .25rem .3rem; }
+.case-bonus .etiquette { font-size: .6rem; text-transform: uppercase; letter-spacing: .06em; color: var(--rouge); font-weight: 700; }
+.case-bonus .valeur { font-size: .85rem; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.case-bonus .sous { font-size: .7rem; color: var(--gris); }
+.case-bonus .drapeau { width: 1.2em; height: .9em; object-fit: cover; object-position: left center; margin-right: .25em; vertical-align: -.1em; outline: 1px solid #0002; }
 .explicite { font-size: .6rem; border: 1px solid currentColor; padding: 0 .2rem; margin-left: .3rem; vertical-align: middle; }
 .actions { display: flex; justify-content: space-between; align-items: center; padding: .4rem .6rem; border-top: 1px solid #eee; }
 .actions button { padding: .2rem .6rem; font-size: .85rem; }

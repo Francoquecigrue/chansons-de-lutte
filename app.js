@@ -3,8 +3,6 @@
 const $ = (s) => document.querySelector(s);
 const etat = { cartes: [], revelees: new Set() };
 
-// « France (Corse) » est filtré sous « France ».
-const paysBase = (p) => (p || "").replace(/\s*\(.*\)$/, "");
 const langues = (l) => (l || "").split(",").map((x) => x.trim()).filter(Boolean);
 
 function remplir(select, valeurs) {
@@ -29,19 +27,19 @@ function carte(c) {
     el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
     el("span", { class: "num" }, `n° ${c.num}`));
-  const lieu = [c.pays, c.langue].filter(Boolean).join(" · ");
   const verso = el("div", { class: "face verso" },
-    el("div", { class: "lieu" }, lieu),
     el("div", { class: "annee" }, c.annee || "?"),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
     el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
-    el("div", { class: "artistes" }, c.artistes),
+    c.titre_traduit ? el("div", { class: "traduction" }, `« ${c.titre_traduit} »`) : null,
+    blocPersonnes(c),
+    blocBonus(c),
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,
     c.histoire && c.histoire.length ? el("details", { class: "histoire" },
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),
       c.histoire.map((t) => el("p", {}, t)),
       c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, "Texte provisoire, en cours de vérification.") : null) : null,
-    el("div", { class: "causes" }, c.causes.join(" · ")));
+    blocCauses(c));
   return el("article", { class: "carte" + (visible ? " revelee" : ""), "data-id": c.id },
     visible ? verso : recto,
     el("div", { class: "actions" },
@@ -58,7 +56,7 @@ function basculer(id) {
 function afficher() {
   const p = $("#f-pays").value, ca = $("#f-cause").value, la = $("#f-langue").value;
   const liste = etat.cartes.filter((c) =>
-    (!p || paysBase(c.pays) === p) && (!ca || c.causes.includes(ca)) && (!la || langues(c.langue).includes(la)));
+    (!p || c.pays === p) && (!ca || c.causes.includes(ca)) && (!la || langues(c.langue).includes(la)));
   $("#grille").replaceChildren(...liste.map(carte));
   $("#compte").textContent = `${liste.length} carte${liste.length > 1 ? "s" : ""} sur ${etat.cartes.length}`;
 }
@@ -72,7 +70,7 @@ async function demarrer() {
     $("#grille").textContent = "Impossible de charger cartes.json. Ouvrez le site via un serveur web (voir README), pas en file://.";
     return;
   }
-  remplir($("#f-pays"), etat.cartes.map((c) => paysBase(c.pays)));
+  remplir($("#f-pays"), etat.cartes.map((c) => c.pays));
   remplir($("#f-cause"), etat.cartes.flatMap((c) => c.causes));
   remplir($("#f-langue"), etat.cartes.flatMap((c) => langues(c.langue)));
   ["#f-pays", "#f-cause", "#f-langue"].forEach((s) => $(s).addEventListener("change", afficher));
