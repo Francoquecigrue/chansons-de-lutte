@@ -1,8 +1,15 @@
 # Chansons de lutte
 
-Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'artiste, l'auteur du texte, le lieu, la langue et le contexte. Point bonus si un joueur trouve la langue et le lieu. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
+Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'interprète, le lieu, la langue et un court contexte. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
 
 Projet indépendant, sans lien avec aucun jeu commercial existant.
+
+## Règles du jeu
+
+- À son tour, un joueur écoute une chanson sans voir la carte, puis la place sur sa ligne du temps : avant, entre ou après ses cartes. On classe l'**année d'écriture**, pas celle de l'enregistrement.
+- Si elle est bien placée, il garde la carte ; sinon, elle est défaussée.
+- **Point bonus** : le joueur trouve à la fois la **langue** et le **lieu** de la chanson. On ne demande ni l'artiste ni le titre, car beaucoup de ces chansons sont peu connues.
+- Le lieu est souple : la carte indique l'unité territoriale la plus pertinente (Catalogne, Pays basque, Congo belge, Empire russe…) et, en dessous, le pays actuel (Espagne, RD Congo…). Les deux réponses sont acceptées.
 
 ## Contenu
 
@@ -23,19 +30,20 @@ Projet indépendant, sans lien avec aucun jeu commercial existant.
 Colonnes :
 
 - `id`, `uri`, `isrc`, `titre_spotify`, `album`, `date_album`, `annee_album`, `explicite`, `duree_s`, `label` : métadonnées Spotify. Pour un nouveau titre, saisir seulement `id` et `uri` puis lancer `outils/spotify.py` (voir « Ajouter des titres »).
-- `ligne_source` : ordre des cartes (numéro de ligne dans le CSV d'origine ; 200 + n pour les titres ajoutés hors playlist).
+- `ligne_source` : ordre des cartes (numéro de ligne dans le CSV d'origine ; 200 et plus pour les titres ajoutés hors playlist).
 - `titre_carte` : titre imprimé, dans la langue et l'écriture d'origine (arabe, cyrillique, hébreu…).
-- `titre_translit`, `titre_traduit` : translittération en alphabet latin et traduction française, affichées sous le titre. Vides si inutiles.
-- `auteurs` : auteur du texte (et du compositeur entre parenthèses si utile). Affiché « texte : … » s'il diffère de l'interprète.
-- `artistes` : interprètes de la version jouée, séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
+- `titre_translit` : translittération en alphabet latin, imprimée sous le titre avant la traduction. Vide si inutile.
+- `titre_traduit` : traduction du titre, imprimée en petit sous le titre original. Vide (ou identique au titre) = rien d'affiché. Propositions à relire.
+- `artistes` : interprètes, séparés par des virgules. À raccourcir si besoin (ex. « 11'30 contre les lois racistes »).
+- `auteurs` : auteurs du texte (et de la musique si utile). Affichés seulement pour les versions tardives (voir plus bas). Pré-remplis depuis les histoires pour une quarantaine de chansons, à vérifier.
 - `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Une année incertaine s'écrit quand même (année la plus probable) avec `annee_incertaine` = `oui` : le verso affiche « 1975 ? ». Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
-- `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture, le verso indique « écrite en X · cette version : Y ».
+- `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture (ou si la version est tardive), le verso donne les deux dates : « ✍ Écrite en X · auteurs » puis « 🎙 Interprétée en Y · interprètes » (« Interprétée plus tard » si Y est inconnue). C'est ce qui permet d'inclure des chansons antérieures à l'enregistrement (Ah ! ça ira, 1790).
 - `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Version tardive » apparaît au recto des cartes et pendant l'écoute.
 - Ces trois colonnes ont été **pré-remplies de mémoire** pour 58 et 56 chansons : à vérifier (voir `a_verifier`).
-- `lieu` : unité territoriale la plus pertinente pour la lutte évoquée (Pays basque, Empire russe, Galicie…), pas celle de l'interprète.
-- `pays` : pays actuel correspondant (Espagne, Ukraine…). Le verso affiche « lieu / pays » ; les deux sont acceptés comme réponse.
-- `langue`, `cause` : à relire. Plusieurs causes séparées par `|`. Champ vide = inconnu.
-- `contexte` : vide, texte court du verso (environ 200 caractères maximum).
+- `lieu`, `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. Il s'agit du lieu de la lutte évoquée, pas de celui de l'interprète. `lieu` = unité territoriale la plus pertinente quand elle diffère du pays (région, pays disparu, ex. « Catalogne », « Congo belge », « URSS ») ; `pays` = pays **actuel**, imprimé en dessous (vide seulement pour « International » ou « Amérique latine »). Plusieurs causes séparées par `|`. Champ vide = inconnu. Au verso, chaque cause est remplacée par un pictogramme : correspondance dans `outils/causes.json`, fichiers dans `vendor/icones/` (Lucide, licence ISC ; `anarchie.svg` dessiné pour le projet). Une nouvelle cause sans pictogramme n'affiche rien.
+- Style des cartes : direction « affiche » rouge et noir dans `outils/style-cartes.css` (ajouté après le CSS de base de `outils/cartes.py`). Polices Anton et Archivo Narrow (SIL OFL 1.1) dans `vendor/polices/`, intégrées au HTML. Les causes s'affichent avec leur pictogramme et leur nom.
+- Drapeaux : `outils/drapeaux.json` associe un nom de pays ou de région à un fichier de `vendor/drapeaux/` (flag-icons, licence MIT). Pour un nouveau pays, ajouter la ligne et copier le SVG depuis le paquet npm `flag-icons` (`flags/4x3/<code>.svg`). Sans correspondance, la carte s'affiche sans drapeau. Les fichiers `hist-*.svg` (Congo belge, Empire russe, URSS, Bretagne, Occitanie, Asturies) et `corse.svg` sont les drapeaux officiels de Wikimedia Commons ; sources, auteurs et licences dans `vendor/drapeaux/SOURCES-wikimedia.md` (le drapeau breton est en CC BY-SA 4.0 et demande une mention de l'auteur).
+- `contexte` : texte court du verso (environ 200 caractères maximum).
 - `verifie` : mettre `oui` une fois la ligne relue.
 - `a_verifier` : remarques (dates placeholder, titres explicites, titres à discuter, Kino, Corse, Burning Spear).
 
@@ -81,6 +89,16 @@ Dans `jouer.html`, étape 3, choisir « Solo ». Une première carte est révél
 
 Seules les chansons dont l'année d'écriture est connue sont jouées (58 pour l'instant). Le sablier prévient le joueur quand la version entendue a été enregistrée au moins 20 ans après l'écriture.
 
+## Traduction (anglais)
+
+Les contenus sont rédigés en français d'abord. Pour préparer une autre langue :
+
+- les textes fixes des cartes (« Lieu », « Langue », « Version tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
+- ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `titre_traduit_en` (traduction anglaise du titre), `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
+- `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf` sans toucher aux fichiers français.
+
+Restent à traduire plus tard : les histoires (`data/histoires.md`) et les pages du site.
+
 ## Générer les cartes
 
 ```bash
@@ -98,7 +116,7 @@ Repris du modèle de production fourni :
 - carte de 94 × 94 mm fond perdu compris (2 mm), soit **90 × 90 mm après découpe** ;
 - zone utile 86 × 86 mm (2 mm de marge de sécurité à l'intérieur du trait de coupe) ;
 - coin haut gauche de chaque carte (fond perdu compris) : x = 13, 113, 213 mm ; y = 23, 128, 233, 338 mm ;
-- pages impaires = rectos (QR codes), pages paires = versos ; pas de traits de coupe dessinés, comme dans le modèle.
+- pages impaires = rectos (QR codes, sans numéro pour ne pas rendre les cartes identifiables), pages paires = versos ; pas de traits de coupe dessinés, comme dans le modèle.
 
 100 cartes = 9 planches recto verso (18 pages), la dernière avec 4 cartes.
 

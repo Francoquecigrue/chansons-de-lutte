@@ -158,7 +158,7 @@ P = {
 COLONNES = [
     "id", "uri", "isrc", "titre_spotify", "titre_carte", "artistes", "album",
     "date_album", "annee_album", "annee_composition", "annee_enregistrement",
-    "version_tardive", "pays", "langue", "cause",
+    "version_tardive", "lieu", "pays", "langue", "cause",
     "contexte", "explicite", "duree_s", "label", "ligne_source", "verifie",
     "a_verifier",
 ]
@@ -230,6 +230,7 @@ def main():
             "annee_composition": "",
             "annee_enregistrement": "",
             "version_tardive": "",
+            "lieu": "",
             "pays": pays,
             "langue": langue,
             "cause": cause,
