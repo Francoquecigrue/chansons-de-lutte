@@ -3,19 +3,24 @@
   "num": 1,
   "id": "7fSZa5OqnRnhJBdeRZlbjh",
   "titre": "El pueblo unido jamás será vencido",
+  "titre_translit": "",
+  "titre_traduit": "Le peuple uni ne sera jamais vaincu",
   "artistes": "Quilapayún",
+  "auteurs": "Sergio Ortega, Quilapayún",
   "annee": "1973",
   "annee_source": "composition",
   "annee_album": "1990",
-  "annee_version": "",
+  "annee_incertaine": false,
+  "annee_version": "1973",
   "version_tardive": false,
+  "lieu": "Santiago",
   "pays": "Chili",
   "langue": "espagnol",
   "causes": [
    "révolution",
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Composée en juin 1973 à partir d'un slogan de manifestation pour Allende, trois mois avant le coup d'État de Pinochet. Devenue un chant de lutte mondial.",
   "explicite": false,
   "histoire": [
    "Composée en juin 1973 par Sergio Ortega, avec Quilapayún, à partir d'un slogan scandé dans les manifestations de soutien au gouvernement de l'Unité populaire de Salvador Allende, alors menacé par l'opposition et une partie de l'armée. Trois mois plus tard, le coup d'État du général Pinochet (11 septembre 1973) renverse Allende.",
@@ -29,18 +34,23 @@
   "num": 2,
   "id": "7DGPR4XzmRCUT62QQB7T21",
   "titre": "La retraite",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Les Vulves Assassines",
+  "auteurs": "Les Vulves Assassines",
   "annee": "2022",
   "annee_source": "composition",
   "annee_album": "2022",
+  "annee_incertaine": false,
   "annee_version": "2022",
   "version_tardive": false,
+  "lieu": "France",
   "pays": "France",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Punk-rap féministe de 2022, diffusé dans les cortèges contre la réforme des retraites de 2023.",
   "explicite": false,
   "histoire": [
    "Les Vulves Assassines, groupe de punk-rap féministe, publient « La retraite » en 2022 sur l'album « Das Kapital », consacré à la lutte des classes, au chômage et au travail.",
@@ -56,18 +66,23 @@
   "num": 3,
   "id": "4qrmFIRYVgp3GdW4FmkyIp",
   "titre": "L'estaca",
+  "titre_translit": "",
+  "titre_traduit": "Le pieu",
   "artistes": "Lluis Llach",
+  "auteurs": "Lluís Llach",
   "annee": "1968",
   "annee_source": "composition",
   "annee_album": "2007",
+  "annee_incertaine": false,
   "annee_version": "1968",
   "version_tardive": false,
-  "pays": "Espagne (Catalogne)",
+  "lieu": "Catalogne",
+  "pays": "Espagne",
   "langue": "catalan",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Sous Franco, un vieil homme explique qu'en tirant tous ensemble on fera tomber le pieu qui nous attache. Hymne de la résistance catalane.",
   "explicite": false,
   "histoire": [
    "Écrite en catalan par Lluís Llach en 1968, sous la dictature de Franco, qui réprimait l'usage public du catalan. Un vieil homme explique à un enfant que le pieu (« l'estaca ») auquel tous sont attachés tombera si chacun tire de son côté : une métaphore de l'union contre la dictature, assez voilée pour passer en partie la censure.",
@@ -79,73 +94,25 @@
  },
  {
   "num": 4,
-  "id": "2XdbtpBw3XiGGkyJGX89WG",
-  "titre": "La semaine sanglante",
-  "artistes": "Francesca Solleville",
-  "annee": "1871",
-  "annee_source": "composition",
-  "annee_album": "2016",
-  "annee_version": "",
-  "version_tardive": true,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Paroles de Jean-Baptiste Clément, communard, écrites en 1871 juste après la « Semaine sanglante » (21-28 mai), l'écrasement de la Commune de Paris par l'armée versaillaise, qui fit des milliers de morts. Clément, qui s'était caché pendant la répression, y dénonce les exécutions sommaires et promet le retour de la révolte.",
-   "Elle est chantée chaque année au mur des Fédérés, au cimetière du Père-Lachaise, où furent fusillés les derniers communards. Francesca Solleville, grande interprète de la chanson engagée française, l'a enregistrée parmi d'autres chants de la Commune."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 5,
-  "id": "6R8R2nEtGQiAeAOTZTRwgS",
-  "titre": "Table ronde",
-  "artistes": "Grand Kalle Et l'African Jazz",
-  "annee": "1960",
-  "annee_source": "composition",
-  "annee_album": "2013",
-  "annee_version": "1960",
-  "version_tardive": false,
-  "pays": "Congo (RDC)",
-  "langue": "",
-  "causes": [
-   "anticolonialisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "La « Table ronde » est la conférence réunie à Bruxelles en janvier et février 1960 entre la Belgique et les dirigeants congolais, qui fixe l'indépendance du Congo au 30 juin 1960. Grand Kallé (Joseph Kabasele) et l'African Jazz, venus à Bruxelles pour l'occasion, y jouent et y enregistrent plusieurs chansons sur l'événement.",
-   "Plus revendicative que « Indépendance Cha-Cha », sa jumelle festive, « Table ronde », en lingala et en français, soutient la cause de l'indépendance congolaise."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Table_Ronde",
-   "https://pan-african-music.com/en/round-table-independence-cha-cha/"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 6,
   "id": "78y0EW6Pr5xe0w1cdX7feC",
-  "titre": "Ah! Ca ira",
+  "titre": "Ah ! Ça ira",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Jacques Gautier",
+  "auteurs": "Ladré (musique : Bécourt)",
   "annee": "1790",
   "annee_source": "composition",
   "annee_album": "2012",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "Paris",
   "pays": "France",
   "langue": "français",
   "causes": [
    "révolution"
   ],
-  "contexte": "",
+  "contexte": "Chantée dès mai 1790 par les Parisiens qui préparent la fête de la Fédération. Le refrain se radicalise : « les aristocrates à la lanterne ».",
   "explicite": false,
   "histoire": [
    "Née en 1790, au début de la Révolution française, sur l'air d'une contredanse à la mode (le « Carillon national » de Bécourt), avec des paroles attribuées au chanteur de rue Ladré. Elle est chantée par les Parisiens qui préparent le Champ-de-Mars pour la fête de la Fédération.",
@@ -156,74 +123,26 @@
   "qr_version": 6
  },
  {
-  "num": 7,
-  "id": "3wktSUAg5CUnGGqgfU40TY",
-  "titre": "Les canuts",
-  "artistes": "Yves Montand",
-  "annee": "1894",
-  "annee_source": "composition",
-  "annee_album": "2016",
-  "annee_version": "1955",
-  "version_tardive": true,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Les canuts sont les ouvriers de la soie de Lyon. Leurs révoltes de 1831 et 1834, sous la devise « Vivre en travaillant ou mourir en combattant », comptent parmi les premières insurrections ouvrières de l'ère industrielle, réprimées par l'armée.",
-   "Aristide Bruant écrit la chanson en 1894. Yves Montand l'enregistre en 1955 dans son album « Chansons populaires de France » et la fait connaître à une nouvelle génération : elle devient un classique du répertoire ouvrier et des chorales militantes."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 8,
-  "id": "5XlA1ST1Uug5QDWsb9jHlK",
-  "titre": "La makhnovstchina",
-  "artistes": "Jacques Marchais, Vanessa Hachloum, Michel Devy",
-  "annee": "2014",
-  "annee_source": "album",
-  "annee_album": "2014",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Ukraine",
-  "langue": "français",
-  "causes": [
-   "anarchisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "La « makhnovtchina » désigne le mouvement anarchiste paysan dirigé par Nestor Makhno en Ukraine pendant la guerre civile russe (1918-1921). Son armée combat les troupes allemandes, les armées blanches, puis l'Armée rouge, qui finit par l'écraser.",
-   "La chanson française célèbre cette épopée libertaire ; elle est devenue un classique des concerts et des rassemblements anarchistes, reprise notamment par Bérurier Noir."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://nestormakhno.info/english/song.htm"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 9,
+  "num": 5,
   "id": "72I4PYnCQqdPnx1YgpBmUS",
-  "titre": "Bella Ciao",
+  "titre": "Bella ciao (version des mondine)",
+  "titre_translit": "",
+  "titre_traduit": "Au revoir, belle",
   "artistes": "Giovanna Daffini",
-  "annee": "1996",
-  "annee_source": "album",
+  "auteurs": "traditionnel",
+  "annee": "1900",
+  "annee_source": "composition",
   "annee_album": "1996",
+  "annee_incertaine": true,
   "annee_version": "1962",
-  "version_tardive": false,
+  "version_tardive": true,
+  "lieu": "Plaine du Pô",
   "pays": "Italie",
   "langue": "italien",
   "causes": [
-   "mouvement ouvrier",
-   "antifascisme"
+   "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Chant des mondine, saisonnières des rizières, sur la dureté du travail. Giovanna Daffini l'enregistre en 1962. La version partisane est attestée plus tard.",
   "explicite": false,
   "histoire": [
    "Giovanna Daffini était « mondina », saisonnière des rizières de la plaine du Pô, un travail épuisant, les pieds dans l'eau, très mal payé. Elle chantait une version de « Bella ciao » sur la dureté de ce travail, enregistrée au début des années 1960 par des chercheurs du chant populaire.",
@@ -234,21 +153,26 @@
   "qr_version": 6
  },
  {
-  "num": 10,
+  "num": 6,
   "id": "49CsG63iEYAQhViMyLfQqC",
-  "titre": "Le chant des partisans",
+  "titre": "Le Chant des partisans",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Germaine Sablon",
+  "auteurs": "Joseph Kessel, Maurice Druon (musique : Anna Marly)",
   "annee": "1943",
   "annee_source": "composition",
   "annee_album": "2005",
-  "annee_version": "",
+  "annee_incertaine": false,
+  "annee_version": "1943",
   "version_tardive": false,
+  "lieu": "France occupée",
   "pays": "France",
   "langue": "français",
   "causes": [
    "antifascisme"
   ],
-  "contexte": "",
+  "contexte": "Écrit à Londres en 1943 pour la France libre, diffusé par la BBC et parachuté aux maquis. Hymne de la Résistance.",
   "explicite": false,
   "histoire": [
    "Musique composée à Londres en 1941 par Anna Marly, avec des paroles russes ; paroles françaises écrites en 1943 par Joseph Kessel et Maurice Druon, engagés dans la France libre. Son air sifflé sert d'indicatif à une émission de la BBC destinée à la France occupée.",
@@ -259,118 +183,57 @@
   "qr_version": 6
  },
  {
-  "num": 11,
-  "id": "3uBdKN2jLwvUuXCIiBhqOd",
-  "titre": "La Lega",
-  "artistes": "Canzoniere delle Lame",
-  "annee": "1972",
-  "annee_source": "album",
-  "annee_album": "1972",
-  "annee_version": "1972",
-  "version_tardive": true,
-  "pays": "Italie",
-  "langue": "italien",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chanson populaire de la fin du XIXe siècle, née parmi les journalières agricoles et les mondine de la plaine du Pô, au moment où se forment les « ligues » paysannes, premières organisations syndicales des ouvriers agricoles. Son refrain affirme : « Même si nous sommes des femmes, nous n'avons pas peur ».",
-   "Le Canzoniere delle Lame, groupe de Bologne lié au mouvement de redécouverte du chant populaire des années 1970, l'a enregistrée dans ses « Chants révolutionnaires italiens »."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 12,
+  "num": 7,
   "id": "7FBAbC3MV9vTiz4070Sh10",
   "titre": "Les journées de Mai",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Jacques Marchais, Vanessa Hachloum",
-  "annee": "2014",
-  "annee_source": "album",
+  "auteurs": "Guy Debord",
+  "annee": "1974",
+  "annee_source": "composition",
   "annee_album": "2014",
-  "annee_version": "",
+  "annee_incertaine": false,
+  "annee_version": "1974",
   "version_tardive": false,
-  "pays": "France",
+  "lieu": "Barcelone",
+  "pays": "Espagne",
   "langue": "français",
   "causes": [
-   "révolution"
+   "révolution",
+   "anarchisme"
   ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 13,
-  "id": "4gzgfMQwr2bTClOSoMTnr4",
-  "titre": "No Pasaran",
-  "artistes": "Rolando Alarcon",
-  "annee": "1967",
-  "annee_source": "album",
-  "annee_album": "1967",
-  "annee_version": "1967",
-  "version_tardive": false,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
+  "contexte": "Debord chante les journées de mai 1937 à Barcelone, quand anarchistes et poumistes affrontent les communistes staliniens au sein du camp républicain.",
   "explicite": false,
   "histoire": [
-   "« ¡No pasarán! » est le cri lancé par la dirigeante communiste Dolores Ibárruri, « la Pasionaria », en juillet 1936, au début de la guerre d'Espagne, pour appeler à défendre Madrid contre les troupes franquistes. Le slogan est devenu universel dans les luttes antifascistes.",
-   "Rolando Alarcón, figure de la « Nueva canción » chilienne, a enregistré dans les années 1960 deux albums de chants de la guerre d'Espagne, un geste politique dans l'Amérique latine de l'époque."
+   "Texte de Guy Debord, figure de l'Internationale situationniste, chanté sur un air espagnol et publié en 1974 sur le disque « Pour en finir avec le travail. Chansons du prolétariat révolutionnaire », produit par Jacques Le Glou.",
+   "La chanson raconte les journées de mai 1937 à Barcelone : pendant la guerre civile, le gouvernement républicain et les communistes alignés sur Moscou attaquent le central téléphonique tenu par la CNT. Anarchistes et militants du POUM résistent plusieurs jours sur les barricades avant d'être désarmés, puis réprimés. Debord y voit la fin de la révolution espagnole."
   ],
   "histoire_statut": "brouillon",
   "sources": [],
   "qr_version": 6
  },
  {
-  "num": 14,
-  "id": "1g6deCPEMyapxnFkqBU6lR",
-  "titre": "La Libertat (Cançon de nèrvi)",
-  "artistes": "Corala Occitania Lodova",
-  "annee": "1892",
-  "annee_source": "composition",
-  "annee_album": "2021",
-  "annee_version": "2021",
-  "version_tardive": true,
-  "pays": "France (Occitanie)",
-  "langue": "occitan",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.",
-   "Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://www.ildeposito.org/canti/2803/pdf/testo"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 15,
+  "num": 8,
   "id": "2pe2ycdPpE5MWgRp6oiFAl",
-  "titre": "Arbetlozer marsh",
+  "titre": "ארבעטלאָזער מאַרש",
+  "titre_translit": "Arbetlozer marsh",
+  "titre_traduit": "La marche des chômeurs",
   "artistes": "Bente Kahan",
+  "auteurs": "Mordkhe Gebirtig",
   "annee": "1938",
   "annee_source": "composition",
   "annee_album": "1992",
+  "annee_incertaine": false,
   "annee_version": "1992",
   "version_tardive": true,
+  "lieu": "Cracovie",
   "pays": "Pologne",
   "langue": "yiddish",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Les chômeurs juifs de Cracovie comptent leurs pas, sans travail ni pain. Gebirtig sera tué dans le ghetto en 1942.",
   "explicite": false,
   "histoire": [
    "« La marche des chômeurs » est une chanson en yiddish de Mordkhe Gebirtig, charpentier et poète du quartier juif de Cracovie, écrite en 1938 dans la Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain.",
@@ -384,19 +247,27 @@
   "qr_version": 6
  },
  {
-  "num": 16,
+  "num": 9,
   "id": "0OwzvKPNtHGzClvHHhWdTd",
-  "titre": "Dire-gelt",
+  "titre": "דירה־געלט",
+  "titre_translit": "Dire-gelt",
+  "titre_traduit": "L'argent du loyer",
   "artistes": "Bente Kahan",
-  "annee": "1997",
-  "annee_source": "album",
+  "auteurs": "anonyme",
+  "annee": "1912",
+  "annee_source": "composition",
   "annee_album": "1997",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "",
+  "annee_incertaine": true,
+  "annee_version": "1997",
+  "version_tardive": true,
+  "lieu": "Europe de l'Est juive",
+  "pays": "Pologne, Lituanie",
   "langue": "yiddish",
-  "causes": [],
-  "contexte": "",
+  "causes": [
+   "logement",
+   "pauvreté"
+  ],
+  "contexte": "Le propriétaire menace de saisir les lits, le concierge annonce l'expulsion : la misère des locataires juifs pauvres. Publiée en 1912.",
   "explicite": false,
   "histoire": [
    "« L'argent du loyer » : chanson populaire yiddish anonyme, publiée en 1912 par le folkloriste Y. L. Cahan. Elle raconte une famille pauvre incapable de payer son loyer et menacée d'expulsion par le propriétaire.",
@@ -410,21 +281,26 @@
   "qr_version": 6
  },
  {
-  "num": 17,
+  "num": 10,
   "id": "254yDyF55hkUIkP6HZiMb9",
-  "titre": "Prohibido Olvidar",
+  "titre": "Prohibido olvidar",
+  "titre_translit": "",
+  "titre_traduit": "Interdit d'oublier",
   "artistes": "Rubén Blades",
+  "auteurs": "Rubén Blades",
   "annee": "1991",
   "annee_source": "composition",
   "annee_album": "1991",
+  "annee_incertaine": false,
   "annee_version": "1991",
   "version_tardive": false,
-  "pays": "Amérique latine",
+  "lieu": "Amérique latine",
+  "pays": "Panama",
   "langue": "espagnol",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Le Panaméen Rubén Blades appelle à ne pas oublier les disparus, la torture et les massacres des dictatures latino-américaines.",
   "explicite": false,
   "histoire": [
    "Chanson du Panaméen Rubén Blades, parue en 1991 sur l'album « Caminando ». Elle appelle à ne pas oublier les crimes des dictatures et des guerres qui ont marqué l'Amérique latine : disparitions, tortures, massacres.",
@@ -435,47 +311,27 @@
   "qr_version": 6
  },
  {
-  "num": 18,
-  "id": "18h1qlsxljVsQSUsuw11k1",
-  "titre": "Leve Palestina",
-  "artistes": "KOFIA",
-  "annee": "1978",
-  "annee_source": "composition",
-  "annee_album": "2023",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Palestine",
-  "langue": "suédois",
-  "causes": [
-   "libération nationale"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Écrite en suédois par George Totari, musicien né à Nazareth et installé en Suède, pour son groupe Kofia, formé pour soutenir la cause palestinienne. Elle paraît en 1978 ou 1979. Le refrain « Leve Palestina » (Vive la Palestine) est suivi d'un appel à « écraser le sionisme ».",
-   "Oubliée pendant des décennies, elle est redevenue virale sur les réseaux sociaux et dans les manifestations à partir de 2023, pendant la guerre à Gaza. Ses paroles font débat."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.com/wiki/Leve_Palestina",
-   "https://www.aljazeera.com/features/2024/8/11/leve-palestina-the-1970s-song-that-became-an-antiwar-anthem-in-sweden"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 19,
+  "num": 11,
   "id": "7mMC7vXmOB5jkZUUvRigRm",
   "titre": "La Libertat",
+  "titre_translit": "",
+  "titre_traduit": "La liberté",
   "artistes": "Le Chœur du Lamparo",
+  "auteurs": "J. Clozel (musique : Lo Còr dau Lamparo)",
   "annee": "1892",
   "annee_source": "composition",
   "annee_album": "2021",
-  "annee_version": "2021",
+  "annee_incertaine": false,
+  "annee_version": "2010",
   "version_tardive": true,
-  "pays": "France (Occitanie)",
+  "lieu": "Marseille",
+  "pays": "France",
   "langue": "occitan",
-  "causes": [],
-  "contexte": "",
+  "causes": [
+   "mouvement ouvrier",
+   "langues et peuples minorisés"
+  ],
+  "contexte": "Chanson de protestation publiée en 1892 dans un journal provençal. Le chœur marseillais Lo Còr dau Lamparo la remet en musique.",
   "explicite": false,
   "histoire": [
    "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.",
@@ -488,72 +344,26 @@
   "qr_version": 6
  },
  {
-  "num": 20,
-  "id": "1x8tqApPPOng2peO9ulYuT",
-  "titre": "El Paso del Ebro",
-  "artistes": "Rosa Zaragoza",
-  "annee": "1938",
-  "annee_source": "composition",
-  "annee_album": "2000",
-  "annee_version": "2000",
-  "version_tardive": true,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Pendant la guerre d'Espagne, la bataille de l'Èbre (juillet-novembre 1938) est la dernière grande offensive de l'armée républicaine et la plus meurtrière du conflit. Les soldats républicains y chantent une version de « ¡Ay Carmela! », air populaire hérité de la guerre contre Napoléon, avec de nouvelles paroles sur la traversée du fleuve.",
-   "La chanteuse catalane Rosa Zaragoza l'a enregistrée dans « Mujeres del 36 », un album consacré aux femmes de la guerre civile."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 21,
-  "id": "2VSK5qzKisNvwnJszk3Ofx",
-  "titre": "Das Einheitsfrontlied",
-  "artistes": "Hanns Eisler, Ernst Busch, Grigori Schneerson",
-  "annee": "1934",
-  "annee_source": "composition",
-  "annee_album": "2010",
-  "annee_version": "1960",
-  "version_tardive": true,
-  "pays": "Allemagne",
-  "langue": "allemand",
-  "causes": [
-   "mouvement ouvrier",
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Écrit en 1934 par Bertolt Brecht et mis en musique par Hanns Eisler, tous deux exilés par le nazisme. Le « Chant du front unique » appelle les ouvriers, communistes et sociaux-démocrates, à s'unir contre le fascisme, après que leur division a facilité l'arrivée de Hitler au pouvoir.",
-   "Ernst Busch, chanteur et acteur communiste, l'a chanté dans toute l'Europe, notamment aux Brigades internationales pendant la guerre d'Espagne. Cet enregistrement en public date de 1960, à Berlin-Est."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 22,
+  "num": 12,
   "id": "0A6nzrnr0lUreHRTx3fRru",
-  "titre": "Hasta Siempre",
+  "titre": "Hasta siempre",
+  "titre_translit": "",
+  "titre_traduit": "Pour toujours",
   "artistes": "Carlos Puebla Y Los Tradicionales",
+  "auteurs": "Carlos Puebla",
   "annee": "1965",
   "annee_source": "composition",
   "annee_album": "1994",
-  "annee_version": "1965",
+  "annee_incertaine": false,
+  "annee_version": "",
   "version_tardive": false,
+  "lieu": "Cuba",
   "pays": "Cuba",
   "langue": "espagnol",
   "causes": [
    "révolution"
   ],
-  "contexte": "",
+  "contexte": "Réponse à la lettre d'adieu du Che, qui quitte Cuba en 1965 pour porter la révolution au Congo puis en Bolivie.",
   "explicite": false,
   "histoire": [
    "Écrite en 1965 par le Cubain Carlos Puebla en réponse à la lettre d'adieu de Che Guevara à Fidel Castro : le Che quitte Cuba et ses fonctions pour aller porter la révolution ailleurs, au Congo puis en Bolivie, où il est tué en 1967.",
@@ -564,94 +374,26 @@
   "qr_version": 6
  },
  {
-  "num": 23,
-  "id": "2erv2e2OOASfQCLHRDGQvP",
-  "titre": "La marseillaise de la commune",
-  "artistes": "Pauline Floury, Séverin Valière",
-  "annee": "1871",
-  "annee_source": "composition",
-  "annee_album": "2020",
-  "annee_version": "2020",
-  "version_tardive": true,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Pendant la Commune de Paris (mars-mai 1871), les insurgés reprennent l'air de « La Marseillaise » avec de nouvelles paroles qui opposent la Commune au gouvernement de Versailles. La Marseillaise, née révolutionnaire, est ici réappropriée par les communards.",
-   "L'album « Les femmes de la Commune de Paris » rappelle le rôle des communardes : ambulancières, combattantes, militantes comme Louise Michel ou Nathalie Le Mel."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 24,
-  "id": "2lHLYMhOxBJpaKwNzyDOe1",
-  "titre": "Bella ciao",
-  "artistes": "Crivelli",
-  "annee": "1970",
-  "annee_source": "album",
-  "annee_album": "1970",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Italie",
-  "langue": "italien",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "La version partisane de « Bella ciao » : un résistant dit adieu à sa bien-aimée et demande à être enterré « à l'ombre d'une belle fleur ». Associée à la Résistance italienne contre le fascisme et l'occupation allemande (1943-1945), elle a en réalité surtout été diffusée après la guerre.",
-   "Devenue l'hymne antifasciste par excellence, elle a connu une seconde vie mondiale après 2017 grâce à la série « La casa de papel », et se chante dans les manifestations du Chili à l'Iran."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 25,
-  "id": "3mrD89s4Ua9IS3Aw5kxMU7",
-  "titre": "Miss Maggie",
-  "artistes": "Renaud",
-  "annee": "1985",
-  "annee_source": "composition",
-  "annee_album": "2010",
-  "annee_version": "1985",
-  "version_tardive": false,
-  "pays": "France",
-  "langue": "français",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Renaud écrit la chanson en 1985 après le drame du Heysel, où des violences de supporters avant un match de football à Bruxelles causent la mort de 39 personnes. Il y salue les femmes, étrangères à ces violences masculines, à une exception : Margaret Thatcher.",
-   "La Première ministre britannique incarne alors la répression de la grande grève des mineurs (1984-1985) et l'intransigeance face aux grévistes de la faim irlandais morts en prison en 1981. La chanson est un pamphlet contre elle."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 26,
+  "num": 13,
   "id": "3QIwQYHBVWXSBFJIuCbSCj",
   "titre": "Porcherie",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Bérurier Noir",
+  "auteurs": "Bérurier Noir",
   "annee": "1985",
   "annee_source": "composition",
   "annee_album": "1985",
+  "annee_incertaine": false,
   "annee_version": "1985",
   "version_tardive": false,
+  "lieu": "France",
   "pays": "France",
   "langue": "français",
   "causes": [
    "antifascisme"
   ],
-  "contexte": "",
+  "contexte": "Punk de 1985 contre la percée du Front national. Son cri « la jeunesse emmerde le Front national » est repris dans les rues en 2002.",
   "explicite": false,
   "histoire": [
    "Groupe phare du punk alternatif français, Bérurier Noir sort « Porcherie » en 1985, au moment où le Front national fait ses premières percées électorales. La chanson se termine par le slogan scandé « La jeunesse emmerde le Front national ».",
@@ -662,21 +404,26 @@
   "qr_version": 6
  },
  {
-  "num": 27,
+  "num": 14,
   "id": "49cfQW8wnSTOeNuPZsmqXf",
-  "titre": "Independance Cha-Cha",
+  "titre": "Indépendance cha-cha",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Grand Kalle Et l'African Jazz",
+  "auteurs": "Joseph Kabasele (Grand Kallé)",
   "annee": "1960",
   "annee_source": "composition",
   "annee_album": "2013",
+  "annee_incertaine": false,
   "annee_version": "1960",
   "version_tardive": false,
-  "pays": "Congo (RDC)",
+  "lieu": "Congo belge",
+  "pays": "RD Congo",
   "langue": "lingala, français",
   "causes": [
    "anticolonialisme"
   ],
-  "contexte": "",
+  "contexte": "Enregistrée à Bruxelles en 1960, elle cite Lumumba et les partis congolais. Devenue l'hymne des indépendances africaines.",
   "explicite": false,
   "histoire": [
    "Composée par Joseph Kabasele, dit Grand Kallé, et enregistrée à Bruxelles en 1960 pendant la conférence de la Table ronde, qui accorde l'indépendance au Congo belge. La chanson cite les partis et les dirigeants congolais, dont Patrice Lumumba, et célèbre la fin de la colonisation.",
@@ -687,21 +434,26 @@
   "qr_version": 6
  },
  {
-  "num": 28,
+  "num": 15,
   "id": "4WLTwrvhyLxX8Y9Pvoj20s",
   "titre": "Die Moorsoldaten",
+  "titre_translit": "",
+  "titre_traduit": "Le chant des marais",
   "artistes": "Erich-Weinert-Ensemble",
-  "annee": "2017",
-  "annee_source": "album",
+  "auteurs": "Johann Esser, Wolfgang Langhoff (musique : Rudi Goguel)",
+  "annee": "1933",
+  "annee_source": "composition",
   "annee_album": "2017",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Börgermoor (Emsland)",
   "pays": "Allemagne",
   "langue": "allemand",
   "causes": [
    "antifascisme"
   ],
-  "contexte": "",
+  "contexte": "Écrite par des prisonniers d'un des premiers camps nazis, forcés de travailler dans la tourbe sous la garde des SS.",
   "explicite": false,
   "histoire": [
    "Écrite en 1933 par des prisonniers politiques du camp de concentration de Börgermoor, dans les marais de l'Emsland : paroles du mineur Johann Esser et de l'acteur Wolfgang Langhoff, musique de Rudi Goguel. Les détenus y décrivent leur travail forcé dans la tourbe, « soldats des marais » sous la garde des SS.",
@@ -712,21 +464,26 @@
   "qr_version": 6
  },
  {
-  "num": 29,
+  "num": 16,
   "id": "3HjvhL3o0RQoI6oyFhda3j",
-  "titre": "Debout les femmes",
+  "titre": "Debout les femmes (L'Hymne des femmes)",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "39 Femmes",
+  "auteurs": "collectif du MLF",
   "annee": "1971",
   "annee_source": "composition",
   "annee_album": "2018",
+  "annee_incertaine": false,
   "annee_version": "2018",
   "version_tardive": true,
+  "lieu": "Paris",
   "pays": "France",
   "langue": "français",
   "causes": [
    "féminisme"
   ],
-  "contexte": "",
+  "contexte": "Écrit en 1971 par des militantes du MLF sur l'air du Chant des marais. Repris en 2018 par 39 chanteuses après #MeToo.",
   "explicite": false,
   "histoire": [
    "En mars 1971, une douzaine de féministes réunies chez l'écrivaine Monique Wittig écrivent « L'Hymne des femmes » sur l'air du « Chant des marais », pour un rassemblement célébrant le centenaire de la Commune. Il devient le chant des manifestations du Mouvement de libération des femmes, en particulier pour le droit à l'avortement.",
@@ -740,21 +497,26 @@
   "qr_version": 6
  },
  {
-  "num": 30,
+  "num": 17,
   "id": "0TZsy6XheL9cSxuX7yYqCO",
-  "titre": "Which Side are You On?",
+  "titre": "Which Side Are You On?",
+  "titre_translit": "",
+  "titre_traduit": "De quel côté es-tu ?",
   "artistes": "Pete Seeger",
+  "auteurs": "Florence Reece",
   "annee": "1931",
   "annee_source": "composition",
   "annee_album": "1998",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Harlan County (Kentucky)",
   "pays": "États-Unis",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Écrite par la femme d'un mineur gréviste après la descente des hommes du shérif payés par les compagnies minières.",
   "explicite": false,
   "histoire": [
    "Écrite en 1931 par Florence Reece, femme d'un syndicaliste mineur du comté de Harlan (Kentucky), pendant une grève très violente. Après une descente des hommes du shérif, payés par les compagnies minières, dans sa maison, elle écrit les paroles sur un calendrier, sur l'air d'un vieil hymne religieux.",
@@ -765,45 +527,26 @@
   "qr_version": 6
  },
  {
-  "num": 31,
-  "id": "649Zk1kqe5TpkMYSCr0sI6",
-  "titre": "Tear The Fascists Down",
-  "artistes": "Woody Guthrie",
-  "annee": "2009",
-  "annee_source": "album",
-  "annee_album": "2009",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "États-Unis",
-  "langue": "anglais",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Woody Guthrie, chanteur folk des travailleurs pauvres de la Grande Dépression, écrit pendant la Seconde Guerre mondiale plusieurs chansons appelant à combattre le fascisme. Sa guitare portait l'inscription « This machine kills fascists » (Cette machine tue les fascistes)."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 32,
+  "num": 18,
   "id": "1CTex49P0iWwzUGsMNjgaV",
   "titre": "Strange Fruit",
+  "titre_translit": "",
+  "titre_traduit": "Étrange fruit",
   "artistes": "Billie Holiday",
+  "auteurs": "Abel Meeropol",
   "annee": "1937",
   "annee_source": "composition",
   "annee_album": "1957",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Sud des États-Unis",
   "pays": "États-Unis",
   "langue": "anglais",
   "causes": [
    "antiracisme"
   ],
-  "contexte": "",
+  "contexte": "Les « fruits étranges » sont les corps noirs pendus aux arbres. Poème de 1937, chanté par Billie Holiday dès 1939 malgré les menaces.",
   "explicite": false,
   "histoire": [
    "Le poème est écrit en 1937 par Abel Meeropol, professeur juif new-yorkais, après avoir vu la photographie d'un lynchage de deux jeunes hommes noirs dans l'Indiana en 1930. Les « fruits étranges » sont les corps pendus aux arbres du Sud.",
@@ -814,21 +557,26 @@
   "qr_version": 6
  },
  {
-  "num": 33,
+  "num": 19,
   "id": "5R2hZPXRuw06PUltadE4Ub",
-  "titre": "Le déserteur",
+  "titre": "Le Déserteur",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Boris Vian",
+  "auteurs": "Boris Vian",
   "annee": "1954",
   "annee_source": "composition",
   "annee_album": "1997",
+  "annee_incertaine": false,
   "annee_version": "1955",
   "version_tardive": false,
+  "lieu": "France",
   "pays": "France",
   "langue": "français",
   "causes": [
    "antimilitarisme"
   ],
-  "contexte": "",
+  "contexte": "Écrite en 1954 pendant la guerre d'Indochine, interdite de radio pendant la guerre d'Algérie.",
   "explicite": false,
   "histoire": [
    "Écrite par Boris Vian en 1954, au moment de la défaite française à Diên Biên Phu, en Indochine. Le narrateur écrit au président de la République pour refuser de partir à la guerre. Pendant la guerre d'Algérie, la chanson est interdite à la radio.",
@@ -839,46 +587,26 @@
   "qr_version": 6
  },
  {
-  "num": 34,
-  "id": "3vznV0MslxjK9gA0yUgqrm",
-  "titre": "De Cuba traigo un cantar",
-  "artistes": "Carlos Puebla Y Sus Tradicionales",
-  "annee": "1965",
-  "annee_source": "album",
-  "annee_album": "1965",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Cuba",
-  "langue": "espagnol",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Carlos Puebla, surnommé « le chanteur de la révolution cubaine », met en chansons les années qui suivent la victoire de 1959 : réforme agraire, alphabétisation, nationalisations, résistance aux États-Unis. L'album « Y en eso llegó Fidel » (1965) rassemble ces chroniques.",
-   "Cette chanson présente Cuba au monde comme un exemple révolutionnaire."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 35,
+  "num": 20,
   "id": "5EJjXLsPeogH6qMBxHr0x7",
   "titre": "Les Canuts",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Aristide Bruant",
+  "auteurs": "Aristide Bruant",
   "annee": "1894",
   "annee_source": "composition",
   "annee_album": "1981",
+  "annee_incertaine": true,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Lyon",
   "pays": "France",
   "langue": "français",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Les ouvriers de la soie lyonnais, révoltés en 1831 et 1834, tissent le linceul du vieux monde. Écrite par Bruant à la fin du XIXe siècle.",
   "explicite": false,
   "histoire": [
    "Aristide Bruant, chansonnier de Montmartre attaché aux pauvres et aux marginaux, écrit « Les Canuts » en 1894. Il rend hommage aux ouvriers de la soie lyonnais, dont les révoltes de 1831 et 1834 avaient été écrasées par l'armée.",
@@ -889,75 +617,26 @@
   "qr_version": 6
  },
  {
-  "num": 36,
-  "id": "7hxxWP5ubdnIzsIEScPvr2",
-  "titre": "A la Huelga",
-  "artistes": "Rolando Alarcon",
-  "annee": "1967",
-  "annee_source": "album",
-  "annee_album": "1967",
-  "annee_version": "1967",
-  "version_tardive": false,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "mouvement ouvrier",
-   "dictature et répression"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "« A la huelga, compañeros » appelle à la grève générale contre la dictature franquiste. Elle naît au moment des grandes grèves des mineurs des Asturies de 1962-1963, et circule parmi les chansons clandestines de la résistance antifranquiste ; un premier enregistrement est réalisé clandestinement à Madrid en 1963.",
-   "Le Chilien Rolando Alarcón l'a enregistrée dans ses albums de chants espagnols."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Chicho_S%C3%A1nchez_Ferlosio",
-   "https://en.wikipedia.com/wiki/Asturian_miners%27_strike_of_1962"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 37,
-  "id": "6SsKFQZmAsCVkAdfxmYR2T",
-  "titre": "El Quinto Regimiento",
-  "artistes": "Pi de la Serra, Carme Canela",
-  "annee": "1936",
-  "annee_source": "composition",
-  "annee_album": "1997",
-  "annee_version": "1997",
-  "version_tardive": true,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Le Cinquième régiment est une milice formée à Madrid par le Parti communiste espagnol au début de la guerre civile en 1936, qui joue un rôle clé dans la défense de la capitale. La chanson reprend l'air d'une chanson populaire andalouse, « El Vito ».",
-   "Elle fait partie des chants républicains les plus connus et a été souvent réenregistrée, ici par le chanteur catalan Francesc Pi de la Serra."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 38,
+  "num": 21,
   "id": "7MqEJ4W7SnlIXFx6JhFfFX",
-  "titre": "Ay Carmela",
+  "titre": "¡Ay Carmela!",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Coro Popular Jabalón",
-  "annee": "1977",
-  "annee_source": "album",
+  "auteurs": "anonyme",
+  "annee": "1938",
+  "annee_source": "composition",
   "annee_album": "1977",
+  "annee_incertaine": true,
   "annee_version": "1977",
-  "version_tardive": false,
+  "version_tardive": true,
+  "lieu": "Espagne",
   "pays": "Espagne",
   "langue": "espagnol",
   "causes": [
    "antifascisme"
   ],
-  "contexte": "",
+  "contexte": "Air de la guerre contre Napoléon repris par les républicains, avec des paroles sur leurs combats. Chant le plus célèbre de la guerre d'Espagne.",
   "explicite": false,
   "histoire": [
    "L'air remonte à la guerre d'indépendance espagnole contre Napoléon (1808-1814). Pendant la guerre civile (1936-1939), les soldats républicains y posent de nouvelles paroles selon les fronts : l'Èbre, le Jarama, Madrid. « Ils ne pourront rien contre nous », répète le refrain.",
@@ -968,46 +647,26 @@
   "qr_version": 6
  },
  {
-  "num": 39,
-  "id": "04f9gX1GwN02SpvYeSks9j",
-  "titre": "Arroja la Bomba",
-  "artistes": "Frente Popular",
-  "annee": "1936",
-  "annee_source": "album",
-  "annee_album": "1936",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "anarchisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chant anarchiste espagnol, dont les paroles violentes appellent à l'insurrection contre l'État, l'Église et la bourgeoisie. Il appartient au répertoire de la CNT et de la FAI, très puissantes en Catalogne et en Aragon au moment de la guerre civile.",
-   "L'enregistrement est daté de 1936, au début de la révolution sociale qui accompagne la guerre."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 40,
+  "num": 22,
   "id": "5w3AsUEGoaCuBhDp14umuy",
-  "titre": "Canción Sin Miedo",
+  "titre": "Canción sin miedo",
+  "titre_translit": "",
+  "titre_traduit": "Chanson sans peur",
   "artistes": "Vivir Quintana, Mon Laferte",
+  "auteurs": "Vivir Quintana",
   "annee": "2020",
   "annee_source": "composition",
   "annee_album": "2020",
+  "annee_incertaine": false,
   "annee_version": "2020",
   "version_tardive": false,
+  "lieu": "Mexique",
   "pays": "Mexique",
   "langue": "espagnol",
   "causes": [
    "féminisme"
   ],
-  "contexte": "",
+  "contexte": "Écrite le 7 mars 2020 contre les féminicides au Mexique. Chantée dans toute l'Amérique latine.",
   "explicite": false,
   "histoire": [
    "Écrite en 2020 par la chanteuse mexicaine Vivir Quintana, à la demande de Mon Laferte, contre les féminicides au Mexique, où une dizaine de femmes sont tuées chaque jour. Elle nomme des victimes et accuse l'impunité.",
@@ -1018,22 +677,27 @@
   "qr_version": 6
  },
  {
-  "num": 41,
+  "num": 23,
   "id": "1zBpuHWodpDufPON9nnxLY",
   "titre": "Bread and Roses",
+  "titre_translit": "",
+  "titre_traduit": "Du pain et des roses",
   "artistes": "Judy Collins",
+  "auteurs": "James Oppenheim (musique : Mimi Fariña)",
   "annee": "1911",
   "annee_source": "composition",
   "annee_album": "1976",
+  "annee_incertaine": false,
   "annee_version": "1976",
   "version_tardive": true,
+  "lieu": "Lawrence (Massachusetts)",
   "pays": "États-Unis",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier",
    "féminisme"
   ],
-  "contexte": "",
+  "contexte": "Poème de 1911 associé à la grève des ouvrières du textile de Lawrence en 1912 : du pain, mais aussi des roses.",
   "explicite": false,
   "histoire": [
    "Le poème de James Oppenheim (1911) est associé à la grève du textile de Lawrence (Massachusetts) en 1912, menée surtout par des ouvrières immigrées : elles réclament du pain, c'est-à-dire des salaires décents, mais aussi des roses, la dignité et la beauté.",
@@ -1044,21 +708,26 @@
   "qr_version": 6
  },
  {
-  "num": 42,
+  "num": 24,
   "id": "7MK5PBuGOKdlCPVHONHtcQ",
-  "titre": "Soritis Petroulas",
+  "titre": "Σωτήρης Πέτρουλας",
+  "titre_translit": "Sotiris Petroulas",
+  "titre_traduit": "",
   "artistes": "Mikis Theodorakis",
+  "auteurs": "Mikis Theodorakis",
   "annee": "1965",
   "annee_source": "composition",
   "annee_album": "1971",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Athènes",
   "pays": "Grèce",
   "langue": "grec",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Hommage à l'étudiant tué par la police lors des manifestations de l'été 1965 à Athènes.",
   "explicite": false,
   "histoire": [
    "Sotiris Petroulas, étudiant et militant de la jeunesse de gauche, est tué le 21 juillet 1965 à Athènes lors des manifestations contre le renvoi du gouvernement par le roi Constantin. Mikis Theodorakis lui consacre aussitôt cette chanson, chantée par la foule qui accompagne son cercueil.",
@@ -1072,149 +741,26 @@
   "qr_version": 6
  },
  {
-  "num": 43,
-  "id": "3L1bnhUradYVpa6jSzwbOd",
-  "titre": "L'appel du komintern",
-  "artistes": "Revolutionary Protest Choir",
-  "annee": "1926",
-  "annee_source": "composition",
-  "annee_album": "2012",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "International",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Le texte du « Kominternlied » est écrit en 1926 par Franz Jahnke et Maxim Vallentin ; Hanns Eisler le met en musique pour le dixième anniversaire de l'Internationale communiste (Komintern, 1919-1943), qui coordonnait les partis communistes du monde entier. Il est créé à Berlin en 1929.",
-   "Sa version française, « L'appel du Komintern », appelle les prolétaires de tous les pays à se lever ; elle a été chantée dans les milieux communistes français."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Kominternlied",
-   "https://www.marxists.org/subject/art/music/lyrics/fr/appel-komintern.htm"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 44,
-  "id": "5kn0LKQhQVtyMzQN6vh6MZ",
-  "titre": "Santa Bárbara Bendita",
-  "artistes": "Coral San Martin De Sotronio",
-  "annee": "2016",
-  "annee_source": "album",
-  "annee_album": "2016",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Espagne (Asturies)",
-  "langue": "espagnol",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chanson traditionnelle des mineurs des Asturies, aussi appelée « En el pozo María Luisa ». Elle raconte un coup de grisou au fond du puits ; sainte Barbe est la patronne des mineurs. Le refrain « Tranlará » est repris par tous.",
-   "Elle devient un chant de lutte lors de la grande grève des mineurs asturiens de 1962, l'un des premiers défis ouverts à la dictature franquiste, puis un hymne des luttes minières jusqu'à aujourd'hui."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 45,
-  "id": "38a5MkKOALxgDWJHxqlWnj",
-  "titre": "Asma Asmaton",
-  "artistes": "Maria Farantouri",
-  "annee": "1965",
-  "annee_source": "composition",
-  "annee_album": "2004",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Grèce",
-  "langue": "grec",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Extrait de la « Ballade de Mauthausen » (1965), cycle de chansons de Mikis Theodorakis sur des poèmes de Iakovos Kambanellis, survivant du camp de concentration de Mauthausen. Ce « Cantique des cantiques » décrit une jeune fille juive déportée, à la beauté intacte, dont plus personne ne sait où elle est.",
-   "Maria Farantouri, voix de référence de Theodorakis, en est l'interprète historique. Le cycle est devenu une œuvre de mémoire de la déportation."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 46,
-  "id": "1bIupoWqwPhmPbXekHD5QR",
-  "titre": "Les corons",
-  "artistes": "Pierre Bachelet",
-  "annee": "1982",
-  "annee_source": "composition",
-  "annee_album": "1982",
-  "annee_version": "1982",
-  "version_tardive": false,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Pierre Bachelet sort « Les Corons » en 1982, alors que les mines du Nord-Pas-de-Calais ferment les unes après les autres. Les corons sont les cités ouvrières des mineurs. La chanson rend hommage à la dureté de leur vie, aux coups de grisou et à la fierté ouvrière.",
-   "Plus chant de mémoire que de combat, elle est devenue l'hymne de la région minière, chantée à chaque match au stade du RC Lens."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 47,
-  "id": "4eGkvQWYpLwxL9H7Va13x7",
-  "titre": "L'affiche rouge",
-  "artistes": "Feu! Chatterton",
-  "annee": "1955",
-  "annee_source": "composition",
-  "annee_album": "2024",
-  "annee_version": "2022",
-  "version_tardive": true,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "antifascisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "En 1944, l'occupant nazi placarde une affiche rouge présentant comme des « terroristes étrangers » les membres du groupe de résistants FTP-MOI de Missak Manouchian, fusillés le 21 février au mont Valérien. En 1955, Louis Aragon leur rend hommage dans un poème, mis en musique par Léo Ferré en 1959.",
-   "Feu! Chatterton en a donné cette version en 2024, l'année de l'entrée de Missak et Mélinée Manouchian au Panthéon."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 48,
+  "num": 25,
   "id": "6qa36OkEeQqGaWlOcpjlGD",
   "titre": "Sunday Bloody Sunday",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "U2",
-  "annee": "1983",
+  "auteurs": "U2",
+  "annee": "1982",
   "annee_source": "composition",
   "annee_album": "2006",
+  "annee_incertaine": false,
   "annee_version": "1983",
   "version_tardive": false,
-  "pays": "Irlande du Nord",
+  "lieu": "Irlande du Nord",
+  "pays": "Royaume-Uni",
   "langue": "anglais",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Sur le Bloody Sunday de 1972, quand l'armée britannique tue 14 manifestants à Derry.",
   "explicite": false,
   "histoire": [
    "Le 30 janvier 1972, à Derry, en Irlande du Nord, des parachutistes britanniques tirent sur une marche pour les droits civiques et tuent quatorze manifestants : c'est le « Bloody Sunday ». U2, groupe irlandais, en fait une chanson en 1983.",
@@ -1225,21 +771,26 @@
   "qr_version": 6
  },
  {
-  "num": 49,
+  "num": 26,
   "id": "0dOg1ySSI7NkpAe89Zo0b9",
   "titre": "Born in the U.S.A.",
+  "titre_translit": "",
+  "titre_traduit": "Né aux États-Unis",
   "artistes": "Bruce Springsteen",
+  "auteurs": "Bruce Springsteen",
   "annee": "1982",
   "annee_source": "composition",
   "annee_album": "1984",
+  "annee_incertaine": false,
   "annee_version": "1982",
   "version_tardive": false,
+  "lieu": "États-Unis",
   "pays": "États-Unis",
   "langue": "anglais",
   "causes": [
    "antimilitarisme"
   ],
-  "contexte": "",
+  "contexte": "Le sort des vétérans du Vietnam sans travail. Reagan la prend pour un hymne patriotique : la chanson de protestation mal comprise.",
   "explicite": false,
   "histoire": [
    "Bruce Springsteen écrit la chanson fin 1981 et l'enregistre en 1982 ; elle sort en 1984. Sous un refrain qui sonne comme un hymne patriotique, elle raconte un ouvrier envoyé au Viêt Nam, puis abandonné à son retour : pas de travail, pas d'aide, un frère mort au combat.",
@@ -1253,141 +804,58 @@
   "qr_version": 6
  },
  {
-  "num": 50,
-  "id": "7EZC6E7UjZe63f1jRmkWxt",
-  "titre": "Zombie",
-  "artistes": "The Cranberries",
-  "annee": "1993",
-  "annee_source": "composition",
-  "annee_album": "1994",
-  "annee_version": "1994",
-  "version_tardive": false,
-  "pays": "Irlande du Nord",
-  "langue": "anglais",
-  "causes": [
-   "antimilitarisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Dolores O'Riordan écrit « Zombie » après l'attentat de l'IRA à Warrington, en Angleterre, en mars 1993, qui tue deux enfants. La chanson dénonce la violence qui se perpétue en Irlande du Nord, au nom d'une guerre héritée de 1916.",
-   "Sortie en 1994, l'année du cessez-le-feu de l'IRA, elle devient un succès mondial et une chanson emblématique contre la guerre."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 51,
-  "id": "4L0SHfsanAO7M3WeOYZlka",
-  "titre": "Bandiera Rossa",
-  "artistes": "Motivés",
-  "annee": "1908",
-  "annee_source": "composition",
-  "annee_album": "2017",
-  "annee_version": "1997",
-  "version_tardive": true,
-  "pays": "Italie",
-  "langue": "italien",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chant ouvrier italien du début du XXe siècle, dont les paroles sont attribuées à Carlo Tuzzi (1908), sur des airs populaires lombards. « Avanti popolo, alla riscossa, bandiera rossa trionferà » : c'est l'un des chants les plus connus du mouvement socialiste et communiste.",
-   "En 1997, le groupe toulousain Zebda et ses amis le reprennent dans l'album « Motivés ! », qui donne naissance à une liste municipale citoyenne à Toulouse en 2001."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 52,
-  "id": "61Tfx6zfjRe7XqJSFrXBR3",
-  "titre": "The Foggy Dew (with Sinéad O'Connor)",
-  "artistes": "The Chieftains, Sinéad O'Connor",
-  "annee": "1919",
-  "annee_source": "composition",
-  "annee_album": "2006",
-  "annee_version": "1995",
-  "version_tardive": true,
-  "pays": "Irlande",
-  "langue": "anglais",
-  "causes": [
-   "libération nationale"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Écrite vers 1919 par le prêtre Charles O'Neill, en hommage à l'insurrection de Pâques 1916 à Dublin contre la domination britannique. La chanson reproche aux Irlandais d'être morts pour la Grande-Bretagne pendant la Première Guerre mondiale plutôt que pour l'Irlande.",
-   "C'est l'une des ballades nationalistes irlandaises les plus chantées. La version des Chieftains avec Sinéad O'Connor date de 1995."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 53,
-  "id": "1uJw3GDkiUsRXMk2TiYO32",
-  "titre": "Venceremos",
-  "artistes": "Quilapayún",
-  "annee": "1970",
-  "annee_source": "composition",
-  "annee_album": "1990",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Chili",
-  "langue": "espagnol",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Hymne de la campagne présidentielle de Salvador Allende et de l'Unité populaire en 1970 au Chili, composé par Sergio Ortega. Le titre (« Nous vaincrons ») devient le slogan du gouvernement socialiste élu.",
-   "Après le coup d'État de 1973, la chanson est interdite au Chili et chantée en exil comme symbole de l'espoir déçu de l'Unité populaire."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 54,
+  "num": 27,
   "id": "1qJ2FWK2nJMKKE0abGuo2A",
   "titre": "Arizona (shoot)",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Tmoin, Achille",
+  "auteurs": "Achille, Tmoin",
   "annee": "2025",
   "annee_source": "composition",
   "annee_album": "2025",
+  "annee_incertaine": false,
   "annee_version": "2025",
   "version_tardive": false,
-  "pays": "",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
+  "lieu": "Bruxelles",
+  "pays": "Belgique",
+  "langue": "français",
+  "causes": [
+   "mouvement ouvrier"
+  ],
+  "contexte": "Rap bruxellois contre le gouvernement fédéral « Arizona », repris dans les manifestations de 2025.",
   "explicite": true,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
+  "histoire": [
+   "Morceau des rappeurs bruxellois Tmoin et Achille, sorti le 31 mars 2025. Il vise le gouvernement fédéral belge dit « Arizona » (d'après les couleurs des partis de la coalition), formé début 2025 autour de mesures d'austérité : retraites, chômage limité dans le temps, services publics.",
+   "La chanson tourne dans les cortèges des grèves et manifestations syndicales qui se succèdent en Belgique au printemps 2025."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://www.matribune.be/achille-tmoin-entre-rap-et-barricades/"
+  ],
   "qr_version": 6
  },
  {
-  "num": 55,
+  "num": 28,
   "id": "2dOMGYKzJpnlFJRSa8dvwL",
   "titre": "Grândola, Vila Morena",
+  "titre_translit": "",
+  "titre_traduit": "Grândola, ville brune",
   "artistes": "José Afonso",
+  "auteurs": "José Afonso",
   "annee": "1964",
   "annee_source": "composition",
   "annee_album": "1971",
+  "annee_incertaine": false,
   "annee_version": "1971",
   "version_tardive": false,
+  "lieu": "Alentejo",
   "pays": "Portugal",
   "langue": "portugais",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Diffusée à la radio le 25 avril 1974 comme signal de la révolution des Œillets contre la dictature.",
   "explicite": false,
   "histoire": [
    "En mai 1964, José « Zeca » Afonso chante pour la société ouvrière musicale de Grândola, au sud du Portugal, alors sous la dictature de l'Estado Novo. Il lui dédie ensuite ce poème sur la fraternité des ouvriers, « c'est le peuple qui commande », qu'il enregistre en 1971 et que la censure laisse passer.",
@@ -1401,21 +869,26 @@
   "qr_version": 6
  },
  {
-  "num": 56,
+  "num": 29,
   "id": "25u53mEJMoUkHcBWYavOVT",
-  "titre": "Asimbonanga (Mandela)",
+  "titre": "Asimbonanga",
+  "titre_translit": "",
+  "titre_traduit": "Nous ne l'avons pas vu",
   "artistes": "Johnny Clegg, Savuka",
-  "annee": "1987",
+  "auteurs": "Johnny Clegg",
+  "annee": "1986",
   "annee_source": "composition",
   "annee_album": "1987",
-  "annee_version": "1987",
+  "annee_incertaine": false,
+  "annee_version": "1986",
   "version_tardive": false,
+  "lieu": "Afrique du Sud",
   "pays": "Afrique du Sud",
   "langue": "anglais, zoulou",
   "causes": [
    "antiracisme"
   ],
-  "contexte": "",
+  "contexte": "« Nous ne l'avons pas vu » : Mandela, emprisonné depuis 1962, dont même la photo est interdite.",
   "explicite": false,
   "histoire": [
    "« Nous ne l'avons pas vu » : en 1987, Nelson Mandela est en prison depuis 1962 et son image est interdite en Afrique du Sud. Johnny Clegg, chanteur blanc qui joue avec des musiciens noirs malgré l'apartheid, lui dédie cette chanson en zoulou et en anglais, qui cite aussi d'autres militants tués.",
@@ -1426,21 +899,26 @@
   "qr_version": 6
  },
  {
-  "num": 57,
+  "num": 30,
   "id": "09laSLQxhzSksqWaYmY53j",
   "titre": "The Wearing of the Green",
+  "titre_translit": "",
+  "titre_traduit": "Le port du vert",
   "artistes": "The Wolfe Tones",
-  "annee": "2008",
-  "annee_source": "album",
+  "auteurs": "traditionnel",
+  "annee": "1798",
+  "annee_source": "composition",
   "annee_album": "2008",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "Irlande",
   "pays": "Irlande",
   "langue": "anglais",
   "causes": [
    "libération nationale"
   ],
-  "contexte": "",
+  "contexte": "Chant de la rébellion irlandaise de 1798, quand porter du vert était puni.",
   "explicite": false,
   "histoire": [
    "Ballade irlandaise sur la répression de la rébellion des Irlandais unis de 1798 contre la domination britannique : porter le vert, couleur de l'Irlande, y est interdit sous peine de pendaison. La version la plus connue date des années 1860.",
@@ -1451,41 +929,26 @@
   "qr_version": 6
  },
  {
-  "num": 58,
-  "id": "2UevfJmTi7FodUAWprhuvU",
-  "titre": "Tanbou Lou",
-  "artistes": "The Souljazz Orchestra",
-  "annee": "2012",
-  "annee_source": "album",
-  "annee_album": "2012",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 59,
+  "num": 31,
   "id": "3mH0Lmh3xjk16INiPISHq7",
   "titre": "A Luta Continua",
+  "titre_translit": "",
+  "titre_traduit": "La lutte continue",
   "artistes": "Miriam Makeba",
+  "auteurs": "Miriam Makeba",
   "annee": "1975",
   "annee_source": "composition",
   "annee_album": "2012",
+  "annee_incertaine": false,
   "annee_version": "1989",
   "version_tardive": false,
+  "lieu": "Mozambique",
   "pays": "Mozambique",
-  "langue": "",
+  "langue": "portugais, swahili",
   "causes": [
    "anticolonialisme"
   ],
-  "contexte": "",
+  "contexte": "Reprend le cri du FRELIMO, qui conduit le Mozambique à l'indépendance en 1975.",
   "explicite": false,
   "histoire": [
    "« A luta continua » (la lutte continue) est le cri de ralliement du FRELIMO, le mouvement de libération du Mozambique contre la colonisation portugaise. Le Mozambique devient indépendant le 25 juin 1975.",
@@ -1499,21 +962,26 @@
   "qr_version": 6
  },
  {
-  "num": 60,
+  "num": 32,
   "id": "3RZoPvPHZsPTTc94DfWSCL",
   "titre": "Zombie",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Fela Kuti",
+  "auteurs": "Fela Kuti",
   "annee": "1976",
   "annee_source": "composition",
   "annee_album": "1976",
+  "annee_incertaine": false,
   "annee_version": "1976",
   "version_tardive": false,
+  "lieu": "Lagos",
   "pays": "Nigeria",
   "langue": "anglais (pidgin)",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Fela compare les soldats de la junte à des zombies. En représailles, l'armée attaque sa maison en 1977.",
   "explicite": false,
   "histoire": [
    "Sorti en 1976 au Nigeria, alors sous régime militaire, « Zombie » compare les soldats à des zombies qui obéissent aveuglément aux ordres. Le public reprend le morceau pour narguer les militaires dans la rue.",
@@ -1524,93 +992,26 @@
   "qr_version": 6
  },
  {
-  "num": 61,
-  "id": "7bqXRQ1XT2uAECGKcyvRza",
-  "titre": "Liberez-L_Algerie",
-  "artistes": "Ghiles Zikioue",
-  "annee": "2015",
-  "annee_source": "album",
-  "annee_album": "2015",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Algérie",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 62,
-  "id": "0UO6j3Nyor7zuJdB3ldNxQ",
-  "titre": "A Piece of Ground",
-  "artistes": "Miriam Makeba",
-  "annee": "1962",
-  "annee_source": "composition",
-  "annee_album": "2017",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Afrique du Sud",
-  "langue": "anglais",
-  "causes": [
-   "anticolonialisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Écrite en 1962 par le Sud-Africain Jeremy Taylor pour la revue musicale « Wait a Minim », la chanson parle de la dépossession des terres des Noirs d'Afrique du Sud par les colons, puis par les lois de l'apartheid qui réservent l'essentiel du territoire à la minorité blanche.",
-   "Miriam Makeba, exilée depuis 1960, l'enregistre à partir de 1966. Elle devient un chant de ralliement des mouvements noirs de protestation des années 1970 et 1980."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://jeremytaylormusic.com/schools.html",
-   "https://miriammakeba.co.za/releases/Tracks-Less-Travelled-1958-1998"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 63,
-  "id": "09UDbTUZPXK8mYZZpKhFJ9",
-  "titre": "سرود آزادی",
-  "artistes": "Ethnic Musicians",
-  "annee": "2022",
-  "annee_source": "album",
-  "annee_album": "2022",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "",
-  "langue": "persan",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "« L'hymne de la liberté », paru fin octobre 2022, en plein soulèvement « Femme, vie, liberté » qui suit la mort de Mahsa Jina Amini en Iran. Un « Sorud-e Āzādi » anonyme, aussi appelé « Barpākhiz » (Lève-toi), compte parmi les chants les plus repris du mouvement."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://cambridge.org/core/services/aop-cambridge-core/content/view/D05CDF27B4A1D85E409ADD24951C0E1B/S0021086223000154a.pdf/women-reclaiming-their-voices-for-life-and-freedom-music-and-the-2022-uprising-in-iran.pdf"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 64,
+  "num": 33,
   "id": "7xzMrUmlooPa1Fmp88hlYc",
   "titre": "Sodade",
+  "titre_translit": "",
+  "titre_traduit": "Nostalgie",
   "artistes": "Cesária Evora",
-  "annee": "1992",
-  "annee_source": "album",
+  "auteurs": "Armando Zeferino Soares",
+  "annee": "1950",
+  "annee_source": "composition",
   "annee_album": "1992",
+  "annee_incertaine": true,
   "annee_version": "1992",
-  "version_tardive": false,
+  "version_tardive": true,
+  "lieu": "Cap-Vert",
   "pays": "Cap-Vert",
   "langue": "créole capverdien",
   "causes": [
    "exil"
   ],
-  "contexte": "",
+  "contexte": "Les Cap-Verdiens envoyés comme travailleurs sous contrat à São Tomé sous Salazar.",
   "explicite": false,
   "histoire": [
    "« Sodade », la nostalgie en créole capverdien, évoque le départ des Capverdiens partis travailler dans les plantations de São Tomé à l'époque coloniale portugaise, souvent dans des conditions proches du travail forcé. Armando Zeferino Soares dit l'avoir composée dans les années 1950 pour des amis qui s'embarquaient pour São Tomé ; un tribunal lui en a reconnu la paternité en 2006.",
@@ -1624,21 +1025,26 @@
   "qr_version": 6
  },
  {
-  "num": 65,
+  "num": 34,
   "id": "4BY0xCh2pnrudpZDB7SboM",
   "titre": "11'30 contre les lois racistes",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Akhenaton, Freeman, Mystik, Assassin, AZE, Djoloff, Fabe, Kabal, Ménélik, Passi, Stomy Bugsy, Rootsneg, Sléo, Soldafadas, Yazid, Arco, Jean-François Richet, White & Spirit, Radikalkicker",
+  "auteurs": "collectif (Akhenaton, Assassin, Fabe…)",
   "annee": "1997",
   "annee_source": "composition",
   "annee_album": "1997",
+  "annee_incertaine": false,
   "annee_version": "1997",
   "version_tardive": false,
+  "lieu": "France",
   "pays": "France",
   "langue": "français",
   "causes": [
    "antiracisme"
   ],
-  "contexte": "",
+  "contexte": "Rappeurs réunis contre les lois Debré sur l'immigration et pour les sans-papiers.",
   "explicite": false,
   "histoire": [
    "En 1997, une quinzaine de rappeurs français (Akhenaton, Assassin, Fabe, Passi, Stomy Bugsy…) enregistrent ce titre de 11 minutes 30 contre les lois Pasqua-Debré sur l'immigration, en plein mouvement des sans-papiers et des pétitions contre le projet de loi Debré.",
@@ -1649,21 +1055,26 @@
   "qr_version": 6
  },
  {
-  "num": 66,
+  "num": 35,
   "id": "5uuvRfL6yhUu6EwAyujRGY",
-  "titre": "Nicaraguita",
+  "titre": "Nicaragua nicaragüita",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Motivés",
-  "annee": "1997",
-  "annee_source": "album",
+  "auteurs": "Carlos Mejía Godoy",
+  "annee": "1979",
+  "annee_source": "composition",
   "annee_album": "1997",
+  "annee_incertaine": true,
   "annee_version": "1997",
   "version_tardive": false,
+  "lieu": "Nicaragua",
   "pays": "Nicaragua",
   "langue": "espagnol",
   "causes": [
    "révolution"
   ],
-  "contexte": "",
+  "contexte": "Chant de la révolution sandiniste qui renverse la dictature Somoza en 1979.",
   "explicite": false,
   "histoire": [
    "Écrite par Carlos Mejía Godoy après la victoire de la révolution sandiniste de 1979 au Nicaragua, qui renverse la dictature de la famille Somoza. Une déclaration d'amour au pays, « la plus douce des fleurs », libéré.",
@@ -1674,71 +1085,26 @@
   "qr_version": 6
  },
  {
-  "num": 67,
-  "id": "4auo7q2xmMj5q0t56q8ImW",
-  "titre": "En la plaza de mi pueblo",
-  "artistes": "Coro Popular Jabalón",
-  "annee": "1977",
-  "annee_source": "album",
-  "annee_album": "1977",
-  "annee_version": "1977",
-  "version_tardive": false,
-  "pays": "Espagne",
-  "langue": "espagnol",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chanson populaire espagnole : sur la place du village, le journalier dit au maître que ses enfants naîtront avec le poing levé. Elle exprime la révolte des ouvriers agricoles sans terre contre les grands propriétaires, au cœur des tensions qui mènent à la guerre civile.",
-   "Elle est devenue un classique des chorales militantes après la fin du franquisme."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 68,
-  "id": "3Z2tPWiNiIpg8UMMoowHIk",
-  "titre": "We Are The World",
-  "artistes": "U.S.A. For Africa",
-  "annee": "1985",
-  "annee_source": "composition",
-  "annee_album": "1985",
-  "annee_version": "1985",
-  "version_tardive": false,
-  "pays": "Éthiopie",
-  "langue": "anglais",
-  "causes": [
-   "solidarité"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Écrite par Michael Jackson et Lionel Richie et produite par Quincy Jones en 1985, enregistrée par plus de quarante vedettes américaines pour financer l'aide aux victimes de la famine en Éthiopie.",
-   "C'est une chanson de charité plutôt que de lutte : elle ne désigne ni cause politique, ni adversaire. Sa place dans le jeu est à discuter."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 69,
+  "num": 36,
   "id": "1Ou4ok09iAKdlog6tX27d0",
   "titre": "La Varsovienne",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Bandiera Rossa",
+  "auteurs": "Wacław Święcicki",
   "annee": "1879",
   "annee_source": "composition",
   "annee_album": "1974",
+  "annee_incertaine": true,
   "annee_version": "1974",
   "version_tardive": true,
+  "lieu": "Pologne russe",
   "pays": "Pologne",
-  "langue": "",
+  "langue": "italien",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Chant ouvrier polonais écrit en prison, devenu un hymne révolutionnaire international.",
   "explicite": false,
   "histoire": [
    "Les paroles polonaises de la « Warszawianka » sont écrites en 1879 par Wacław Święcicki, emprisonné à la citadelle de Varsovie par les autorités russes. Le chant devient l'hymne des insurgés de la révolution de 1905 en Pologne.",
@@ -1749,89 +1115,91 @@
   "qr_version": 6
  },
  {
-  "num": 70,
-  "id": "05VQCQ0wA5hJBlYao2FoAa",
-  "titre": "La Libertat",
-  "artistes": "Lo Cor de la Plana",
-  "annee": "1892",
-  "annee_source": "composition",
-  "annee_album": "2012",
-  "annee_version": "2012",
-  "version_tardive": true,
-  "pays": "France (Occitanie)",
-  "langue": "occitan",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.",
-   "Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [
-   "https://www.ildeposito.org/canti/2803/pdf/testo"
-  ],
-  "qr_version": 6
- },
- {
-  "num": 71,
+  "num": 37,
   "id": "4Dgus4Z1Dtbkv3BOnuwFf5",
   "titre": "This Is Not a Song, It's an Outburst: Or, the Establishment Blues",
+  "titre_translit": "",
+  "titre_traduit": "Ce n'est pas une chanson, c'est un coup de gueule",
   "artistes": "Rodríguez",
+  "auteurs": "Sixto Rodríguez",
   "annee": "1970",
   "annee_source": "composition",
   "annee_album": "1970",
+  "annee_incertaine": false,
   "annee_version": "1970",
   "version_tardive": false,
+  "lieu": "Detroit ; écoutée en Afrique du Sud",
   "pays": "États-Unis",
   "langue": "anglais",
-  "causes": [],
-  "contexte": "",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Chanson de Detroit ignorée aux États-Unis. En Afrique du Sud, l'album est censuré par la radio d'État et devient culte chez des jeunes qui contestent l'apartheid.",
   "explicite": false,
   "histoire": [
-   "Sixto Rodriguez, ouvrier et chanteur de Detroit, enregistre en 1970 l'album « Cold Fact », qui ne se vend pas aux États-Unis. Cette chanson est un catalogue rageur des injustices de l'Amérique de l'époque : racisme, guerre, pouvoir de l'argent.",
-   "L'album devient culte en Afrique du Sud, où certaines chansons sont censurées et où une partie de la jeunesse blanche opposée à l'apartheid en fait un symbole, comme le raconte le documentaire « Searching for Sugar Man » (2012)."
+   "Sixto Rodriguez, ouvrier et chanteur de Detroit, enregistre en 1970 l'album « Cold Fact ». Cette chanson de deux minutes est un coup de gueule contre l'ordre établi : racisme, guerre, police, pouvoir de l'argent. L'album ne se vend presque pas aux États-Unis.",
+   "En Afrique du Sud, il sort en 1971 et circule de main en main. La SABC, radio d'État de l'apartheid, l'interdit, officiellement à cause de la drogue évoquée dans « Sugar Man », et des disques promotionnels sont rayés pour rendre certains titres impossibles à diffuser. Dans un pays coupé du monde par la censure, puis par le boycott culturel voté par l'ONU en 1980, l'interdiction rend le disque encore plus recherché.",
+   "« The Establishment Blues » devient un hymne pour une partie de la jeunesse, surtout blanche, qui rejette l'apartheid et le conservatisme. D'après le documentaire « Searching for Sugar Man » (2012), des musiciens afrikaners contestataires des années 1980 disent lui devoir leur envie de se révolter. Rodriguez, que les Sud-Africains croyaient mort, y fait une tournée triomphale en 1998."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://www.okayafrica.com/rodriguez-and-the-south-african-legacy-of-cold-fact/216455",
+   "https://mg.co.za/friday/2023-08-24-the-bittersweet-taste-left-by-sugar-man",
+   "https://en.wikipedia.org/wiki/Cold_Fact"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 38,
+  "id": "2WfXI9I4MgPmJXQpH6G3X0",
+  "titre": "Adékalom",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Danyèl Waro",
+  "auteurs": "Danyèl Waro",
+  "annee": "2011",
+  "annee_source": "composition",
+  "annee_album": "2011",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "La Réunion",
+  "pays": "France",
+  "langue": "créole réunionnais",
+  "causes": [
+   "langues et peuples minorisés"
+  ],
+  "contexte": "Danyèl Waro porte le maloya, musique des descendants d'esclaves longtemps marginalisée.",
+  "explicite": false,
+  "histoire": [
+   "Danyèl Waro est la grande voix du maloya, musique née chez les esclaves et les engagés des plantations de La Réunion. Longtemps méprisé et associé aux militants autonomistes, le maloya n'est presque pas diffusé à la radio jusqu'au début des années 1980.",
+   "Waro, objecteur de conscience emprisonné dans les années 1970 pour avoir refusé le service militaire, chante en créole réunionnais l'identité, la mémoire de l'esclavage et la dignité des petites gens. Le maloya est inscrit au patrimoine culturel immatériel de l'UNESCO en 2009."
   ],
   "histoire_statut": "brouillon",
   "sources": [],
   "qr_version": 6
  },
  {
-  "num": 72,
-  "id": "2WfXI9I4MgPmJXQpH6G3X0",
-  "titre": "Adékalom",
-  "artistes": "Danyèl Waro",
-  "annee": "2011",
-  "annee_source": "album",
-  "annee_album": "2011",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "France (La Réunion)",
-  "langue": "créole réunionnais",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 73,
+  "num": 39,
   "id": "52CeRs25zJwj0kDUxGibym",
-  "titre": "A Desalambrar",
+  "titre": "A desalambrar",
+  "titre_translit": "",
+  "titre_traduit": "Abattre les clôtures",
   "artistes": "Victor Jara",
+  "auteurs": "Daniel Viglietti",
   "annee": "1968",
   "annee_source": "composition",
   "annee_album": "1969",
+  "annee_incertaine": false,
   "annee_version": "1969",
   "version_tardive": false,
+  "lieu": "Uruguay",
   "pays": "Uruguay",
   "langue": "espagnol",
   "causes": [
    "monde paysan"
   ],
-  "contexte": "",
+  "contexte": "Appel à arracher les clôtures des grands propriétaires pour rendre la terre aux paysans.",
   "explicite": false,
   "histoire": [
    "Écrite en 1968 par l'Uruguayen Daniel Viglietti : « désenclôturer », abattre les clôtures des grandes propriétés, car « la terre est à ceux qui la travaillent ». C'est un appel à la réforme agraire en Amérique latine.",
@@ -1842,21 +1210,26 @@
   "qr_version": 6
  },
  {
-  "num": 74,
+  "num": 40,
   "id": "20EBvmb6LRpOqjcoTdkeME",
-  "titre": "A Las Barricadas",
+  "titre": "A las barricadas",
+  "titre_translit": "",
+  "titre_traduit": "Aux barricades",
   "artistes": "Banda Republicana",
-  "annee": "2021",
-  "annee_source": "album",
+  "auteurs": "Valeriano Orobón Fernández",
+  "annee": "1933",
+  "annee_source": "composition",
   "annee_album": "2021",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Espagne",
   "pays": "Espagne",
   "langue": "espagnol",
   "causes": [
    "anarchisme"
   ],
-  "contexte": "",
+  "contexte": "Hymne de la CNT anarchiste, sur l'air de la Varsovienne.",
   "explicite": false,
   "histoire": [
    "Hymne de la CNT, le syndicat anarchiste espagnol : les paroles de Valeriano Orobón Fernández (1933) sont posées sur l'air de la « Varsovienne » polonaise. Pendant la guerre civile, c'est le chant de la révolution sociale anarchiste, notamment en Catalogne.",
@@ -1867,21 +1240,26 @@
   "qr_version": 6
  },
  {
-  "num": 75,
+  "num": 41,
   "id": "6IJIKoKYv71iF16hUiCg8i",
   "titre": "Cinturini",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Lucilla Galeazzi",
+  "auteurs": "traditionnel",
   "annee": "2001",
-  "annee_source": "album",
+  "annee_source": "composition",
   "annee_album": "2001",
-  "annee_version": "",
+  "annee_incertaine": true,
+  "annee_version": "2001",
   "version_tardive": false,
+  "lieu": "Italie",
   "pays": "Italie",
   "langue": "italien",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Chant de travail recueilli par Lucilla Galeazzi.",
   "explicite": false,
   "histoire": [
    "Chanson en dialecte de Terni, écrite par Lucilla Galeazzi et Valentino Paparelli. Elle raconte les ouvrières de la filature de jute ouverte à Terni au début du XXe siècle par l'ingénieur Centurini, dont le nom était déformé en « Cinturini » dans le parler local.",
@@ -1894,132 +1272,124 @@
   "qr_version": 6
  },
  {
-  "num": 76,
+  "num": 42,
   "id": "5IhvrGqi5fRkBKprD3mijC",
-  "titre": "El Payandé",
+  "titre": "El payandé",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Lucha Reyes",
-  "annee": "1997",
-  "annee_source": "album",
+  "auteurs": "Vicente Holguín, Luis E. Albertini (attribution)",
+  "annee": "1867",
+  "annee_source": "composition",
   "annee_album": "1997",
+  "annee_incertaine": true,
   "annee_version": "",
-  "version_tardive": false,
-  "pays": "Pérou",
-  "langue": "espagnol",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 77,
-  "id": "4LTNAjsm2FA8BkvmELvDvt",
-  "titre": "Kan Ar Kann",
-  "artistes": "Tri Yann",
-  "annee": "2007",
-  "annee_source": "album",
-  "annee_album": "2007",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "France (Bretagne)",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 78,
-  "id": "52V0laIHD3rvFZrwqDPHFe",
-  "titre": "Shosholoza",
-  "artistes": "\"Ipi Ntombi\" 1975 Original Cast",
-  "annee": "1975",
-  "annee_source": "album",
-  "annee_album": "1975",
-  "annee_version": "1975",
-  "version_tardive": false,
-  "pays": "Afrique du Sud",
-  "langue": "",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chant de travail en langue nguni, chanté par les travailleurs migrants qui partaient par le train vers les mines d'Afrique du Sud, et par les ouvriers et les prisonniers pour rythmer les travaux pénibles. Il évoque le train qui avance (« Shosholoza ! »).",
-   "Chanté au bagne de Robben Island, il est devenu un symbole d'endurance face à l'apartheid, puis un hymne national officieux, notamment pendant la Coupe du monde de rugby de 1995."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 79,
-  "id": "0HhkteYzGJyCB6FZC80abL",
-  "titre": "Sin pan",
-  "artistes": "Coro Popular Jabalón",
-  "annee": "2016",
-  "annee_source": "album",
-  "annee_album": "2016",
-  "annee_version": "",
-  "version_tardive": false,
-  "pays": "Espagne",
+  "version_tardive": true,
+  "lieu": "Rives du Magdalena (Colombie) ; chantée au Pérou",
+  "pays": "Colombie, Pérou",
   "langue": "espagnol",
   "causes": [
-   "antifascisme"
+   "antiracisme"
   ],
-  "contexte": "",
+  "contexte": "Danza péruvienne du XIXe siècle : une esclave née au bord du Magdalena, fouettée par son maître, rêve de vengeance. Popularisée au XXe siècle par Lucha Reyes.",
   "explicite": false,
   "histoire": [
-   "Chanson de protestation espagnole de l'entre-deux-guerres, anticléricale, sur la faim des pauvres (« sin pan », sans pain). Elle appartient au répertoire chanté pendant la guerre civile, repris par les chorales militantes après la mort de Franco."
+   "Danza péruvienne du XIXe siècle, attribuée à Vicente Holguín et Luis E. Albertini (Holguín serait un exilé colombien abolitionniste). La narratrice est née esclave sous un payandé, un arbre des rives du fleuve Magdalena en Colombie, fille d'une mère esclave. Elle décrit le fouet du maître et finit par jurer de se venger.",
+   "Presque inconnue hors du Pérou, la chanson y est restée au répertoire criollo et afro-péruvien. La chanteuse afro-péruvienne Lucha Reyes (1936-1973) l'enregistre, et la Mexicano-Américaine Lhasa de Sela la reprend en 1997 sur l'album « La Llorona »."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://www.ildeposito.org/canti/623/pdf/testo"
+   "https://criollosperuanos.com/letradecanciones/elpayande.htm",
+   "http://centenariodelsocialismoperuano.blogspot.com/2014/05/el-payande.html",
+   "https://en.wikipedia.org/wiki/La_Llorona_(Lhasa_de_Sela_album)"
   ],
   "qr_version": 6
  },
  {
-  "num": 80,
-  "id": "4kuVdlsLbfQyfn71k9umvI",
-  "titre": "Casca l'uliva",
-  "artistes": "Serena Rispoli, Debora Di Gilio",
-  "annee": "2025",
-  "annee_source": "album",
-  "annee_album": "2025",
+  "num": 43,
+  "id": "4LTNAjsm2FA8BkvmELvDvt",
+  "titre": "Kan ar Kann",
+  "titre_translit": "",
+  "titre_traduit": "Le chant du combat",
+  "artistes": "Tri Yann",
+  "auteurs": "Tri Yann",
+  "annee": "1981",
+  "annee_source": "composition",
+  "annee_album": "2007",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
-  "pays": "Italie",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
+  "lieu": "Plogoff (Finistère)",
+  "pays": "France",
+  "langue": "breton",
+  "causes": [
+   "écologie",
+   "langues et peuples minorisés"
+  ],
+  "contexte": "Extrait de la suite de Tri Yann sur la lutte de Plogoff contre la centrale nucléaire.",
   "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
+  "histoire": [
+   "Deuxième partie de « An Heol a zo glaz » (« Le soleil est vert »), suite de Tri Yann parue en 1981 et consacrée à Plogoff, commune du cap Sizun où l'État voulait construire une centrale nucléaire.",
+   "De 1978 à 1981, les habitants s'opposent à l'enquête publique : barricades, affrontements quotidiens avec les gendarmes mobiles, soutien de toute la Bretagne. François Mitterrand abandonne le projet après son élection en 1981. Plogoff reste un symbole de la lutte antinucléaire en France."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://www.laka.org/music-from-anti-nuclear-movement/france"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 44,
+  "id": "4kuVdlsLbfQyfn71k9umvI",
+  "titre": "Casca l'uliva",
+  "titre_translit": "",
+  "titre_traduit": "L'olive tombe",
+  "artistes": "Serena Rispoli, Debora Di Gilio",
+  "auteurs": "traditionnel",
+  "annee": "1950",
+  "annee_source": "composition",
+  "annee_album": "2025",
+  "annee_incertaine": true,
+  "annee_version": "2025",
+  "version_tardive": true,
+  "lieu": "Italie du Sud",
+  "pays": "Italie",
+  "langue": "italien",
+  "causes": [
+   "mouvement ouvrier",
+   "féminisme"
+  ],
+  "contexte": "Chant des cueilleuses d'olives du Sud de l'Italie.",
+  "explicite": false,
+  "histoire": [
+   "Chant traditionnel des cueilleuses d'olives du Sud de l'Italie, interprété ici par Serena Rispoli et Debora Di Gilio.",
+   "Ces chants accompagnaient un travail saisonnier pénible et mal payé, souvent fait par des femmes, et en racontaient la dureté. Le texte et la date d'origine restent à documenter."
+  ],
+  "histoire_statut": "brouillon",
   "sources": [],
   "qr_version": 6
  },
  {
-  "num": 81,
+  "num": 45,
   "id": "4dHzBEg7c46vcm5R6ZxJla",
-  "titre": "Die Gedanken Sind Frei",
+  "titre": "Die Gedanken sind frei",
+  "titre_translit": "",
+  "titre_traduit": "Les pensées sont libres",
   "artistes": "Pete Seeger",
-  "annee": "1966",
-  "annee_source": "album",
+  "auteurs": "anonyme",
+  "annee": "1780",
+  "annee_source": "composition",
   "annee_album": "1966",
+  "annee_incertaine": true,
   "annee_version": "1966",
   "version_tardive": true,
+  "lieu": "Allemagne",
   "pays": "Allemagne",
   "langue": "allemand",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Chant des tracts de la fin du XVIIIe siècle, interdit sous le nazisme.",
   "explicite": false,
   "histoire": [
    "« Les pensées sont libres » : chant allemand dont les paroles circulent à la fin du XVIIIe siècle, et la mélodie au début du XIXe. Aucune prison ne peut enfermer la pensée. Interdit par des régimes successifs, il a accompagné toutes les résistances à la censure en Allemagne.",
@@ -2030,19 +1400,26 @@
   "qr_version": 6
  },
  {
-  "num": 82,
+  "num": 46,
   "id": "3PfqCDBnk0uqgMnX0FubQB",
-  "titre": "Dissan Na M'bera",
+  "titre": "Dissan na m'bera",
+  "titre_translit": "",
+  "titre_traduit": "Laissez-nous marcher en paix",
   "artistes": "Super Mama Djombo",
-  "annee": "2012",
-  "annee_source": "album",
+  "auteurs": "Super Mama Djombo",
+  "annee": "1975",
+  "annee_source": "composition",
   "annee_album": "2012",
-  "annee_version": "",
+  "annee_incertaine": true,
+  "annee_version": "1980",
   "version_tardive": false,
+  "lieu": "Guinée-Bissau",
   "pays": "Guinée-Bissau",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
+  "langue": "kriol",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Après l'indépendance, contre les voitures officielles qui écrasent les piétons : la corruption de la nouvelle élite.",
   "explicite": false,
   "histoire": [
    "Super Mama Djombo est le groupe phare de la Guinée-Bissau des années 1970 ; ses chansons anticoloniales ont accompagné le PAIGC d'Amílcar Cabral dans la lutte pour l'indépendance contre le Portugal.",
@@ -2056,21 +1433,26 @@
   "qr_version": 6
  },
  {
-  "num": 83,
+  "num": 47,
   "id": "5L9MdJjYonYyktDQk2Ei6b",
-  "titre": "Mona Ki Ngi Xica",
+  "titre": "Mona ki ngi xica",
+  "titre_translit": "",
+  "titre_traduit": "L'enfant que je laisse",
   "artistes": "Bonga",
+  "auteurs": "Bonga",
   "annee": "1972",
   "annee_source": "composition",
   "annee_album": "2013",
+  "annee_incertaine": false,
   "annee_version": "1972",
   "version_tardive": false,
+  "lieu": "Angola",
   "pays": "Angola",
   "langue": "kimbundu",
   "causes": [
    "anticolonialisme"
   ],
-  "contexte": "",
+  "contexte": "Enregistrée en exil par Bonga, ancien athlète recherché par la police portugaise.",
   "explicite": false,
   "histoire": [
    "Bonga, athlète angolais sélectionné dans l'équipe du Portugal, s'enfuit en 1972 et enregistre en exil à Rotterdam l'album « Angola 72 », en kimbundu, pour dénoncer la domination coloniale portugaise. « Mona ki ngi xica » signifie « l'enfant que je laisse ».",
@@ -2081,19 +1463,26 @@
   "qr_version": 6
  },
  {
-  "num": 84,
+  "num": 48,
   "id": "4dlOK5lQLMTS66QEGZKsRc",
   "titre": "TERITORYO",
+  "titre_translit": "",
+  "titre_traduit": "Territoire",
   "artistes": "Morobeats, The Flackos, JMara, Dj Medmessiah, Naus ng morobeats, Prophecee, H20 Klann ng morobeats",
+  "auteurs": "Morobeats",
   "annee": "2024",
   "annee_source": "composition",
   "annee_album": "2024",
+  "annee_incertaine": false,
   "annee_version": "2024",
   "version_tardive": false,
+  "lieu": "Mer des Philippines occidentales",
   "pays": "Philippines",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
+  "langue": "filipino",
+  "causes": [
+   "libération nationale"
+  ],
+  "contexte": "Hymne de la mission civile « Atin Ito » contre l'accaparement des îles par la Chine.",
   "explicite": false,
   "histoire": [
    "« Territoire » : le collectif de hip-hop philippin Morobeats y défend la souveraineté des Philippines sur la mer des Philippines occidentale, que revendique la Chine. Le morceau évoque l'affrontement violent de juin 2024 entre la marine philippine et les garde-côtes chinois près du récif d'Ayungin, et les pêcheurs privés de leurs zones de pêche traditionnelles.",
@@ -2107,69 +1496,26 @@
   "qr_version": 6
  },
  {
-  "num": 85,
-  "id": "2ZA0kk67dKL8E5UjEbA2rD",
-  "titre": "Apesar de Você",
-  "artistes": "Chico Buarque",
-  "annee": "1970",
-  "annee_source": "composition",
-  "annee_album": "2014",
-  "annee_version": "1970",
-  "version_tardive": false,
-  "pays": "Brésil",
-  "langue": "portugais",
-  "causes": [
-   "dictature et répression"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "En 1970, sous la dictature militaire brésilienne, Chico Buarque écrit ce qui ressemble à une dispute amoureuse : « Malgré toi, demain sera un autre jour ». Les censeurs laissent passer la chanson, qui devient un succès.",
-   "Quand le régime comprend que le « toi » désigne la dictature, la chanson est interdite et les disques retirés. Elle reste un symbole de la résistance par la métaphore."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 86,
-  "id": "6mrwHoafWEfB7iJYnNIGMn",
-  "titre": "Электричка",
-  "artistes": "Kino",
-  "annee": "1982",
-  "annee_source": "composition",
-  "annee_album": "1989",
-  "annee_version": "1989",
-  "version_tardive": false,
-  "pays": "URSS",
-  "langue": "russe",
-  "causes": [],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Viktor Tsoï, chanteur du groupe Kino, figure du rock soviétique non officiel des années 1980. « Le train de banlieue », enregistrée dès 1982 sur le premier album du groupe, raconte un homme emporté là où il ne veut pas aller : une métaphore de la vie sans choix en URSS.",
-   "Le lien à la lutte est plus net dans « Хочу перемен » (Je veux du changement), devenu un hymne de la perestroïka puis des manifestations en Russie et en Biélorussie."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 87,
+  "num": 49,
   "id": "0huTXMuytB0jdah8wapKE7",
   "titre": "Treaty",
+  "titre_translit": "",
+  "titre_traduit": "Traité",
   "artistes": "Yothu Yindi",
+  "auteurs": "Yothu Yindi",
   "annee": "1991",
   "annee_source": "composition",
   "annee_album": "1991",
+  "annee_incertaine": false,
   "annee_version": "1991",
   "version_tardive": false,
+  "lieu": "Terre d'Arnhem",
   "pays": "Australie",
   "langue": "anglais, yolŋu matha",
   "causes": [
    "peuples autochtones"
   ],
-  "contexte": "",
+  "contexte": "Rappelle le traité promis aux Aborigènes en 1988 et jamais signé.",
   "explicite": false,
   "histoire": [
    "En 1988, le Premier ministre australien Bob Hawke promet un traité avec les peuples aborigènes, qui ne sera jamais signé. Yothu Yindi, groupe du peuple yolŋu mené par Mandawuy Yunupingu, lui répond en 1991 avec « Treaty », en anglais et en yolŋu matha.",
@@ -2180,41 +1526,58 @@
   "qr_version": 6
  },
  {
-  "num": 88,
+  "num": 50,
   "id": "7Hgn9jJrVR340hgROuUp68",
-  "titre": "Guevara Mate",
+  "titre": "جيفارا مات",
+  "titre_translit": "Guevara mat",
+  "titre_traduit": "Guevara est mort",
   "artistes": "Nūn",
-  "annee": "2026",
+  "auteurs": "Ahmed Fouad Negm (musique : Cheikh Imam)",
+  "annee": "1967",
   "annee_source": "composition",
   "annee_album": "2026",
+  "annee_incertaine": false,
   "annee_version": "2026",
-  "version_tardive": false,
-  "pays": "",
-  "langue": "",
-  "causes": [],
-  "contexte": "",
+  "version_tardive": true,
+  "lieu": "Égypte",
+  "pays": "Égypte",
+  "langue": "arabe égyptien",
+  "causes": [
+   "révolution"
+  ],
+  "contexte": "Cheikh Imam et Negm, emprisonnés pour leurs chansons, pleurent le Che. Reprise de 2026.",
   "explicite": true,
-  "histoire": [],
-  "histoire_statut": "à documenter",
-  "sources": [],
+  "histoire": [
+   "Écrite en 1967 par le poète Ahmed Fouad Negm et mise en musique par Cheikh Imam, chanteur aveugle du Caire, après l'annonce de la mort de Che Guevara en Bolivie.",
+   "Le duo chante la colère des quartiers pauvres et se moque du pouvoir de Nasser puis de Sadate : tous deux passent des années en prison. Leurs chansons reviennent sur la place Tahrir en 2011. La version de la carte est une reprise de 2026."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sheikh_Imam"
+  ],
   "qr_version": 6
  },
  {
-  "num": 89,
+  "num": 51,
   "id": "4aDCdCD9rfUoQ6FlWCF6nd",
   "titre": "임을 위한 행진곡",
+  "titre_translit": "Imeul wihan haengjingok",
+  "titre_traduit": "Marche pour l'être aimé",
   "artistes": "노래를 찾는 사람들",
-  "annee": "1982",
+  "auteurs": "Baek Ki-wan, Hwang Sok-yong (musique : Kim Jong-ryul)",
+  "annee": "1981",
   "annee_source": "composition",
   "annee_album": "1991",
+  "annee_incertaine": false,
   "annee_version": "1991",
   "version_tardive": false,
+  "lieu": "Gwangju",
   "pays": "Corée du Sud",
   "langue": "coréen",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Écrite en 1981 en mémoire du soulèvement de Gwangju, écrasé par l'armée en mai 1980.",
   "explicite": false,
   "histoire": [
    "En mai 1980, l'armée écrase dans le sang le soulèvement démocratique de Gwangju. En 1982, l'écrivain Hwang Sok-yong écrit les paroles à partir d'un poème composé en prison par le militant Baek Ki-wan, et l'étudiant Kim Jong-ryul compose la musique, pour un spectacle célébrant le « mariage posthume » de Yoon Sang-won, tué à Gwangju, et de la militante ouvrière Park Gi-sun.",
@@ -2228,46 +1591,26 @@
   "qr_version": 6
  },
  {
-  "num": 90,
-  "id": "2xYUmiqMOw2deOABJ1f67h",
-  "titre": "Slavery Days",
-  "artistes": "Burning Spear",
-  "annee": "1975",
-  "annee_source": "composition",
-  "annee_album": "1975",
-  "annee_version": "1975",
-  "version_tardive": false,
-  "pays": "Jamaïque",
-  "langue": "anglais",
-  "causes": [
-   "antiracisme"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "« Vous souvenez-vous du temps de l'esclavage ? » Sur l'album « Marcus Garvey » (1975), Winston Rodney, alias Burning Spear, rappelle aux Jamaïcains la mémoire de l'esclavage et des coups de fouet, contre l'oubli.",
-   "L'album rend hommage à Marcus Garvey, militant jamaïcain du panafricanisme et du retour vers l'Afrique, figure centrale du mouvement rastafari et des luttes noires du XXe siècle."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 91,
+  "num": 52,
   "id": "33CTv3UT9kRPUrYBVJGCyk",
   "titre": "Ey Reqîb",
+  "titre_translit": "",
+  "titre_traduit": "Ô ennemi",
   "artistes": "Sivan Perwer",
+  "auteurs": "Dildar",
   "annee": "1938",
   "annee_source": "composition",
   "annee_album": "2012",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": true,
-  "pays": "Kurdistan",
+  "lieu": "Kurdistan",
+  "pays": "Irak, Turquie, Iran, Syrie",
   "langue": "kurde",
   "causes": [
    "libération nationale"
   ],
-  "contexte": "",
+  "contexte": "Poème écrit en prison en 1938, devenu l'hymne national kurde.",
   "explicite": false,
   "histoire": [
    "« Ô ennemi » : poème écrit en 1938 par Dildar, poète kurde, devenu l'hymne du mouvement national kurde. C'est l'hymne de l'éphémère république kurde de Mahabad (1946) et aujourd'hui celui de la région autonome du Kurdistan d'Irak.",
@@ -2281,21 +1624,26 @@
   "qr_version": 6
  },
  {
-  "num": 92,
+  "num": 53,
   "id": "5QOLYYcJHuMBUNHjpshCxV",
   "titre": "Bandera",
+  "titre_translit": "",
+  "titre_traduit": "Drapeau",
   "artistes": "Canta U Populu Corsu",
+  "auteurs": "Canta u Populu Corsu",
   "annee": "2015",
-  "annee_source": "album",
+  "annee_source": "composition",
   "annee_album": "2015",
-  "annee_version": "",
+  "annee_incertaine": true,
+  "annee_version": "2015",
   "version_tardive": false,
-  "pays": "France (Corse)",
+  "lieu": "Corse",
+  "pays": "France",
   "langue": "corse",
   "causes": [
    "langues et peuples minorisés"
   ],
-  "contexte": "",
+  "contexte": "Canta u Populu Corsu, groupe né du « riacquistu » des années 1970, chante la langue et l'identité corses.",
   "explicite": false,
   "histoire": [
    "Canta U Populu Corsu, fondé au début des années 1970, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses, liée à la montée du mouvement nationaliste."
@@ -2305,21 +1653,26 @@
   "qr_version": 6
  },
  {
-  "num": 93,
+  "num": 54,
   "id": "4tCmDV359N1JIJ10BP3T9d",
-  "titre": "Nkosi Sikelel'i Afrika",
+  "titre": "Nkosi Sikelel' iAfrika",
+  "titre_translit": "",
+  "titre_traduit": "Dieu bénisse l'Afrique",
   "artistes": "Dumisani Ma-Afrika!",
+  "auteurs": "Enoch Sontonga",
   "annee": "1897",
   "annee_source": "composition",
   "annee_album": "1993",
+  "annee_incertaine": false,
   "annee_version": "1993",
   "version_tardive": true,
+  "lieu": "Afrique du Sud",
   "pays": "Afrique du Sud",
   "langue": "xhosa",
   "causes": [
    "antiracisme"
   ],
-  "contexte": "",
+  "contexte": "Hymne de l'ANC pendant toute la lutte contre l'apartheid.",
   "explicite": false,
   "histoire": [
    "« Dieu bénisse l'Afrique » : hymne religieux composé en 1897 par Enoch Sontonga, instituteur d'une école méthodiste de Johannesburg. Adopté par le Congrès national africain (ANC) dès 1925, il devient le chant de la lutte contre la ségrégation puis l'apartheid.",
@@ -2330,46 +1683,26 @@
   "qr_version": 6
  },
  {
-  "num": 94,
-  "id": "3goeo2zlQPRsJpgB48FHtq",
-  "titre": "Di shvu'e",
-  "artistes": "Theodore Bikel",
-  "annee": "1902",
-  "annee_source": "composition",
-  "annee_album": "1961",
-  "annee_version": "1961",
-  "version_tardive": true,
-  "pays": "Empire russe",
-  "langue": "yiddish",
-  "causes": [
-   "mouvement ouvrier"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "« Le serment » est l'hymne du Bund, le parti socialiste juif fondé en 1897 dans l'Empire russe. Les paroles, écrites en 1902 par l'écrivain S. An-ski, font jurer aux ouvriers juifs de lutter jusqu'au bout contre l'oppression du tsar et des patrons.",
-   "Theodore Bikel, chanteur et acteur, l'a enregistré en 1961 dans un album de chants de servitude et de liberté."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 95,
+  "num": 55,
   "id": "19IMseaUnXysasvdWzg14e",
   "titre": "Joe Hill",
+  "titre_translit": "",
+  "titre_traduit": "",
   "artistes": "Paul Robeson",
+  "auteurs": "Alfred Hayes (musique : Earl Robinson)",
   "annee": "1930",
   "annee_source": "composition",
   "annee_album": "1991",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": false,
+  "lieu": "Utah",
   "pays": "États-Unis",
   "langue": "anglais",
   "causes": [
    "mouvement ouvrier"
   ],
-  "contexte": "",
+  "contexte": "Le syndicaliste Joe Hill, exécuté en 1915, revient en rêve : « je ne suis jamais mort ».",
   "explicite": false,
   "histoire": [
    "Joe Hill, immigré suédois, auteur de chansons pour le syndicat révolutionnaire IWW, est exécuté dans l'Utah en 1915 pour un meurtre qu'il a toujours nié, au terme d'un procès très contesté. Avant de mourir, il aurait dit : « Ne pleurez pas, organisez-vous. »",
@@ -2380,47 +1713,27 @@
   "qr_version": 6
  },
  {
-  "num": 96,
-  "id": "63Wmpa2EeZ4hGGBLBl3zo6",
-  "titre": "La carmagnole",
-  "artistes": "Toscani",
-  "annee": "1792",
-  "annee_source": "composition",
-  "annee_album": "2004",
-  "annee_version": "",
-  "version_tardive": true,
-  "pays": "France",
-  "langue": "français",
-  "causes": [
-   "révolution"
-  ],
-  "contexte": "",
-  "explicite": false,
-  "histoire": [
-   "Chantée et dansée à Paris en 1792, après la chute de la monarchie le 10 août. Elle se moque de Louis XVI et Marie-Antoinette, « Monsieur et Madame Veto », et célèbre les sans-culottes.",
-   "La Carmagnole est devenue le symbole de la Révolution populaire ; elle a été reprise avec de nouvelles paroles en 1848 et sous la Commune."
-  ],
-  "histoire_statut": "brouillon",
-  "sources": [],
-  "qr_version": 6
- },
- {
-  "num": 97,
+  "num": 56,
   "id": "1q1l887xA1xEmReGHFvp7d",
-  "titre": "Bayan Ko",
+  "titre": "Bayan ko",
+  "titre_translit": "",
+  "titre_traduit": "Ma patrie",
   "artistes": "Ruben Tagalog, Sylvia La Torre, Mabuhay Singers",
+  "auteurs": "José Corazón de Jesús",
   "annee": "1929",
   "annee_source": "composition",
   "annee_album": "2008",
+  "annee_incertaine": false,
   "annee_version": "",
   "version_tardive": true,
+  "lieu": "Philippines",
   "pays": "Philippines",
   "langue": "tagalog",
   "causes": [
    "dictature et répression",
    "anticolonialisme"
   ],
-  "contexte": "",
+  "contexte": "Chant contre la colonisation américaine, devenu l'hymne de l'opposition à Marcos.",
   "explicite": false,
   "histoire": [
    "« Ma patrie » : écrite en 1929 en tagalog par le poète José Corazón de Jesús et mise en musique par Constancio de Guzmán, la chanson proteste contre la colonisation américaine des Philippines, comparant le pays à un oiseau en cage.",
@@ -2431,22 +1744,27 @@
   "qr_version": 6
  },
  {
-  "num": 98,
+  "num": 57,
   "id": "7qZg6ZNvhds5bcWgjWoWsT",
-  "titre": "Baraye",
+  "titre": "برای",
+  "titre_translit": "Baraye",
+  "titre_traduit": "Pour",
   "artistes": "Shervin Hajipour",
+  "auteurs": "Shervin Hajipour",
   "annee": "2022",
   "annee_source": "composition",
   "annee_album": "2022",
+  "annee_incertaine": false,
   "annee_version": "2022",
   "version_tardive": false,
+  "lieu": "Iran",
   "pays": "Iran",
   "langue": "persan",
   "causes": [
    "dictature et répression",
    "féminisme"
   ],
-  "contexte": "",
+  "contexte": "Composée à partir de tweets après la mort de Mahsa Amini : hymne du mouvement Femme, Vie, Liberté.",
   "explicite": false,
   "histoire": [
    "En septembre 2022, la mort en détention de Mahsa Jina Amini, arrêtée par la police des mœurs iranienne, déclenche le mouvement « Femme, vie, liberté ». Shervin Hajipour compose « Baraye » (« Pour… ») à partir de tweets d'Iraniens qui disent pourquoi ils manifestent.",
@@ -2457,41 +1775,56 @@
   "qr_version": 6
  },
  {
-  "num": 99,
+  "num": 58,
   "id": "0ApurVd4mTOSaiYksHC71q",
-  "titre": "Podustunna Poddunadugu",
+  "titre": "పొడుస్తున్న పొద్దు",
+  "titre_translit": "Podustunna poddu",
+  "titre_traduit": "Le soleil qui se lève",
   "artistes": "Jadala Ramesh",
+  "auteurs": "Jadala Ramesh",
   "annee": "2023",
-  "annee_source": "album",
+  "annee_source": "composition",
   "annee_album": "2023",
-  "annee_version": "",
+  "annee_incertaine": true,
+  "annee_version": "2023",
   "version_tardive": false,
+  "lieu": "Telangana",
   "pays": "Inde",
   "langue": "télougou",
-  "causes": [],
-  "contexte": "",
+  "causes": [
+   "libération nationale"
+  ],
+  "contexte": "Chant folk télougou. Les chansons de ce genre ont porté le mouvement pour l'État du Telangana (2014).",
   "explicite": false,
-  "histoire": [],
-  "histoire_statut": "à documenter",
+  "histoire": [
+   "Chant folk en télougou interprété par Jadala Ramesh. Le titre reprend celui d'un chant célèbre du mouvement pour le Telangana, attribué au chanteur révolutionnaire Gaddar.",
+   "Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier."
+  ],
+  "histoire_statut": "brouillon",
   "sources": [],
   "qr_version": 6
  },
  {
-  "num": 100,
+  "num": 59,
   "id": "6dN5MTGByJz4DRQ8SCiWh6",
   "titre": "一无所有",
+  "titre_translit": "Yi wu suo you",
+  "titre_traduit": "Je n'ai rien",
   "artistes": "崔健",
+  "auteurs": "Cui Jian",
   "annee": "1986",
   "annee_source": "composition",
   "annee_album": "1989",
+  "annee_incertaine": false,
   "annee_version": "1989",
   "version_tardive": false,
+  "lieu": "Pékin",
   "pays": "Chine",
   "langue": "mandarin",
   "causes": [
    "dictature et répression"
   ],
-  "contexte": "",
+  "contexte": "Premier tube du rock chinois, chanté par les étudiants de Tian'anmen en 1989.",
   "explicite": false,
   "histoire": [
    "Cui Jian, considéré comme le père du rock chinois, chante « Je n'ai rien » pour la première fois en 1986 à Pékin. Une chanson d'amour en apparence, que toute une génération entend comme le cri d'une jeunesse sans perspectives ni liberté.",
@@ -2499,6 +1832,1755 @@
   ],
   "histoire_statut": "brouillon",
   "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 60,
+  "id": "0OrdlzQYmrBPzdVE7RfGMZ",
+  "titre": "L'Internationale",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Marc Ogeret",
+  "auteurs": "Eugène Pottier (musique : Pierre Degeyter)",
+  "annee": "1871",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Paris (Commune)",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "mouvement ouvrier",
+   "révolution"
+  ],
+  "contexte": "Texte d'Eugène Pottier écrit après la Semaine sanglante, musique de Pierre Degeyter (1888). Devenu l'hymne du mouvement ouvrier mondial.",
+  "explicite": false,
+  "histoire": [
+   "Eugène Pottier, membre de la Commune de Paris, écrit le texte en juin 1871, caché après la Semaine sanglante. Il est publié en 1887. Un an plus tard, l'ouvrier lillois Pierre Degeyter le met en musique pour une chorale ouvrière.",
+   "Le chant devient l'hymne du mouvement ouvrier, socialiste, communiste et anarchiste dans le monde entier. Il est traduit dans des dizaines de langues et sert d'hymne national à l'URSS jusqu'en 1944."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/L%27Internationale"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 61,
+  "id": "2Hl50csyVez5puPS17tgfj",
+  "titre": "Le Temps des cerises",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Yves Montand",
+  "auteurs": "Jean-Baptiste Clément",
+  "annee": "1866",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Paris",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "révolution"
+  ],
+  "contexte": "Écrite par Jean-Baptiste Clément avant la Commune, il la dédie en 1882 à une ambulancière morte sur les barricades. Elle devient le chant de mémoire de la Commune.",
+  "explicite": false,
+  "histoire": [
+   "Jean-Baptiste Clément écrit cette chanson d'amour en 1866, musique d'Antoine Renard. Rien de politique au départ.",
+   "Clément devient communard. En 1882, il dédie la chanson à Louise, une ambulancière qu'il a vue sur une barricade pendant la Semaine sanglante de mai 1871. Depuis, la chanson est associée à la mémoire de la Commune."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Temps_des_cerises"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 62,
+  "id": "2cCkoE9Y52cfxXT3PJk7wT",
+  "titre": "Gloire au 17e",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Montéhus",
+  "auteurs": "Montéhus",
+  "annee": "1907",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Languedoc (Béziers)",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "antimilitarisme",
+   "monde paysan"
+  ],
+  "contexte": "En 1907, les soldats du 17e régiment d'infanterie refusent de tirer sur les vignerons révoltés et fraternisent avec eux. Montéhus en fait un chant antimilitariste.",
+  "explicite": false,
+  "histoire": [
+   "En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. À Béziers, le 20 juin, les soldats du 17e régiment d'infanterie, recrutés sur place, se mutinent et refusent de tirer sur la foule.",
+   "Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 63,
+  "id": "1quPFZke59YbFxEEvpZIIw",
+  "titre": "L'Alouette en colère",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Félix Leclerc",
+  "auteurs": "Félix Leclerc",
+  "annee": "1972",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1972",
+  "version_tardive": false,
+  "lieu": "Québec",
+  "pays": "Canada",
+  "langue": "français",
+  "causes": [
+   "libération nationale"
+  ],
+  "contexte": "Écrite après la crise d'Octobre 1970 et la Loi sur les mesures de guerre : la colère d'un peuple québécois qui se sent dépossédé.",
+  "explicite": false,
+  "histoire": [
+   "Félix Leclerc, pionnier de la chanson québécoise, écrit « L'Alouette en colère » en 1972, deux ans après la crise d'Octobre 1970 : enlèvements par le FLQ, Loi sur les mesures de guerre, armée dans les rues et centaines d'arrestations sans mandat.",
+   "La chanson parle d'un fils emprisonné et d'un peuple qui se sent étranger chez lui. Elle accompagne la montée du mouvement indépendantiste."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 64,
+  "id": "75QrWlg89oZH1hEpEKaqNI",
+  "titre": "We Shall Overcome",
+  "titre_translit": "",
+  "titre_traduit": "Nous vaincrons",
+  "artistes": "Pete Seeger",
+  "auteurs": "gospel traditionnel, adapté par Zilphia Horton, Pete Seeger, Guy Carawan, Frank Hamilton",
+  "annee": "1947",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Sud des États-Unis",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Adapté d'un gospel par des ouvrières du tabac en grève (1945), popularisé par Seeger, il devient l'hymne du mouvement des droits civiques.",
+  "explicite": false,
+  "histoire": [
+   "En 1945, des ouvrières noires du tabac en grève à Charleston (Caroline du Sud) chantent un gospel, « I'll Overcome Someday ». Zilphia Horton l'apprend et l'enseigne à la Highlander Folk School, une école de formation syndicale. Pete Seeger, puis Guy Carawan, l'adaptent.",
+   "Au début des années 1960, la chanson devient l'hymne du mouvement des droits civiques. Martin Luther King la cite dans son dernier sermon, et Lyndon Johnson reprend son titre devant le Congrès en 1965."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/We_Shall_Overcome"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 65,
+  "id": "4GZOw5mE61BZid485bfRbd",
+  "titre": "Mississippi Goddam",
+  "titre_translit": "",
+  "titre_traduit": "Maudit Mississippi",
+  "artistes": "Nina Simone",
+  "auteurs": "Nina Simone",
+  "annee": "1964",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1964",
+  "version_tardive": false,
+  "lieu": "Mississippi, Alabama",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Écrite en une heure après l'assassinat de Medgar Evers et l'attentat de Birmingham (1963). Première chanson ouvertement militante de Nina Simone.",
+  "explicite": false,
+  "histoire": [
+   "Nina Simone écrit la chanson en 1963, après l'assassinat du militant Medgar Evers dans le Mississippi et l'attentat contre une église de Birmingham (Alabama) qui tue quatre fillettes noires.",
+   "Sous un air faussement joyeux, elle rejette la patience qu'on demande aux Noirs. La chanson est boycottée dans plusieurs États du Sud. Simone la chante à l'arrivée de la marche de Selma à Montgomery en 1965."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mississippi_Goddam"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 66,
+  "id": "1Ci7v79XQBELdASl5foNUV",
+  "titre": "Glad to Be Gay",
+  "titre_translit": "",
+  "titre_traduit": "Heureux d'être gay",
+  "artistes": "Tom Robinson Band",
+  "auteurs": "Tom Robinson",
+  "annee": "1976",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1978",
+  "version_tardive": false,
+  "lieu": "Angleterre",
+  "pays": "Royaume-Uni",
+  "langue": "anglais",
+  "causes": [
+   "LGBT"
+  ],
+  "contexte": "Écrite pour la marche des fiertés de Londres, elle dénonce l'homophobie policière et médiatique. Hymne gay britannique de la fin des années 1970.",
+  "explicite": false,
+  "histoire": [
+   "Tom Robinson écrit la chanson en 1976 pour la marche des fiertés de Londres. Elle dénonce les descentes de police dans les bars gays, la presse homophobe et la violence de rue, alors que l'homosexualité n'est dépénalisée que partiellement au Royaume-Uni.",
+   "Enregistrée en 1978 par le Tom Robinson Band, elle est interdite d'antenne par la BBC mais entre dans les classements. Elle devient l'hymne des militants gays britanniques."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glad_to_Be_Gay"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 67,
+  "id": "0b6ZXYZlEiEyVR8QBZ9Ca1",
+  "titre": "Between the Wars",
+  "titre_translit": "",
+  "titre_traduit": "Entre les guerres",
+  "artistes": "Billy Bragg",
+  "auteurs": "Billy Bragg",
+  "annee": "1985",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1985",
+  "version_tardive": false,
+  "lieu": "Bassins miniers britanniques",
+  "pays": "Royaume-Uni",
+  "langue": "anglais",
+  "causes": [
+   "mouvement ouvrier"
+  ],
+  "contexte": "Écrite pendant la grande grève des mineurs de 1984-1985 contre les fermetures de puits voulues par Margaret Thatcher.",
+  "explicite": false,
+  "histoire": [
+   "Billy Bragg écrit la chanson pendant la grande grève des mineurs britanniques de 1984-1985, déclenchée contre la fermeture des puits voulue par le gouvernement de Margaret Thatcher.",
+   "Bragg joue dans des concerts de soutien aux familles de grévistes. La chanson défend l'État social d'après-guerre. Elle paraît en 1985, quelques jours avant que les mineurs, vaincus, reprennent le travail."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Between_the_Wars_(song)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 68,
+  "id": "2WVge5wMPAEwa17DVP3WA5",
+  "titre": "Sonny's Lettah",
+  "titre_translit": "",
+  "titre_traduit": "La lettre de Sonny",
+  "artistes": "Linton Kwesi Johnson",
+  "auteurs": "Linton Kwesi Johnson",
+  "annee": "1979",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1979",
+  "version_tardive": false,
+  "lieu": "Londres (Brixton)",
+  "pays": "Royaume-Uni",
+  "langue": "anglais (créole jamaïcain)",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Lettre d'un détenu à sa mère : son frère a été tué par la police lors d'un contrôle au titre de la « sus law ». Dub poetry.",
+  "explicite": false,
+  "histoire": [
+   "Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère a été tué en prison après une arrestation au titre de la « sus law ».",
+   "Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en 1981, après les émeutes de Brixton."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sonny%27s_Lettah"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 69,
+  "id": "2ACMWl2uBOK14qhLCVY1n2",
+  "titre": "The Freedom Come-All-Ye",
+  "titre_translit": "",
+  "titre_traduit": "Venez tous, la liberté",
+  "artistes": "Hamish Henderson",
+  "auteurs": "Hamish Henderson",
+  "annee": "1960",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Écosse",
+  "pays": "Royaume-Uni",
+  "langue": "scots",
+  "causes": [
+   "anticolonialisme",
+   "antimilitarisme"
+  ],
+  "contexte": "Chant internationaliste et anti-impérialiste en scots, souvent proposé comme hymne alternatif de l'Écosse.",
+  "explicite": false,
+  "histoire": [
+   "Hamish Henderson, poète et collecteur de chants populaires, écrit ce chant en scots en 1960 pour les marches pour la paix.",
+   "Il dénonce l'Empire britannique et la part qu'y ont prise les Écossais, et rêve d'un monde fraternel. Il est souvent proposé comme hymne national alternatif de l'Écosse."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Freedom_Come-All-Ye"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 70,
+  "id": "4GbNnmstDDDRPPI61PuTu7",
+  "titre": "Yma o Hyd",
+  "titre_translit": "",
+  "titre_traduit": "Toujours là",
+  "artistes": "Dafydd Iwan",
+  "auteurs": "Dafydd Iwan",
+  "annee": "1983",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1983",
+  "version_tardive": false,
+  "lieu": "Pays de Galles",
+  "pays": "Royaume-Uni",
+  "langue": "gallois",
+  "causes": [
+   "langues et peuples minorisés"
+  ],
+  "contexte": "« Toujours là » : chant de survie de la langue et du peuple gallois, écrit en pleine ère Thatcher. Repris par les supporters en 2022.",
+  "explicite": false,
+  "histoire": [
+   "Dafydd Iwan, chanteur et militant nationaliste gallois, écrit « Yma o Hyd » (« Toujours là ») en 1983, au moment où le chômage et la désindustrialisation frappent le pays de Galles.",
+   "La chanson affirme que le peuple et la langue galloise ont survécu à tout depuis les Romains. En 2022, les supporters de l'équipe de football du pays de Galles la reprennent, et elle accompagne la première qualification en Coupe du monde depuis 1958."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yma_o_Hyd"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 71,
+  "id": "7orMDtonp7rZMRdQAsdnZj",
+  "titre": "Soweto Blues",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Miriam Makeba",
+  "auteurs": "Hugh Masekela",
+  "annee": "1977",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1977",
+  "version_tardive": false,
+  "lieu": "Soweto",
+  "pays": "Afrique du Sud",
+  "langue": "anglais, zoulou",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Écrite par Hugh Masekela après le soulèvement de Soweto (1976), où la police tue des centaines d'élèves qui refusaient l'afrikaans à l'école.",
+  "explicite": false,
+  "histoire": [
+   "Le 16 juin 1976, des milliers d'élèves de Soweto manifestent contre l'obligation d'étudier en afrikaans. La police tire, et la répression du soulèvement fait des centaines de morts.",
+   "Hugh Masekela écrit « Soweto Blues » en 1977 et la chante avec Miriam Makeba, son ex-épouse, exilée comme lui. Elle devient un pilier de leurs concerts contre l'apartheid."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soweto_Blues"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 72,
+  "id": "5CL8CLF5vkYpCdaGwgQjGK",
+  "titre": "Brigadier Sabari",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Alpha Blondy",
+  "auteurs": "Alpha Blondy",
+  "annee": "1982",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1982",
+  "version_tardive": false,
+  "lieu": "Côte d'Ivoire",
+  "pays": "Côte d'Ivoire",
+  "langue": "dioula, français",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Raconte le passage à tabac de l'artiste par la police lors d'un contrôle à Abidjan. Premier tube du reggae ivoirien.",
+  "explicite": false,
+  "histoire": [
+   "Alpha Blondy raconte un contrôle de police à Abidjan où il est roué de coups par des agents. Le refrain « Brigadier Sabari » interpelle le policier.",
+   "Sortie en 1982 sur l'album « Jah Glory », la chanson lance le reggae ivoirien et dénonce les violences policières au temps du parti unique."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 73,
+  "id": "53PkKMYPmpGoocpiiWHbyJ",
+  "titre": "La Casa del Mouradia",
+  "titre_translit": "",
+  "titre_traduit": "La maison d'El Mouradia (le palais présidentiel)",
+  "artistes": "Ouled El Bahdja",
+  "auteurs": "Ouled El Bahdja",
+  "annee": "2018",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2018",
+  "version_tardive": false,
+  "lieu": "Alger",
+  "pays": "Algérie",
+  "langue": "arabe algérien",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Chant de supporters de l'USM Alger contre le 4e mandat de Bouteflika, repris en masse dans les marches du Hirak en 2019.",
+  "explicite": false,
+  "histoire": [
+   "Ouled El Bahdja, groupe de supporters de l'USM Alger, compose ce chant en 2018. La « Casa del Mouradia » désigne le palais présidentiel d'El Mouradia, et le titre fait référence à la série « La Casa de papel ». Il raconte les mandats successifs d'Abdelaziz Bouteflika, malade et invisible, et la jeunesse sans avenir.",
+   "En février 2019, quand Bouteflika annonce une candidature à un 5e mandat, le chant passe des stades à la rue. Il devient un hymne du Hirak, le mouvement qui obtient sa démission en avril 2019."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 74,
+  "id": "0cMaMqufVDYahIgLUUfbe5",
+  "titre": "رئيس البلاد",
+  "titre_translit": "Raïs lebled",
+  "titre_traduit": "Président du pays",
+  "artistes": "El Général",
+  "auteurs": "El Général (Hamada Ben Amor)",
+  "annee": "2010",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2010",
+  "version_tardive": false,
+  "lieu": "Tunisie",
+  "pays": "Tunisie",
+  "langue": "arabe tunisien",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Rap adressé directement au président Ben Ali sur la misère et la corruption. Son auteur est arrêté en janvier 2011.",
+  "explicite": false,
+  "histoire": [
+   "En novembre 2010, le rappeur tunisien Hamada Ben Amor, dit El Général, publie sur internet « Rais Lebled » (« Président du pays »). Il s'adresse directement à Ben Ali et lui décrit la misère, le chômage et la corruption.",
+   "Pendant la révolution déclenchée par l'immolation de Mohamed Bouazizi, il est arrêté le 6 janvier 2011 puis relâché. Ben Ali fuit le 14 janvier. La chanson est reprise en Égypte et ailleurs pendant les printemps arabes."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rais_Lebled"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 75,
+  "id": "48esvnmfLlj5CWn5h0gQ66",
+  "titre": "جواز السفر",
+  "titre_translit": "Jawaz al-safar",
+  "titre_traduit": "Passeport",
+  "artistes": "Marcel Khalifé",
+  "auteurs": "Mahmoud Darwich (musique : Marcel Khalifé)",
+  "annee": "1976",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Palestine",
+  "pays": "Palestine, Israël",
+  "langue": "arabe",
+  "causes": [
+   "libération nationale",
+   "exil"
+  ],
+  "contexte": "Poème de Mahmoud Darwich sur l'exilé palestinien privé d'identité, mis en musique par le Libanais Marcel Khalifé.",
+  "explicite": false,
+  "histoire": [
+   "Poème de Mahmoud Darwich, poète national palestinien. Le narrateur, sur une photo d'identité, n'est plus reconnu : il décrit l'exilé privé de papiers et de terre.",
+   "Le chanteur et oudiste libanais Marcel Khalifé le met en musique dans les années 1970. Il a été poursuivi pour avoir chanté un poème de Darwich citant le Coran."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 76,
+  "id": "3fXR8073ElSAksK8xEyHEl",
+  "titre": "زهرة المدائن",
+  "titre_translit": "Zahrat al-mada'in",
+  "titre_traduit": "La fleur des cités",
+  "artistes": "Fairouz",
+  "auteurs": "Frères Rahbani",
+  "annee": "1967",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1967",
+  "version_tardive": false,
+  "lieu": "Jérusalem",
+  "pays": "Israël, Palestine",
+  "langue": "arabe",
+  "causes": [
+   "libération nationale"
+  ],
+  "contexte": "Écrite par les frères Rahbani après la prise de Jérusalem-Est lors de la guerre des Six Jours.",
+  "explicite": false,
+  "histoire": [
+   "Écrite et composée par les frères Assi et Mansour Rahbani en 1967, juste après la guerre des Six Jours et la prise de Jérusalem-Est par Israël.",
+   "Chantée par Fairouz, elle pleure Jérusalem, « fleur des villes », et promet son retour. Elle reste l'une des chansons les plus connues du monde arabe sur la Palestine."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zahrat_al-Mada%27en"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 77,
+  "id": "1HOM6L86kIRs0TaPBkQOZp",
+  "titre": "ہم دیکھیں گے",
+  "titre_translit": "Hum dekhenge",
+  "titre_traduit": "Nous verrons",
+  "artistes": "Iqbal Bano",
+  "auteurs": "Faiz Ahmed Faiz",
+  "annee": "1979",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1986",
+  "version_tardive": false,
+  "lieu": "Pakistan",
+  "pays": "Pakistan",
+  "langue": "ourdou",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Poème de Faiz Ahmed Faiz contre la dictature de Zia. En 1986, Iqbal Bano le chante à Lahore en sari noir, interdit, devant 50 000 personnes.",
+  "explicite": false,
+  "histoire": [
+   "Faiz Ahmed Faiz, poète ourdou communiste, écrit « Hum dekhenge » (« Nous verrons ») en 1979, pendant la dictature islamiste du général Zia ul-Haq.",
+   "En 1986, la chanteuse Iqbal Bano le chante à Lahore devant une foule immense, vêtue d'un sari noir, interdit par le régime. L'enregistrement circule clandestinement. Le poème revient en Inde dans les manifestations contre la loi sur la citoyenneté en 2019-2020."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hum_Dekhenge"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 78,
+  "id": "2wUO0qAbOldULbFt1hXXLL",
+  "titre": "আমার ভাইয়ের রক্তে রাঙানো",
+  "titre_translit": "Amar bhaier rokte rangano",
+  "titre_traduit": "Teint du sang de mon frère",
+  "artistes": "Abdul Gaffar Choudhury",
+  "auteurs": "Abdul Gaffar Choudhury (musique : Altaf Mahmud)",
+  "annee": "1952",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Pakistan oriental (Dacca)",
+  "pays": "Bangladesh",
+  "langue": "bengali",
+  "causes": [
+   "langues et peuples minorisés"
+  ],
+  "contexte": "Chant des étudiants tués le 21 février 1952 pour défendre le bengali face à l'ourdou. Le 21 février est devenu la Journée internationale de la langue maternelle.",
+  "explicite": false,
+  "histoire": [
+   "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca.",
+   "Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 79,
+  "id": "4uZrEi9OP8VW1LbBRl61fd",
+  "titre": "島嶼天光",
+  "titre_translit": "Tó-sū thinn-kng",
+  "titre_traduit": "L'aube sur l'île",
+  "artistes": "Fire EX.",
+  "auteurs": "Fire EX. (Sam Yang)",
+  "annee": "2014",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2014",
+  "version_tardive": false,
+  "lieu": "Taïwan",
+  "pays": "Taïwan",
+  "langue": "taïwanais (hokkien)",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Hymne du mouvement des Tournesols, quand des étudiants occupent le Parlement contre un accord commercial avec la Chine.",
+  "explicite": false,
+  "histoire": [
+   "En mars 2014, des étudiants occupent le Parlement de Taïwan pendant 24 jours contre un accord commercial avec la Chine adopté sans débat : c'est le mouvement des Tournesols.",
+   "Le groupe punk Fire EX. écrit « 島嶼天光 » (« Le jour se lève sur l'île ») pour les occupants. Chantée en taïwanais, elle devient l'hymne du mouvement."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Island%27s_Sunrise"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 80,
+  "id": "1f7YBz1mbr8EnFSiOoCEd2",
+  "titre": "Хочу перемен",
+  "titre_translit": "Khotchou peremen",
+  "titre_traduit": "Je veux du changement",
+  "artistes": "Kino",
+  "auteurs": "Viktor Tsoï",
+  "annee": "1986",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "URSS",
+  "pays": "Russie",
+  "langue": "russe",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Écrite par Viktor Tsoï à l'époque de la perestroïka, reprise dans les manifestations de Biélorussie (2020) et de Russie.",
+  "explicite": false,
+  "histoire": [
+   "Viktor Tsoï, chanteur du groupe Kino, écrit « Хочу перемен! » (« Je veux du changement ! ») vers 1986, pendant la perestroïka. Elle devient célèbre grâce au film « Assa » (1987).",
+   "Tsoï meurt en 1990. La chanson reste un cri de ralliement : elle est chantée dans les manifestations en Biélorussie en 2020, où des DJ sont arrêtés pour l'avoir diffusée, et en Russie."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khochu_peremen!"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 81,
+  "id": "51y6ZWWPy4vI9Ob6jIdLxQ",
+  "titre": "Mury",
+  "titre_translit": "",
+  "titre_traduit": "Les murs",
+  "artistes": "Jacek Kaczmarski",
+  "auteurs": "Jacek Kaczmarski (musique : Lluís Llach)",
+  "annee": "1978",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "République populaire de Pologne",
+  "pays": "Pologne",
+  "langue": "polonais",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Texte polonais sur la mélodie de L'estaca de Lluís Llach. Devient l'hymne officieux de Solidarność.",
+  "explicite": false,
+  "histoire": [
+   "En 1978, le Polonais Jacek Kaczmarski écrit un texte sur la mélodie de « L'estaca » de Lluís Llach : un chanteur appelle à abattre les murs, mais la foule fait de son chant un nouvel hymne obéissant.",
+   "Malgré ce sens amer, « Mury » devient en 1980 l'hymne officieux du syndicat Solidarność. Kaczmarski, en exil après l'état de guerre de 1981, la chante sur Radio Free Europe."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mury_(song)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 82,
+  "id": "68glVrjxlFKiFYuSh9LXrk",
+  "titre": "Modlitba pro Martu",
+  "titre_translit": "",
+  "titre_traduit": "Prière pour Marta",
+  "artistes": "Marta Kubišová",
+  "auteurs": "Petr Rada (musique : Jindřich Brabec)",
+  "annee": "1968",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Tchécoslovaquie",
+  "pays": "Tchéquie",
+  "langue": "tchèque",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Chantée après l'invasion soviétique de 1968, interdite, puis reprise par la foule pendant la révolution de Velours de 1989.",
+  "explicite": false,
+  "histoire": [
+   "Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : que le gouvernement de ton peuple te revienne.",
+   "La chanson est interdite et Kubišová, signataire de la Charte 77, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modlitba_pro_Martu"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 83,
+  "id": "4HQKeLiSi1NZ9xOyT5vAaW",
+  "titre": "Rauch-Haus-Song",
+  "titre_translit": "",
+  "titre_traduit": "La chanson de la Rauch-Haus",
+  "artistes": "Ton Steine Scherben",
+  "auteurs": "Rio Reiser",
+  "annee": "1972",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1972",
+  "version_tardive": false,
+  "lieu": "Berlin-Ouest",
+  "pays": "Allemagne",
+  "langue": "allemand",
+  "causes": [
+   "logement",
+   "anarchisme"
+  ],
+  "contexte": "Chant du squat Georg-von-Rauch-Haus, occupé après un concert du groupe. Symbole du mouvement des squats allemands.",
+  "explicite": false,
+  "histoire": [
+   "En décembre 1971, après un concert de Ton Steine Scherben à Berlin-Ouest, des jeunes occupent un ancien hôpital de Kreuzberg et le baptisent Georg-von-Rauch-Haus, du nom d'un militant tué par la police.",
+   "Rio Reiser écrit la chanson en 1972. Elle raconte l'occupation et le refus de l'expulsion, et devient l'hymne du mouvement des squats allemands. La maison est toujours un centre autogéré."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Rauch-Haus-Song"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 84,
+  "id": "6xpSAkcNCoXbnfb59m1jcb",
+  "titre": "Ой у лузі червона калина",
+  "titre_translit": "Oï ou louzi tchervona kalyna",
+  "titre_traduit": "Dans la prairie, la viorne rouge",
+  "artistes": "Andriy Khlyvnyuk",
+  "auteurs": "Stepan Tcharnetsky",
+  "annee": "1914",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2022",
+  "version_tardive": true,
+  "lieu": "Galicie (Autriche-Hongrie)",
+  "pays": "Ukraine",
+  "langue": "ukrainien",
+  "causes": [
+   "libération nationale"
+  ],
+  "contexte": "Chant des fusiliers de la Sitch (1914), interdit sous l'URSS. Repris a cappella par le chanteur de Boombox en uniforme en 2022.",
+  "explicite": false,
+  "histoire": [
+   "Chant des fusiliers de la Sitch, unité de volontaires ukrainiens de l'armée austro-hongroise, écrit en 1914 par Stepan Tcharnetsky. La viorne rouge (kalyna) symbolise l'Ukraine. Le chant est interdit sous l'URSS.",
+   "Fin février 2022, au début de l'invasion russe, Andriy Khlyvnyuk, chanteur du groupe Boombox engagé dans la défense territoriale, le chante a cappella en uniforme à Kyiv. La vidéo fait le tour du monde."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oi_u_luzi_chervona_kalyna"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 85,
+  "id": "3JvrelQ6lXF8Z3GnMRSiQF",
+  "titre": "Contessa",
+  "titre_translit": "",
+  "titre_traduit": "Comtesse",
+  "artistes": "Paolo Pietrangeli",
+  "auteurs": "Paolo Pietrangeli",
+  "annee": "1966",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Rome",
+  "pays": "Italie",
+  "langue": "italien",
+  "causes": [
+   "mouvement ouvrier"
+  ],
+  "contexte": "Devenue l'hymne du mouvement étudiant et ouvrier italien de 1968.",
+  "explicite": false,
+  "histoire": [
+   "Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966 après avoir entendu des bourgeois se plaindre d'une grève ouvrière.",
+   "Le refrain appelle les ouvriers à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années suivantes."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 86,
+  "id": "3lMdlg0BOahD6CEL1NIt1u",
+  "titre": "E depois do adeus",
+  "titre_translit": "",
+  "titre_traduit": "Et après l'adieu",
+  "artistes": "Paulo de Carvalho",
+  "auteurs": "José Niza (musique : José Calvário)",
+  "annee": "1974",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1974",
+  "version_tardive": false,
+  "lieu": "Portugal",
+  "pays": "Portugal",
+  "langue": "portugais",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Diffusée à la radio le 24 avril 1974 à 22 h 55 : premier signal du coup d'État des Capitaines. Grândola en est le second.",
+  "explicite": false,
+  "histoire": [
+   "Chanson d'amour représentant le Portugal à l'Eurovision 1974. Rien de politique dans le texte.",
+   "Le 24 avril 1974 à 22 h 55, sa diffusion sur une radio de Lisbonne sert de premier signal aux militaires du Mouvement des forces armées pour lancer le coup d'État. Peu après minuit, « Grândola, Vila Morena » confirme le déclenchement de la révolution des Œillets."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/E_Depois_do_Adeus"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 87,
+  "id": "0vJWiAk6lOEsYEwF4pyZLf",
+  "titre": "¡Me gritaron negra!",
+  "titre_translit": "",
+  "titre_traduit": "Ils m'ont crié « négresse ! »",
+  "artistes": "Victoria Santa Cruz",
+  "auteurs": "Victoria Santa Cruz",
+  "annee": "1978",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Pérou",
+  "pays": "Pérou",
+  "langue": "espagnol",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Poème scandé d'une femme afro-péruvienne qui passe de la honte à la fierté.",
+  "explicite": false,
+  "histoire": [
+   "Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à sept ans, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.",
+   "Ce poème scandé, accompagné de percussions et d'un chœur, est devenu un texte de référence contre le racisme en Amérique latine."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 88,
+  "id": "53WTHioMa93rWTmLKdtuyV",
+  "titre": "Techos de cartón",
+  "titre_translit": "",
+  "titre_traduit": "Toits de carton",
+  "artistes": "Alí Primera",
+  "auteurs": "Alí Primera",
+  "annee": "1974",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Venezuela",
+  "pays": "Venezuela",
+  "langue": "espagnol",
+  "causes": [
+   "pauvreté",
+   "logement"
+  ],
+  "contexte": "Les bidonvilles de Caracas vus par le « chanteur du peuple » vénézuélien.",
+  "explicite": false,
+  "histoire": [
+   "Alí Primera, surnommé le « chanteur du peuple », décrit les ranchos, les bidonvilles de carton accrochés aux collines de Caracas, alors que le pétrole enrichit le Venezuela.",
+   "Militant communiste, souvent censuré, il meurt en 1985 dans un accident de voiture que certains de ses proches jugent suspect."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 89,
+  "id": "23ibUqoOsNdiOymw2fqGeH",
+  "titre": "Sólo le pido a Dios",
+  "titre_translit": "",
+  "titre_traduit": "Je demande seulement à Dieu",
+  "artistes": "León Gieco",
+  "auteurs": "León Gieco",
+  "annee": "1978",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1978",
+  "version_tardive": false,
+  "lieu": "Argentine",
+  "pays": "Argentine",
+  "langue": "espagnol",
+  "causes": [
+   "antimilitarisme",
+   "dictature et répression"
+  ],
+  "contexte": "Écrite sous la dictature, au moment où l'Argentine et le Chili frôlent la guerre. Devenue un hymne pacifiste latino-américain.",
+  "explicite": false,
+  "histoire": [
+   "León Gieco écrit la chanson en 1978, sous la dictature militaire argentine, au moment où l'Argentine et le Chili sont au bord de la guerre pour le canal de Beagle.",
+   "Il demande de ne pas rester indifférent à la guerre et à l'injustice. Menacé, Gieco s'exile un temps aux États-Unis. La chanson est reprise par Mercedes Sosa et devient un hymne pacifiste latino-américain."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://es.wikipedia.org/wiki/S%C3%B3lo_le_pido_a_Dios"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 90,
+  "id": "2jyi1Y6NDZWLNnkQkzrggE",
+  "titre": "Cálice",
+  "titre_translit": "",
+  "titre_traduit": "Calice (« Tais-toi »)",
+  "artistes": "Chico Buarque, Milton Nascimento",
+  "auteurs": "Chico Buarque, Gilberto Gil",
+  "annee": "1973",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1978",
+  "version_tardive": false,
+  "lieu": "Brésil",
+  "pays": "Brésil",
+  "langue": "portugais",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "« Cálice » s'entend aussi « Cale-se » (Tais-toi). Censurée en 1973, elle ne sort qu'en 1978.",
+  "explicite": false,
+  "histoire": [
+   "Chico Buarque et Gilberto Gil écrivent « Cálice » en 1973 pour un festival, sous la dictature militaire brésilienne. « Pai, afasta de mim esse cálice » (« Père, éloigne de moi ce calice ») s'entend aussi « cale-se » : « tais-toi ».",
+   "La censure coupe les micros quand ils tentent de la chanter. Elle ne sort qu'en 1978, enregistrée par Chico Buarque et Milton Nascimento."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/C%C3%A1lice_(can%C3%A7%C3%A3o)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 91,
+  "id": "3Xx06WzioypZaMOzxQ3xyc",
+  "titre": "Pra não dizer que não falei das flores",
+  "titre_translit": "",
+  "titre_traduit": "Pour ne pas dire que je n'ai pas parlé des fleurs",
+  "artistes": "Geraldo Vandré",
+  "auteurs": "Geraldo Vandré",
+  "annee": "1968",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1968",
+  "version_tardive": false,
+  "lieu": "Brésil",
+  "pays": "Brésil",
+  "langue": "portugais",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Chantée au festival de 1968, interdite par la dictature militaire. Son auteur doit s'exiler.",
+  "explicite": false,
+  "histoire": [
+   "Geraldo Vandré la présente au festival de la chanson de 1968, quelques mois avant l'Acte institutionnel n° 5 qui durcit la dictature. Le refrain appelle à ne pas attendre que les choses arrivent.",
+   "Le public la préfère à la gagnante. La chanson est interdite et Vandré doit s'exiler. Elle reste un hymne de la résistance à la dictature brésilienne."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Pra_N%C3%A3o_Dizer_que_N%C3%A3o_Falei_das_Flores"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 92,
+  "id": "7osKUmwWUDQT2esVjNyBTO",
+  "titre": "Gula Gula",
+  "titre_translit": "",
+  "titre_traduit": "Écoute",
+  "artistes": "Mari Boine",
+  "auteurs": "Mari Boine",
+  "annee": "1989",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1989",
+  "version_tardive": false,
+  "lieu": "Sápmi (Laponie)",
+  "pays": "Norvège",
+  "langue": "same du Nord",
+  "causes": [
+   "peuples autochtones",
+   "langues et peuples minorisés"
+  ],
+  "contexte": "« Écoute la voix des ancêtres » : affirmation de l'identité same, longtemps réprimée par la norvégianisation.",
+  "explicite": false,
+  "histoire": [
+   "Mari Boine, chanteuse same du nord de la Norvège, a grandi à une époque où l'école imposait le norvégien et apprenait aux enfants sames à avoir honte de leur langue et de leurs traditions.",
+   "Avec « Gula Gula » (1989), elle appelle à écouter la voix des ancêtres et à respecter la terre. La chanson accompagne le renouveau culturel et politique same, après la lutte contre le barrage de l'Alta (1979-1981)."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 93,
+  "id": "1S29RfjpARVjPc3qafRZSL",
+  "titre": "Đelem, đelem",
+  "titre_translit": "",
+  "titre_traduit": "J'ai marché, j'ai marché",
+  "artistes": "Jarko Jovanović",
+  "auteurs": "Jarko Jovanović",
+  "annee": "1969",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Roms d'Europe (Yougoslavie)",
+  "pays": "Serbie",
+  "langue": "romani",
+  "causes": [
+   "langues et peuples minorisés",
+   "antiracisme"
+  ],
+  "contexte": "Texte de Jarko Jovanović qui évoque l’extermination des Roms par les nazis. Adoptée comme hymne rom au premier Congrès mondial rom de Londres en 1971.",
+  "explicite": false,
+  "histoire": [
+   "Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1969 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).",
+   "En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gelem,_Gelem"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 94,
+  "id": "77mF010KCnHfBoIOYDcUwS",
+  "titre": "Go Down Moses",
+  "titre_translit": "",
+  "titre_traduit": "Descends, Moïse",
+  "artistes": "Paul Robeson",
+  "auteurs": "spiritual anonyme",
+  "annee": "1861",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": true,
+  "lieu": "Sud des États-Unis (Virginie)",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Spiritual des esclaves noirs : Moïse doit dire à Pharaon « Let my people go ». Harriet Tubman s'en servait comme signal pour les évasions.",
+  "explicite": false,
+  "histoire": [
+   "Chant des esclaves noirs du Sud des États-Unis, transmis oralement. Il est noté pour la première fois en 1861 par un pasteur auprès d'esclaves réfugiés dans le camp de l'Union de Fort Monroe (Virginie), puis publié.",
+   "Sous l'histoire biblique de Moïse libérant les Hébreux d'Égypte, les esclaves chantent leur propre libération. Harriet Tubman, qui a fait évader des dizaines d'esclaves, l'aurait utilisé comme signal. Paul Robeson, chanteur et militant des droits civiques, en fait l'une de ses chansons emblématiques."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Go_Down_Moses"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 95,
+  "id": "52PY6oFEWD1ayhU3GZXSVv",
+  "titre": "Le Chant des ouvriers",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Marc Ogeret",
+  "auteurs": "Pierre Dupont",
+  "annee": "1846",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": true,
+  "lieu": "France",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "mouvement ouvrier"
+  ],
+  "contexte": "Pierre Dupont décrit la misère des ouvriers deux ans avant la révolution de 1848. Le chant est repris sur les barricades.",
+  "explicite": false,
+  "histoire": [
+   "Pierre Dupont, chansonnier lyonnais fils d'artisan, écrit « Le Chant des ouvriers » en 1846 : « Nous dont la lampe le matin au clairon du coq se rallume… ». Baudelaire salue la chanson.",
+   "Elle se répand dans les ateliers et accompagne la révolution de février 1848 et les journées de juin, quand les ouvriers parisiens se soulèvent après la fermeture des Ateliers nationaux. Dupont est condamné à la déportation après le coup d'État de 1851, puis gracié."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Chant_des_ouvriers"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 96,
+  "id": "4pwt5yTg2kIiAzmMvKzEmL",
+  "titre": "La Adelita",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Cuco Sánchez, Antonio Bribiesca",
+  "auteurs": "anonyme (corrido)",
+  "annee": "1913",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": true,
+  "lieu": "Mexique",
+  "pays": "Mexique",
+  "langue": "espagnol",
+  "causes": [
+   "révolution",
+   "féminisme"
+  ],
+  "contexte": "Corrido de la révolution mexicaine. « Adelita » devient le nom des soldaderas, les femmes qui combattaient et suivaient les troupes.",
+  "explicite": false,
+  "histoire": [
+   "Corrido anonyme né pendant la révolution mexicaine (1910-1920), qui renverse le dictateur Porfirio Díaz et porte la revendication de la terre de Zapata et Villa.",
+   "La chanson parle d'une jeune femme qui suit le régiment. Son nom, Adelita, devient celui de toutes les soldaderas, ces femmes qui ravitaillaient, soignaient et souvent combattaient dans les armées révolutionnaires."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Adelita"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 97,
+  "id": "4195rtDurqMQNTumiEuQLK",
+  "titre": "Смело, товарищи, в ногу",
+  "titre_translit": "Smelo, tovarichtchi, v nogou",
+  "titre_traduit": "Courage, camarades, au pas",
+  "artistes": "Chœur d'État de la chanson russe, Alexandre Svechnikov",
+  "auteurs": "Leonid Radine",
+  "annee": "1897",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": true,
+  "lieu": "Empire russe (Moscou)",
+  "pays": "Russie",
+  "langue": "russe",
+  "causes": [
+   "révolution",
+   "mouvement ouvrier"
+  ],
+  "contexte": "Écrite en 1897 dans la prison de la Taganka par le militant Leonid Radine. Chant des révolutions de 1905 et 1917.",
+  "explicite": false,
+  "histoire": [
+   "Le chimiste et militant marxiste Leonid Radine écrit ce chant en 1897, enfermé à la prison de la Taganka à Moscou pour propagande révolutionnaire.",
+   "Il devient l'un des chants les plus repris de la révolution de 1905, puis de celle de 1917. Après la prise du pouvoir par les bolcheviks, il reste un classique officiel du répertoire soviétique."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Смело,_товарищи,_в_ногу"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 98,
+  "id": "277rtLKNLyqm5cx1tvlMBU",
+  "titre": "قسما",
+  "titre_translit": "Qassaman",
+  "titre_traduit": "Nous jurons",
+  "artistes": "Algeria Allstars",
+  "auteurs": "Moufdi Zakaria (musique : Mohamed Fawzi)",
+  "annee": "1955",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Algérie française (Alger)",
+  "pays": "Algérie",
+  "langue": "arabe",
+  "causes": [
+   "anticolonialisme",
+   "libération nationale"
+  ],
+  "contexte": "Écrit en 1955 par Moufdi Zakaria dans sa cellule de la prison de Barberousse, pendant la guerre d'indépendance. Devenu l'hymne national.",
+  "explicite": false,
+  "histoire": [
+   "Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » en 1955 dans la prison de Barberousse à Alger, où les Français l'ont enfermé au début de la guerre d'indépendance. Le texte sort clandestinement de la prison.",
+   "Mis en musique par l'Égyptien Mohamed Fawzi, il devient le chant du FLN puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Kassaman"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 99,
+  "id": "3aGU0SQ05rKVm0hX52yYub",
+  "titre": "À bas l'État policier",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Dominique Grange, Accordzéâm",
+  "auteurs": "Dominique Grange",
+  "annee": "1968",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Paris",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "révolution",
+   "dictature et répression"
+  ],
+  "contexte": "Écrite par Dominique Grange pendant Mai 68 contre la répression policière des grèves et des manifestations étudiantes.",
+  "explicite": false,
+  "histoire": [
+   "En mai-juin 1968, la chanteuse Dominique Grange rejoint le mouvement et chante dans les usines occupées. Elle écrit « À bas l'État policier » en réaction aux charges de CRS et aux interdictions de manifester.",
+   "Après Mai 68, elle s'engage dans la Gauche prolétarienne et continue d'écrire des chansons militantes. Cette version est un réenregistrement récent."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 100,
+  "id": "4CuIXsZWfy6ozGNOkLSFjf",
+  "titre": "Gia tài của mẹ",
+  "titre_translit": "",
+  "titre_traduit": "L'héritage de la mère",
+  "artistes": "Khánh Ly",
+  "auteurs": "Trịnh Công Sơn",
+  "annee": "1965",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Vietnam du Sud",
+  "pays": "Vietnam",
+  "langue": "vietnamien",
+  "causes": [
+   "antimilitarisme"
+  ],
+  "contexte": "Trịnh Công Sơn chante la guerre fratricide entre Vietnamiens : l'héritage d'une mère, ce sont des tombes et un pays divisé.",
+  "explicite": false,
+  "histoire": [
+   "Trịnh Công Sơn, surnommé le « Bob Dylan vietnamien », écrit pendant la guerre du Vietnam des chansons pacifistes rassemblées dans les « Chants de la peau jaune ». « Gia tài của mẹ » parle de mille ans de domination étrangère, de vingt ans de guerre civile et des enfants qui s'entretuent.",
+   "Ses chansons, chantées par Khánh Ly, circulent sur cassette des deux côtés de la ligne de front. Le régime de Saigon interdit plusieurs d'entre elles."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 101,
+  "id": "0CkyQsfOn19oBcLO83NFHR",
+  "titre": "שיר לשלום",
+  "titre_translit": "Shir LaShalom",
+  "titre_traduit": "Chant pour la paix",
+  "artistes": "Miri Aloni, Lehakat HaNahal",
+  "auteurs": "Yaakov Rotblit (musique : Yair Rosenblum)",
+  "annee": "1969",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Israël",
+  "pays": "Israël",
+  "langue": "hébreu",
+  "causes": [
+   "antimilitarisme"
+  ],
+  "contexte": "Chant pacifiste de 1969. Le 4 novembre 1995, Yitzhak Rabin le chante à un rassemblement pour la paix, puis il est assassiné : la feuille des paroles est retrouvée dans sa poche.",
+  "explicite": false,
+  "histoire": [
+   "Écrit en 1969 par Yaakov Rotblit, après la guerre des Six Jours, et chanté par la troupe militaire Lehakat HaNahal avec Miri Aloni en soliste. L'armée interdit d'abord aux troupes de le chanter, car il dit que les morts ne reviendront pas.",
+   "Le 4 novembre 1995, à la fin d'un grand rassemblement pour la paix à Tel-Aviv, le Premier ministre Yitzhak Rabin le chante avec la foule. Quelques minutes plus tard, il est assassiné par un extrémiste israélien opposé aux accords d'Oslo. La feuille tachée de sang est retrouvée dans sa poche."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shir_LaShalom"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 102,
+  "id": "0nITh1pXAthtYxfl4nwiLK",
+  "titre": "Kalfou Danjere",
+  "titre_translit": "",
+  "titre_traduit": "Carrefour dangereux",
+  "artistes": "Boukman Eksperyans",
+  "auteurs": "Boukman Eksperyans",
+  "annee": "1992",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1992",
+  "version_tardive": false,
+  "lieu": "Haïti",
+  "pays": "Haïti",
+  "langue": "créole haïtien",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Après le coup d'État de 1991 contre Aristide, ce chant vodou-rock avertit les menteurs et les assassins. La junte l'interdit à la radio.",
+  "explicite": false,
+  "histoire": [
+   "Boukman Eksperyans, groupe de « mizik rasin » qui mêle rythmes vodou et rock, porte le nom d'un prêtre vodou de la révolte des esclaves de 1791.",
+   "Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio, et le groupe est menacé."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 103,
+  "id": "0uV5k4guT9K6hBRR73Md7P",
+  "titre": "Bury My Heart at Wounded Knee",
+  "titre_translit": "",
+  "titre_traduit": "Enterrez mon cœur à Wounded Knee",
+  "artistes": "Buffy Sainte-Marie",
+  "auteurs": "Buffy Sainte-Marie",
+  "annee": "1992",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1992",
+  "version_tardive": false,
+  "lieu": "Pine Ridge (Dakota du Sud)",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "peuples autochtones"
+  ],
+  "contexte": "Buffy Sainte-Marie, Crie, dénonce l'accaparement des terres amérindiennes, les mines d'uranium et la répression des militants autochtones.",
+  "explicite": false,
+  "histoire": [
+   "Buffy Sainte-Marie, chanteuse crie née au Canada, chante depuis les années 1960 contre la guerre et pour les droits des peuples autochtones. Ses disques ont été retirés des radios américaines dans les années 1970.",
+   "Cette chanson de 1992 évoque Wounded Knee, lieu du massacre de 1890 et de l'occupation par l'American Indian Movement en 1973. Elle dénonce l'exploitation de l'uranium sur les réserves et cite les militants Leonard Peltier et Anna Mae Aquash."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 104,
+  "id": "18wklfmBgSFXM3gq3cazOn",
+  "titre": "Darah Juang",
+  "titre_translit": "",
+  "titre_traduit": "Sang de la lutte",
+  "artistes": "Bram Tobing",
+  "auteurs": "John Tobing",
+  "annee": "1991",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "Indonésie (Yogyakarta)",
+  "pays": "Indonésie",
+  "langue": "indonésien",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Chant des étudiants de Yogyakarta contre la dictature de Suharto. Il est repris en 1998 dans les manifestations qui font tomber le régime.",
+  "explicite": false,
+  "histoire": [
+   "Écrit en 1991 par John Tobing, étudiant à l'université Gadjah Mada de Yogyakarta, pour le mouvement étudiant opposé à l'Ordre nouveau du général Suharto, au pouvoir depuis 1966.",
+   "Le chant parle de la terre riche et du peuple pauvre. Il est chanté dans les manifestations de 1998 qui obtiennent la démission de Suharto et ouvrent la période de la Reformasi."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 105,
+  "id": "4dovvvSA1ImJfHvbxb1wgE",
+  "titre": "Clandestino",
+  "titre_translit": "",
+  "titre_traduit": "Clandestin",
+  "artistes": "Manu Chao",
+  "auteurs": "Manu Chao",
+  "annee": "1998",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1998",
+  "version_tardive": false,
+  "lieu": "Europe",
+  "pays": "Espagne, France",
+  "langue": "espagnol",
+  "causes": [
+   "migrations",
+   "antiracisme"
+  ],
+  "contexte": "Premier album solo de Manu Chao : la vie des sans-papiers, « clandestins » dans l'Europe de Schengen.",
+  "explicite": false,
+  "histoire": [
+   "Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « Ma vie va derrière moi, à Paris un clandestin, illégal ».",
+   "Elle sort au moment de l'occupation de l'église Saint-Bernard (1996) et des mouvements de sans-papiers en France, et devient un hymne altermondialiste."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 106,
+  "id": "4LATmdLm6VtLmhIMfsdeRT",
+  "titre": "Douce France",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Carte de Séjour",
+  "auteurs": "Charles Trenet",
+  "annee": "1943",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1986",
+  "version_tardive": true,
+  "lieu": "Lyon",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "antiracisme",
+   "migrations"
+  ],
+  "contexte": "Reprise ironique de Trenet par Rachid Taha et Carte de Séjour, enfants d'immigrés algériens. En 1986, le disque est distribué aux députés pendant le débat sur le code de la nationalité.",
+  "explicite": false,
+  "histoire": [
+   "Charles Trenet écrit « Douce France » en 1943. En 1986, Carte de Séjour, groupe lyonnais de Rachid Taha, la reprend avec des sonorités arabes : chantée par des enfants d'immigrés algériens, la chanson devient ironique.",
+   "Le single sort trois ans après la Marche pour l'égalité et contre le racisme de 1983, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française. Le disque est distribué aux députés de l'Assemblée nationale. La radio en diffuse peu."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Douce_France_(chanson)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 107,
+  "id": "6WgBIPHwkQhCqMNnR5hQCN",
+  "titre": "Streets of Philadelphia",
+  "titre_translit": "",
+  "titre_traduit": "Les rues de Philadelphie",
+  "artistes": "Bruce Springsteen",
+  "auteurs": "Bruce Springsteen",
+  "annee": "1993",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1993",
+  "version_tardive": false,
+  "lieu": "Philadelphie",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "LGBT"
+  ],
+  "contexte": "Écrite pour le film « Philadelphia », premier grand film hollywoodien sur le sida : un avocat homosexuel est licencié parce qu'il est malade.",
+  "explicite": false,
+  "histoire": [
+   "Bruce Springsteen écrit la chanson pour « Philadelphia » de Jonathan Demme (1993), où un avocat gay est licencié parce qu'il a le sida et attaque son cabinet en justice.",
+   "À une époque où le sida tue des dizaines de milliers d'Américains et où les malades sont rejetés, la chanson donne une voix à un homme qui dépérit seul. Elle remporte l'Oscar de la meilleure chanson."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 108,
+  "id": "01uqI4H13Gsd8Lyl1EYd8H",
+  "titre": "Same Love",
+  "titre_translit": "",
+  "titre_traduit": "Le même amour",
+  "artistes": "Macklemore & Ryan Lewis, Mary Lambert",
+  "auteurs": "Macklemore, Ryan Lewis, Mary Lambert",
+  "annee": "2012",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2012",
+  "version_tardive": false,
+  "lieu": "État de Washington",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "LGBT"
+  ],
+  "contexte": "Sortie pendant la campagne du référendum de 2012 qui légalise le mariage homosexuel dans l'État de Washington.",
+  "explicite": false,
+  "histoire": [
+   "Le rappeur de Seattle Macklemore publie « Same Love » en 2012 pour soutenir le référendum 74, qui doit confirmer le mariage entre personnes de même sexe dans l'État de Washington. Mary Lambert, chanteuse lesbienne, écrit et chante le refrain.",
+   "Le référendum est approuvé en novembre 2012. La chanson est l'une des premières à défendre le mariage pour tous dans le rap américain grand public."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Same_Love"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 109,
+  "id": "0aEIxHe0MJRIMmdYs1t9D6",
+  "titre": "Tencere Tava Havası",
+  "titre_translit": "",
+  "titre_traduit": "L'air des casseroles",
+  "artistes": "Kardeş Türküler",
+  "auteurs": "Kardeş Türküler",
+  "annee": "2013",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2013",
+  "version_tardive": false,
+  "lieu": "Istanbul",
+  "pays": "Turquie",
+  "langue": "turc",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Chanson du mouvement de Gezi (2013), quand les habitants tapent sur des casseroles tous les soirs contre le gouvernement Erdoğan.",
+  "explicite": false,
+  "histoire": [
+   "En juin 2013, l'expulsion violente de militants qui défendaient le parc Gezi à Istanbul déclenche un mouvement national contre le gouvernement d'Erdoğan. Chaque soir à 21 heures, les habitants tapent sur des casseroles à leurs fenêtres.",
+   "Le groupe Kardeş Türküler, qui chante en turc, kurde, arménien et laze, compose « Tencere Tava Havası » sur ce rythme. La chanson accompagne les manifestations, réprimées par la police."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [],
+  "qr_version": 6
+ },
+ {
+  "num": 110,
+  "id": "3KkrS7aK3FC5XF478utUeZ",
+  "titre": "Un violador en tu camino",
+  "titre_translit": "",
+  "titre_traduit": "Un violeur sur ton chemin",
+  "artistes": "LASTESIS",
+  "auteurs": "LasTesis (Dafne Valdés, Paula Cometa, Sibila Sotomayor, Lea Cáceres)",
+  "annee": "2019",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2019",
+  "version_tardive": false,
+  "lieu": "Valparaíso",
+  "pays": "Chili",
+  "langue": "espagnol",
+  "causes": [
+   "féminisme"
+  ],
+  "contexte": "Performance du collectif LasTesis pendant la révolte chilienne de 2019 : « le violeur, c'est toi ». Reprise par des femmes du monde entier.",
+  "explicite": false,
+  "histoire": [
+   "Le collectif féministe LasTesis, de Valparaíso, crée cette performance chantée en novembre 2019, pendant le soulèvement social chilien, marqué par des violences sexuelles des forces de l'ordre.",
+   "Les yeux bandés, les femmes chantent que la faute n'est pas celle de la victime : « el violador eres tú ». En quelques semaines, la performance est reprise dans des dizaines de pays, de Mexico à Paris, Istanbul ou New Delhi."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Un_violador_en_tu_camino"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 111,
+  "id": "3iVcZ5G6tvkXZkZKlMpIUs",
+  "titre": "Alright",
+  "titre_translit": "",
+  "titre_traduit": "Ça ira",
+  "artistes": "Kendrick Lamar",
+  "auteurs": "Kendrick Lamar",
+  "annee": "2015",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2015",
+  "version_tardive": false,
+  "lieu": "États-Unis",
+  "pays": "États-Unis",
+  "langue": "anglais",
+  "causes": [
+   "antiracisme"
+  ],
+  "contexte": "Le refrain « We gon' be alright » est scandé dans les manifestations de Black Lives Matter contre les violences policières.",
+  "explicite": true,
+  "histoire": [
+   "Kendrick Lamar publie « Alright » en 2015, un an après la mort de Michael Brown à Ferguson et d'Eric Garner à New York, tués par la police. Le mouvement Black Lives Matter se répand dans tout le pays.",
+   "En juillet 2015, des manifestants scandent le refrain à Cleveland après une interpellation violente. La chanson devient l'hymne du mouvement, puis revient dans les manifestations après la mort de George Floyd en 2020."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alright_(Kendrick_Lamar_song)"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 112,
+  "id": "1CtAzw53AIXKjAemxy4b1j",
+  "titre": "Beds Are Burning",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Midnight Oil",
+  "auteurs": "Midnight Oil",
+  "annee": "1987",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "1987",
+  "version_tardive": false,
+  "lieu": "Australie centrale",
+  "pays": "Australie",
+  "langue": "anglais",
+  "causes": [
+   "peuples autochtones",
+   "écologie"
+  ],
+  "contexte": "« Il est temps de payer le loyer, de rendre la terre » : Midnight Oil exige la restitution des terres aux Aborigènes, après une tournée dans les communautés du désert.",
+  "explicite": false,
+  "histoire": [
+   "En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le groupe Warumpi Band. Le chanteur Peter Garrett, militant écologiste, écrit ensuite « Beds Are Burning » sur le retour du peuple Pintupi sur ses terres.",
+   "La chanson exige la restitution des terres. Aux Jeux olympiques de Sydney en 2000, le groupe la joue en tenues noires marquées « SORRY », car le gouvernement refuse de présenter des excuses aux générations volées."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beds_Are_Burning"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 113,
+  "id": "7y6JN3h9lQNaODRPzxtAKu",
+  "titre": "J'ai deux passions (la fanfare, la révolution)",
+  "titre_translit": "",
+  "titre_traduit": "",
+  "artistes": "Révolutiooon",
+  "auteurs": "parodie de « J'ai deux amours » (Géo Koger, Henri Varna ; musique Vincent Scotto)",
+  "annee": "2026",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": false,
+  "annee_version": "2026",
+  "version_tardive": false,
+  "lieu": "France",
+  "pays": "France",
+  "langue": "français",
+  "causes": [
+   "révolution"
+  ],
+  "contexte": "Parodie de « J'ai deux amours » de Joséphine Baker, devenue en 2026 un chant de cortège des fanfares et orchestres dans les manifestations en France.",
+  "explicite": false,
+  "histoire": [
+   "Parodie de « J'ai deux amours », chanson de 1930 rendue célèbre par Joséphine Baker : « J'ai deux amours, mon pays et Paris » devient « J'ai deux passions, la fanfare, la révolution ».",
+   "En 2026, le chant se répand dans les manifestations en France, porté par des fanfares, des orchestres de jeunes musiciens et des chorales qui défilent dans les cortèges de plusieurs dizaines de villes."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://diplomatique.org.br/?p=333914"
+  ],
+  "qr_version": 6
+ },
+ {
+  "num": 114,
+  "id": "2QeXE7VANITGADMRrmnEjc",
+  "titre": "Ermutigung",
+  "titre_translit": "",
+  "titre_traduit": "Encouragement",
+  "artistes": "Wolf Biermann",
+  "auteurs": "Wolf Biermann",
+  "annee": "1966",
+  "annee_source": "composition",
+  "annee_album": "",
+  "annee_incertaine": true,
+  "annee_version": "",
+  "version_tardive": false,
+  "lieu": "RDA (Berlin-Est)",
+  "pays": "Allemagne",
+  "langue": "allemand",
+  "causes": [
+   "dictature et répression"
+  ],
+  "contexte": "Interdit de scène en RDA, Wolf Biermann écrit cet encouragement aux dissidents. En 1976, pendant une tournée à l'Ouest, il est déchu de sa nationalité.",
+  "explicite": false,
+  "histoire": [
+   "Wolf Biermann, communiste passé à l'Ouest enfant pour vivre en RDA, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.",
+   "En novembre 1976, autorisé exceptionnellement à chanter à Cologne, il est déchu de sa nationalité est-allemande et ne peut plus rentrer. Une centaine d'artistes de RDA protestent, et beaucoup sont ensuite poussés à l'exil. Cette expulsion marque une rupture entre le régime et une partie des intellectuels."
+  ],
+  "histoire_statut": "brouillon",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Wolf_Biermann",
+   "https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns"
+  ],
   "qr_version": 6
  }
 ]
