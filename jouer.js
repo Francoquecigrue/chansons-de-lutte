@@ -9,15 +9,31 @@ const REDIRECT_URI = location.origin + location.pathname;
 const API = "https://api.spotify.com/v1";
 const CLE = { client: "cdl.client_id", jeton: "cdl.jeton", verif: "cdl.pkce", carte: "cdl.carte_en_attente" };
 
-const etat = { cartes: [], idCourant: null, player: null, deviceSdk: null, flux: null, joue: false };
+const etat = { cartes: [], idCourant: null, player: null, deviceSdk: null, flux: null, joue: false, connecte: false };
 
 // ---------- Journal ----------
+// Le journal détaillé n'est affiché qu'avec ?debug (mémorisé ; ?debug=0 le masque).
+// Les erreurs apparaissent toujours dans un message visible en haut de la page.
+(() => {
+  const p = new URLSearchParams(location.search);
+  if (p.has("debug")) {
+    if (p.get("debug") === "0") localStorage.removeItem("cdl.debug"); else localStorage.setItem("cdl.debug", "1");
+  }
+  $("#bloc-journal").hidden = localStorage.getItem("cdl.debug") !== "1";
+})();
+
 function log(msg, niveau = "info") {
   const t = new Date().toLocaleTimeString("fr-FR");
   const j = $("#journal");
   j.textContent += `[${t}] ${niveau === "erreur" ? "ERREUR " : ""}${msg}\n`;
   j.scrollTop = j.scrollHeight;
   (niveau === "erreur" ? console.error : console.log)(msg);
+  if (niveau === "erreur") afficherMessage(msg);
+}
+
+function afficherMessage(texte) {
+  $("#message-texte").textContent = texte;
+  $("#message").hidden = !texte;
 }
 
 // ---------- PKCE ----------
@@ -182,6 +198,7 @@ async function lire() {
   }
   etat.joue = true;
   disques(true);
+  afficherMessage("");
   log("Lecture lancée.");
   setTimeout(masquerMediaSession, 1500);
 }
@@ -196,7 +213,11 @@ async function pause() {
 
 function disques(tourne) {
   document.querySelectorAll(".disque").forEach((d) => d.classList.toggle("tourne", tourne));
+  ["#lecture", "#solo-lecture"].forEach((s) => { $(s).textContent = tourne ? "Pause" : "Lire"; });
 }
+
+// Un seul bouton : lance la carte courante ou la met en pause.
+function lecturePause() { return etat.joue ? pause() : lire(); }
 
 // ---------- Choix de la carte ----------
 function extraireId(texte) {
@@ -207,27 +228,38 @@ function extraireId(texte) {
 
 function choisir(id, origine) {
   if (!id) { log(`Contenu non reconnu (${origine}) : un lien ou une URI de titre Spotify est attendu.`, "erreur"); return; }
+  if (etat.joue && id !== etat.idCourant) { etat.joue = false; disques(false); }
   etat.idCourant = id;
   const c = etat.cartes.find((x) => x.id === id);
-  $("#etat-carte").textContent = c ? `Carte n° ${c.num} prête.` : "Titre hors jeu prêt (absent de cartes.json).";
+  $("#etat-carte").textContent = c ? `Carte n° ${c.num}` : "Titre hors jeu";
   $("#revelation").classList.add("cache");
+  $("#revelation").replaceChildren();
   $("#tardive").hidden = !(c && c.version_tardive);
   history.replaceState(null, "", location.pathname + "#" + id);
   log(`Carte choisie (${origine})${c ? ` : n° ${c.num}` : ""}.`);
   majBoutons();
+  // Scan, hasard ou saisie : la lecture démarre tout de suite.
+  if (origine !== "lien") {
+    if (appareilCible()) lire();
+    else afficherMessage("Carte prête, mais aucun lecteur : ouvrez les Réglages pour vous connecter et choisir où jouer le son.");
+  }
 }
 
 // Fiche d'une carte révélée : année, titre, artiste, puis l'histoire de la chanson.
 function ficheCarte(c) {
-  const f = document.createDocumentFragment();
+  const f = document.createElement("div");
+  f.className = "fiche";
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
   ajout("div", (c.annee || "?") + (c.annee_incertaine ? " ?" : ""), "annee");
   if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
-  ajout("strong", c.titre, "titre-fiche");
+  ajout("div", c.titre, "titre");
   if (c.titre_translit || c.titre_traduit) ajout("div", [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · "), "traduction");
   f.append(blocPersonnes(c));
   f.append(blocBonus(c));
   if (c.contexte) ajout("p", c.contexte);
+  const causes = blocCauses(c);
+  ajout("span", `n° ${c.num}`, "num-carte", causes);
+  f.append(causes);
   if (c.histoire && c.histoire.length) {
     const d = document.createElement("details");
     d.className = "histoire"; d.open = true;
@@ -249,12 +281,12 @@ async function reveler() {
   } else {
     try {
       const t = await api("GET", "/tracks/" + etat.idCourant);
-      ajout("div", (t.album?.release_date || "?").slice(0, 4), "annee");
-      ajout("strong", t.name);
-      ajout("div", t.artists.map((a) => a.name).join(", "));
+      r.append(ficheCarte({ annee: (t.album?.release_date || "?").slice(0, 4), annee_source: "album", titre: t.name,
+        artistes: t.artists.map((a) => a.name).join(", "), num: "—" }));
     } catch (e) { ajout("div", "Titre absent du jeu et informations Spotify indisponibles."); log(e.message, "erreur"); }
   }
   r.classList.remove("cache");
+  r.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 async function scanner() {
@@ -292,20 +324,36 @@ function arreterScan() {
   etat.flux?.getTracks().forEach((t) => t.stop());
   etat.flux = null;
   $("#video").classList.add("cache");
-  $("#scanner").textContent = "Scanner un QR code";
+  $("#scanner").textContent = "Scanner une carte";
 }
 
 // ---------- Interface ----------
 function majBoutons() {
   const pret = !!appareilCible() && !!etat.idCourant;
   $("#lecture").disabled = !pret;
-  $("#pause").disabled = !pret;
   $("#reveler").disabled = !etat.idCourant;
+  majBarre();
   if (typeof soloMajBoutons === "function") soloMajBoutons();
+}
+
+// Barre d'état : connexion et appareil. Les réglages restent ouverts tant que le jeu n'est pas prêt.
+function majBarre() {
+  const appareil = appareilCible();
+  let texte;
+  if (!etat.connecte) texte = "Non connecté à Spotify.";
+  else if (!appareil) texte = mode() === "sdk" ? "Connecté. Préparation du lecteur…" : "Connecté. Choisissez un appareil Spotify.";
+  else texte = "Prêt. Son : " + (mode() === "sdk" ? "ce navigateur" : ($("#appareils").selectedOptions[0]?.textContent || "appareil Spotify"));
+  $("#resume").textContent = texte;
+  $("#barre").classList.toggle("pret", !!appareil && etat.connecte);
+  const pret = !!appareil && etat.connecte;
+  if (pret !== etat.pretAvant) { $("#reglages").open = !pret; etat.pretAvant = pret; }
 }
 
 async function majConnexion() {
   const t = await jeton();
+  etat.connecte = !!t;
+  $("#note-redirection").hidden = !!t;
+  majBarre();
   $("#connexion").classList.toggle("cache", !!t);
   $("#deconnexion").classList.toggle("cache", !t);
   $("#ligne-client").classList.toggle("cache", !!window.SPOTIFY_CLIENT_ID || !!t);
@@ -354,6 +402,7 @@ async function demarrer() {
     $("#partie-cartes").hidden = solo;
     $("#partie-solo").hidden = !solo;
     if (solo) arreterScan();
+    if (etat.joue) pause();
   }));
   $("#rafraichir-appareils").addEventListener("click", listerAppareils);
   $("#scanner").addEventListener("click", scanner);
@@ -363,8 +412,12 @@ async function demarrer() {
   });
   $("#valider").addEventListener("click", () => choisir(extraireId($("#saisie").value), "saisie"));
   $("#saisie").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#valider").click(); });
-  $("#lecture").addEventListener("click", lire);
-  $("#pause").addEventListener("click", pause);
+  $("#lecture").addEventListener("click", lecturePause);
+  $("#ouvrir-reglages").addEventListener("click", () => {
+    const r = $("#reglages"); r.open = !r.open;
+    if (r.open) r.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("#fermer-message").addEventListener("click", () => afficherMessage(""));
   $("#reveler").addEventListener("click", reveler);
   $("#copier-journal").addEventListener("click", () => navigator.clipboard.writeText($("#journal").textContent).then(() => log("Journal copié.")));
   window.addEventListener("hashchange", () => { const id = extraireId(location.hash); if (id && id !== etat.idCourant) choisir(id, "lien"); });
