@@ -39,7 +39,7 @@ Colonnes :
 - `auteurs` : auteurs du texte (et de la musique si utile). Affichés seulement pour les versions tardives (voir plus bas). Pré-remplis depuis les histoires pour une quarantaine de chansons, à vérifier.
 - `annee_composition` : année d'**écriture** de la chanson. C'est l'année imprimée en grand et celle qu'on classe. Règle : l'année du **texte** le plus souvent possible (poème d'Aragon 1955 pour L'Affiche rouge, pas la musique de Ferré 1959). Une année incertaine s'écrit quand même (année la plus probable) avec `annee_incertaine` = `oui` : le verso affiche « 1975 ? ». Tant qu'elle est vide, la carte affiche l'année de l'album avec « date d'album, à vérifier », et elle est **exclue du mode solo**.
 - `annee_enregistrement` : année d'enregistrement de *cette* version. Elle diffère souvent de `date_album`, qui peut être celle d'une compilation ou d'une réédition. Si elle diffère de l'année d'écriture (ou si la version est tardive), le verso donne les deux dates : « ✍ Écrite en X · auteurs » puis « 🎙 Interprétée en Y · interprètes » (« Interprétée plus tard » si Y est inconnue). C'est ce qui permet d'inclure des chansons antérieures à l'enregistrement (Ah ! ça ira, 1790).
-- `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Version tardive » apparaît au recto des cartes et pendant l'écoute.
+- `version_tardive` : `oui`, `non` ou vide. Vide, elle est calculée : `oui` si l'enregistrement est postérieur d'au moins 20 ans à l'écriture. `oui` force le sablier quand l'année d'enregistrement est inconnue mais certainement tardive (chants du XVIIIe ou du XIXe siècle). Le sablier « Interprétation tardive » apparaît au recto des cartes et pendant l'écoute.
 - Ces trois colonnes ont été **pré-remplies de mémoire** pour 58 et 56 chansons : à vérifier (voir `a_verifier`).
 - `lieu`, `pays`, `langue`, `cause` : **propositions à relire**, pas des données vérifiées. Il s'agit du lieu de la lutte évoquée, pas de celui de l'interprète. `lieu` = unité territoriale la plus pertinente quand elle diffère du pays (région, pays disparu, ex. « Catalogne », « Congo belge », « URSS ») ; `pays` = pays **actuel**, imprimé en dessous (vide seulement pour « International » ou « Amérique latine »). Plusieurs causes séparées par `|`. Champ vide = inconnu. Au verso, chaque cause est remplacée par un pictogramme : correspondance dans `outils/causes.json`, fichiers dans `vendor/icones/` (Lucide, licence ISC ; `anarchie.svg` dessiné pour le projet). Une nouvelle cause sans pictogramme n'affiche rien.
 - Style des cartes : direction « affiche » rouge et noir dans `outils/style-cartes.css` (ajouté après le CSS de base de `outils/cartes.py`). Polices Anton et Archivo Narrow (SIL OFL 1.1) dans `vendor/polices/`, intégrées au HTML. Les causes s'affichent avec leur pictogramme et leur nom.
@@ -95,7 +95,7 @@ Seules les chansons dont l'année d'écriture est connue sont jouées (58 pour l
 
 Les contenus sont rédigés en français d'abord. Pour préparer une autre langue :
 
-- les textes fixes des cartes (« Lieu », « Langue », « Version tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
+- les textes fixes des cartes (« Lieu », « Langue », « Interprétation tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
 - ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `titre_traduit_en` (traduction anglaise du titre), `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
 - `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf` sans toucher aux fichiers français.
 
@@ -116,7 +116,7 @@ Repris du modèle de production fourni :
 
 - planche SRA3 320 × 450 mm, 3 colonnes × 4 rangées = 12 cartes différentes par planche (un seul exemplaire de chaque) ;
 - carte de 94 × 94 mm fond perdu compris (2 mm), soit **90 × 90 mm après découpe** ;
-- zone utile 86 × 86 mm (2 mm de marge de sécurité à l'intérieur du trait de coupe) ;
+- zone utile 84 × 84 mm (3 mm de marge de sécurité à l'intérieur du trait de coupe : aucun texte ne doit en sortir) ;
 - coin haut gauche de chaque carte (fond perdu compris) : x = 13, 113, 213 mm ; y = 23, 128, 233, 338 mm ;
 - pages impaires = rectos (QR codes, sans numéro pour ne pas rendre les cartes identifiables), pages paires = versos ; pas de traits de coupe dessinés, comme dans le modèle.
 
