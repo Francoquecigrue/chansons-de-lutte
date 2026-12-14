@@ -39,3 +39,10 @@ body{font-family:'Archivo Narrow','Noto Sans',sans-serif}
 .verso .cause .picto{width:3.4mm;height:3.4mm}
 .verso .cause{background:#111;color:#fff;font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-size:2.5mm;letter-spacing:.2mm;text-transform:uppercase;padding:.4mm 1.3mm .4mm .9mm}
 .verso .cause .picto{color:#c8102e}
+
+/* étoile « première partie » : blanche dans le coin noir côté QR, à côté du numéro au verso */
+.recto .premiere{position:absolute;top:5mm;left:5mm;z-index:2;color:#fff;display:flex}
+.recto .premiere .etoile{width:8mm;height:8mm}
+.verso .num{display:inline-flex;align-items:center;gap:.8mm;white-space:nowrap}
+.verso .premiere{display:inline-flex;color:#c8102e}
+.verso .premiere .etoile{width:3.6mm;height:3.6mm}

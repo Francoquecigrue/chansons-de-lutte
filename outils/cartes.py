@@ -50,10 +50,12 @@ DOSSIER_SORTIE = RACINE / "sortie"
 TEXTES = {
     "fr": {"marque": "Chansons de lutte", "tardive": "Version tardive", "num": "n°",
            "album": "date d'album, à vérifier", "ecrite": "Écrite en {a}", "interpretee": "Interprétée en {v}",
-           "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue"},
+           "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue",
+           "premiere": "Première partie"},
     "en": {"marque": "Protest songs", "tardive": "Later version", "num": "No.",
            "album": "album date, to be checked", "ecrite": "Written in {a}", "interpretee": "Performed in {v}",
-           "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language"},
+           "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language",
+           "premiere": "First game"},
 }
 CHAMPS_TRADUITS = ("titre_carte", "titre_traduit", "lieu", "pays", "langue", "cause", "contexte")
 LANGUE = "fr"
@@ -83,6 +85,9 @@ ECART_TARDIF = 20  # ans entre écriture et enregistrement au-delà desquels on 
 SABLIER = ('<svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
            'stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9'
            'M17 3c0 5-5 6-5 9s5 4 5 9"/></svg>')
+# Étoile : carte de la sélection « première partie » (colonne premiere_partie), au recto et au verso.
+ETOILE = ('<svg class="etoile" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l3.1 6.9 7.4.7-5.6 5 1.6 7.4'
+          'L12 17.7l-6.5 3.8 1.6-7.4-5.6-5 7.4-.7z"/></svg>')
 # Chrome arrondit la mise en page au pixel CSS (0,26 mm) : on rend les cartes
 # à l'échelle RENDU puis l'imposition les ramène exactement à 94 mm.
 RENDU = 4
@@ -157,6 +162,7 @@ def lire_chansons():
             "annee_album": r["annee_album"],
             "annee_version": enreg,
             "version_tardive": tardive,
+            "premiere_partie": r.get("premiere_partie", "").strip().lower() == "oui",
             "lieu": r.get("lieu", "").strip(),
             "pays": r["pays"],
             "drapeau_lieu": DRAPEAUX.get(fr.get("lieu", "").strip(), ""),
@@ -231,9 +237,15 @@ def svg_inline(svg):
     return svg.replace("<svg", '<svg class="qr"', 1)
 
 
+def etoile(c):
+    if not c["premiere_partie"]:
+        return ""
+    return f'<div class="premiere" title="{T["premiere"]}">{ETOILE}</div>'
+
+
 def recto(c, svg):
     return f"""<div class="carte recto">
-  <div class="marque">{T['marque']}</div>
+  {etoile(c)}<div class="marque">{T['marque']}</div>
   {svg_inline(svg)}
   <div class="bas">{'<span class="tardive">' + SABLIER + T['tardive'] + '</span>' if c['version_tardive'] else ''}</div>
 </div>"""
@@ -315,7 +327,7 @@ def verso(c):
   {personnes}
   <div class="bonus">{bonus}</div>
   <div class="contexte">{e(c['contexte'])}</div>
-  <div class="pied"><span class="pictos">{causes}</span><span>{T['num']} {c['num']}</span></div>
+  <div class="pied"><span class="pictos">{causes}</span><span class="num">{etoile(c)}{T['num']} {c['num']}</span></div>
 </div>"""
 
 
@@ -512,6 +524,7 @@ def main():
     sans_compo = sum(1 for c in cartes if c["annee_source"] != "composition")
     if sans_compo:
         print(f"Attention : {sans_compo} cartes sans année de composition (année d'album affichée, exclues du mode solo).")
+    print(f"{sum(1 for c in cartes if c['premiere_partie'])} cartes marquées « première partie » (étoile).")
     print(f"{sum(1 for c in cartes if c['version_tardive'])} cartes marquées « version tardive » (écart ≥ {ECART_TARDIF} ans).")
 
     if args.sans_pdf:
