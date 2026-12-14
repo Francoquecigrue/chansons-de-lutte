@@ -27,7 +27,7 @@ function carte(c) {
     el("span", { class: "marque" }, "Chansons de lutte"),
     el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Version tardive") : null,
-    el("span", { class: "num" }, `n° ${c.num}`));
+    el("span", { class: "num" }, (c.premiere_partie ? "★ " : "") + `n° ${c.num}`));
   const verso = el("div", { class: "face verso" },
     el("div", { class: "annee" }, (c.annee || "?") + (c.annee_incertaine ? " ?" : "")),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
@@ -40,7 +40,7 @@ function carte(c) {
       el("summary", {}, "Pourquoi c'est une chanson de lutte"),
       c.histoire.map((t) => el("p", {}, t)),
       c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, "Texte provisoire, en cours de vérification.") : null) : null,
-    (() => { const b = blocCauses(c); b.append(el("span", { class: "num-carte" }, `n° ${c.num}`)); return b; })());
+    (() => { const b = blocCauses(c); b.append(el("span", { class: "num-carte" }, (c.premiere_partie ? "★ " : "") + `n° ${c.num}`)); return b; })());
   return el("article", { class: "carte" + (visible ? " revelee" : ""), "data-id": c.id },
     visible ? verso : recto,
     el("div", { class: "actions" },
@@ -56,7 +56,8 @@ function basculer(id) {
 
 function afficher() {
   const p = $("#f-pays").value, ca = $("#f-cause").value, la = $("#f-langue").value;
-  const liste = etat.cartes.filter((c) =>
+  const premiere = $("#f-premiere").checked;
+  const liste = etat.cartes.filter((c) => (!premiere || c.premiere_partie) &&
     (!p || c.pays === p) && (!ca || c.causes.includes(ca)) && (!la || langues(c.langue).includes(la)));
   $("#grille").replaceChildren(...liste.map(carte));
   $("#compte").textContent = `${liste.length} carte${liste.length > 1 ? "s" : ""} sur ${etat.cartes.length}`;
@@ -74,7 +75,7 @@ async function demarrer() {
   remplir($("#f-pays"), etat.cartes.map((c) => c.pays));
   remplir($("#f-cause"), etat.cartes.flatMap((c) => c.causes));
   remplir($("#f-langue"), etat.cartes.flatMap((c) => langues(c.langue)));
-  ["#f-pays", "#f-cause", "#f-langue"].forEach((s) => $(s).addEventListener("change", afficher));
+  ["#f-pays", "#f-cause", "#f-langue", "#f-premiere"].forEach((s) => $(s).addEventListener("change", afficher));
   $("#f-cacher").addEventListener("change", () => { etat.revelees.clear(); afficher(); });
   $("#tout-reveler").addEventListener("click", () => {
     $("#f-cacher").checked = true;
