@@ -10,7 +10,7 @@ Projet indépendant, sans lien avec aucun jeu commercial existant.
 - Si elle est bien placée, il garde la carte ; sinon, elle est défaussée.
 - **Point bonus** : le joueur trouve à la fois la **langue** et le **lieu** de la chanson. On ne demande ni l'artiste ni le titre, car beaucoup de ces chansons sont peu connues.
 - Le lieu est souple : la carte indique l'unité territoriale la plus pertinente (Catalogne, Pays basque, Congo belge, Empire russe…) et, en dessous, le pays actuel (Espagne, RD Congo…). Les deux réponses sont acceptées.
-- **Première partie** : pour une première partie ou une découverte, ne garder que les 50 cartes marquées d'une étoile (coin noir côté QR, et à côté du numéro au verso). Elles couvrent 1790 à 2025 et 25 langues.
+- **Première partie** : pour une première partie ou une découverte, ne garder que les 50 cartes marquées d'une étoile (coin noir côté QR, et à côté du numéro au verso). Elles couvrent 1790 à 2025 et 27 langues.
 
 ## Contenu
 
