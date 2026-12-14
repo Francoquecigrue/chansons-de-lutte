@@ -10,7 +10,7 @@ Projet indépendant, sans lien avec aucun jeu commercial existant.
 - Si elle est bien placée, il garde la carte ; sinon, elle est défaussée.
 - **Point bonus** : le joueur trouve à la fois la **langue** et le **lieu** de la chanson. On ne demande ni l'artiste ni le titre, car beaucoup de ces chansons sont peu connues.
 - Le lieu est souple : la carte indique l'unité territoriale la plus pertinente (Catalogne, Pays basque, Congo belge, Empire russe…) et, en dessous, le pays actuel (Espagne, RD Congo…). Les deux réponses sont acceptées.
-- **Première partie** : pour une première partie ou une découverte, ne garder que les 50 cartes marquées d'une étoile (coin noir côté QR, et à côté du numéro au verso). Elles couvrent 1790 à 2025, 25 langues, et n'ont pas d'année incertaine.
+- **Première partie** : pour une première partie ou une découverte, ne garder que les 50 cartes marquées d'une étoile (coin noir côté QR, et à côté du numéro au verso). Elles couvrent 1790 à 2025 et 25 langues.
 
 ## Contenu
 
@@ -45,7 +45,7 @@ Colonnes :
 - Style des cartes : direction « affiche » rouge et noir dans `outils/style-cartes.css` (ajouté après le CSS de base de `outils/cartes.py`). Polices Anton et Archivo Narrow (SIL OFL 1.1) dans `vendor/polices/`, intégrées au HTML. Les causes s'affichent avec leur pictogramme et leur nom.
 - Drapeaux : `outils/drapeaux.json` associe un nom de pays ou de région à un fichier de `vendor/drapeaux/` (flag-icons, licence MIT). Pour un nouveau pays, ajouter la ligne et copier le SVG depuis le paquet npm `flag-icons` (`flags/4x3/<code>.svg`). Sans correspondance, la carte s'affiche sans drapeau. Les fichiers `hist-*.svg` (Congo belge, Empire russe, URSS, Bretagne, Occitanie, Asturies) et `corse.svg` sont les drapeaux officiels de Wikimedia Commons ; sources, auteurs et licences dans `vendor/drapeaux/SOURCES-wikimedia.md` (le drapeau breton est en CC BY-SA 4.0 et demande une mention de l'auteur).
 - `contexte` : texte court du verso (environ 200 caractères maximum).
-- `premiere_partie` : `oui` pour les 50 cartes de la sélection « première partie ». Elles reçoivent une étoile au recto (coin noir côté QR) et au verso (à côté du numéro) ; le site propose un filtre « ★ Première partie ». Critères : chansons connues ou liées à un événement précis, années bien étalées, lieux, langues et causes variés, aucune année incertaine.
+- `premiere_partie` : `oui` pour les 50 cartes de la sélection « première partie ». Elles reçoivent une étoile au recto (coin noir côté QR) et au verso (à côté du numéro) ; le site propose un filtre « ★ Première partie ». Critères : chansons connues ou liées à un événement précis, années bien étalées, lieux, langues et causes variés. Les années incertaines sont admises (Bella ciao, We Shall Overcome, Les Canuts).
 - `verifie` : mettre `oui` une fois la ligne relue.
 - `a_verifier` : remarques (dates placeholder, titres explicites, titres à discuter, Kino, Corse, Burning Spear).
 
