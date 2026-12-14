@@ -12,7 +12,7 @@ Sorties :
 Gabarit d'impression et de découpe (repris du modèle de production) :
   planche SRA3 320 x 450 mm, 3 colonnes x 4 rangées, un seul exemplaire par carte ;
   carte 94 x 94 mm avec 2 mm de fond perdu = 90 x 90 mm après découpe ;
-  zone utile 86 x 86 mm (2 mm de marge de sécurité intérieure) ;
+  zone utile 84 x 84 mm (3 mm de marge de sécurité intérieure par rapport à la coupe) ;
   coin haut gauche des cartes (fond perdu compris) : x = 13, 113, 213 mm ;
   y = 23, 128, 233, 338 mm. Pages impaires = rectos, pages paires = versos.
 
@@ -48,11 +48,11 @@ DOSSIER_SORTIE = RACINE / "sortie"
 # Textes fixes des cartes, par langue. Pour une autre langue : ajouter une entrée ici,
 # puis des colonnes <champ>_<langue> dans chansons.csv (ex. contexte_en) ; à défaut, le français est repris.
 TEXTES = {
-    "fr": {"marque": "Chansons de lutte", "tardive": "Version tardive", "num": "n°",
+    "fr": {"marque": "Chansons de lutte", "tardive": "Interprétation tardive", "num": "n°",
            "album": "date d'album, à vérifier", "ecrite": "Écrite en {a}", "interpretee": "Interprétée en {v}",
            "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue",
            "premiere": "Première partie"},
-    "en": {"marque": "Protest songs", "tardive": "Later version", "num": "No.",
+    "en": {"marque": "Protest songs", "tardive": "Later performance", "num": "No.",
            "album": "album date, to be checked", "ecrite": "Written in {a}", "interpretee": "Performed in {v}",
            "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language",
            "premiere": "First game"},
@@ -78,10 +78,10 @@ POS_Y = [23, 128, 233, 338]
 COLS, RANGS = len(POS_X), len(POS_Y)
 FOND_PERDU = 2
 CARTE = 90 + 2 * FOND_PERDU  # 94 mm avant découpe
-SECURITE = 2  # marge intérieure : zone utile 86 x 86 mm
+SECURITE = 3  # marge intérieure depuis la coupe : zone utile 84 x 84 mm
 QR_MM = 54
 ECART_TARDIF = 20  # ans entre écriture et enregistrement au-delà desquels on prévient le joueur
-# Sablier : symbole « version tardive », au recto et pendant l'écoute.
+# Sablier : symbole « interprétation tardive », au recto et pendant l'écoute.
 SABLIER = ('<svg class="sablier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
            'stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9'
            'M17 3c0 5-5 6-5 9s5 4 5 9"/></svg>')
@@ -217,17 +217,15 @@ def ecrire_qr(cartes, base_url):
 
 def taille_titre(titre):
     n = len(titre)
-    if n <= 18:
-        return 6.0
     if n <= 32:
-        return 5.0
+        return 5.4
     if n <= 50:
-        return 4.2
-    return 3.4
+        return 4.4
+    return 3.8
 
 
 def taille_artistes(texte):
-    return 3.6 if len(texte) <= 40 else (3.0 if len(texte) <= 90 else 2.3)
+    return 3.2 if len(texte) <= 40 else (2.7 if len(texte) <= 90 else 2.3)
 
 
 def svg_inline(svg):
@@ -287,6 +285,14 @@ def deux_dates(c):
     return c["version_tardive"] or bool(c["annee_version"] and c["annee_version"] != c["annee"])
 
 
+def typo(texte):
+    """Espaces insécables de la typographie française : « » : ; ! ? ne se retrouvent jamais seuls en début de ligne."""
+    if LANGUE != "fr":
+        return texte
+    texte = re.sub(r" ([:;!?»])", "\u202f\\1", texte)
+    return re.sub(r"« ", "«\u202f", texte)
+
+
 def verso(c):
     e = html.escape
     annee_note = f'<div class="alerte">{T["album"]}</div>' if c["annee_source"] != "composition" else ""
@@ -326,7 +332,7 @@ def verso(c):
   <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{traduction}
   {personnes}
   <div class="bonus">{bonus}</div>
-  <div class="contexte">{e(c['contexte'])}</div>
+  <div class="contexte">{e(typo(c['contexte']))}</div>
   <div class="pied"><span class="pictos">{causes}</span><span class="num">{etoile(c)}{T['num']} {c['num']}</span></div>
 </div>"""
 
@@ -366,7 +372,7 @@ CSS = f"""
 html, body {{ margin: 0; padding: 0; }}
 body {{ font-family: "Noto Sans", "Noto Sans CJK SC", "Noto Sans Arabic", "Noto Sans Hebrew", "DejaVu Sans", sans-serif; color: #111;
   -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
-.carte {{ position: relative; width: {CARTE}mm; height: {CARTE}mm; overflow: hidden; break-after: page;
+.carte {{ --marge: {FOND_PERDU + SECURITE}mm; position: relative; width: {CARTE}mm; height: {CARTE}mm; overflow: hidden; break-after: page;
   padding: {FOND_PERDU + SECURITE}mm; background: #fff; }}
 .carte:last-child {{ break-after: auto; }}
 .recto {{ display: flex; flex-direction: column; align-items: center; justify-content: space-between; background: #fff; color: #c8102e; }}
@@ -436,7 +442,8 @@ def html_cartes(places, svgs, reperes=False):
 
 def agrandir(doc, facteur):
     # Les données base64 (polices, drapeaux) sont laissées intactes : elles peuvent contenir « 3mm ».
-    return re.sub(r"(data:[^)\"']*)|(\d+(?:\.\d+)?)mm",
+    # Les valeurs sans zéro initial (« .3mm ») sont prises en entier, sinon « .3mm » deviendrait « .12mm ».
+    return re.sub(r"(data:[^)\"']*)|(\d*\.?\d+)mm",
                   lambda m: m.group(1) or f"{float(m.group(2)) * facteur:g}mm", doc)
 
 
@@ -525,7 +532,7 @@ def main():
     if sans_compo:
         print(f"Attention : {sans_compo} cartes sans année de composition (année d'album affichée, exclues du mode solo).")
     print(f"{sum(1 for c in cartes if c['premiere_partie'])} cartes marquées « première partie » (étoile).")
-    print(f"{sum(1 for c in cartes if c['version_tardive'])} cartes marquées « version tardive » (écart ≥ {ECART_TARDIF} ans).")
+    print(f"{sum(1 for c in cartes if c['version_tardive'])} cartes marquées « interprétation tardive » (écart ≥ {ECART_TARDIF} ans).")
 
     if args.sans_pdf:
         return

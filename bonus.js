@@ -27,7 +27,7 @@ function blocBonus(c) {
 const deuxDates = (c) => c.annee_source === "composition" &&
   (c.version_tardive || Boolean(c.annee_version && c.annee_version !== c.annee));
 
-// Interprète ; ou, pour une version tardive, « Écrite en X · auteurs » puis « Interprétée en Y · artistes ».
+// Interprète ; ou, pour une interprétation tardive, « Écrite en X · auteurs » puis « Interprétée en Y · artistes ».
 function blocPersonnes(c) {
   const d = document.createElement("div");
   if (!deuxDates(c)) { d.className = "artistes"; d.textContent = c.artistes; return d; }

@@ -6,22 +6,23 @@ body{font-family:'Archivo Narrow','Noto Sans',sans-serif}
 .recto .qr{width:50mm;height:50mm}
 .recto .bas{min-height:0}
 .recto .tardive{border:0;border-radius:0;background:#111;color:#fff;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.3mm;text-transform:uppercase}
-.verso{padding:3mm 4mm 4mm}
-.verso .annee{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:21mm;color:#fff;background:#c8102e;width:calc(100% + 8mm);margin:-3mm -4mm 0;padding:1.5mm 0 1mm;letter-spacing:1mm;line-height:.9}
+/* Verso : tout le contenu reste dans la zone utile (--marge = fond perdu + sécurité, défini dans cartes.py) ;
+   seul l'aplat rouge de l'année déborde jusqu'au bord du fond perdu. */
+.verso .annee{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:9mm;color:#fff;background:#c8102e;width:calc(100% + 2 * var(--marge));margin:calc(-1 * var(--marge)) calc(-1 * var(--marge)) 0;padding:calc(var(--marge) + .6mm) 0 1mm;letter-spacing:.6mm;line-height:1}
 .verso .alerte{border:0;background:#111;color:#fff;margin-top:-1.6mm;transform:rotate(-2deg);font-weight:700;text-transform:uppercase;letter-spacing:.2mm}
-.verso .titre{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.2mm;font-size:5.4mm!important;line-height:1.05;margin-top:2.5mm}
+.verso .titre{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.2mm;line-height:1.05;margin-top:2mm}
 .verso .traduction{color:#111}
-.verso .artistes{font-weight:700;text-transform:uppercase;letter-spacing:.3mm;font-size:3.2mm!important;color:#c8102e}
+.verso .artistes{font-weight:700;text-transform:uppercase;letter-spacing:.3mm;color:#c8102e}
 .verso .ligne-date{color:#111}
-.verso .bonus{gap:0;margin-top:3mm;border:.6mm solid #111}
+.verso .bonus{gap:0;margin-top:2mm;border:.6mm solid #111}
 .verso .case-bonus{border:0;border-radius:0;background:#fff;padding:0 1mm 1mm;align-items:flex-start;text-align:left}
 .verso .case-bonus+.case-bonus{border-left:.6mm solid #111}
 .verso .etiquette{background:#111;color:#fff;font-family:Anton,sans-serif;font-weight:400;font-size:2.6mm;letter-spacing:.4mm;padding:.3mm 1.6mm;margin:0 0 .8mm -1mm}
 .verso .etiquette .icone{display:none}
-.verso .valeur{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:4.4mm;text-transform:uppercase;letter-spacing:.2mm}
+.verso .valeur{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:4mm;text-transform:uppercase;letter-spacing:.2mm}
 .verso .sous{color:#111;text-transform:uppercase;font-weight:700;font-size:2.3mm}
 .verso .drapeau{outline:.2mm solid #111}
-.verso .contexte{color:#111;font-size:3.3mm}
+.verso .contexte{color:#111;font-size:3.05mm;line-height:1.24;margin-top:2mm;text-align:justify;hyphens:auto}
 .verso .pictos{color:#111}
 .verso .pied{color:#111;font-family:Anton,sans-serif;font-size:3mm}
 
