@@ -28,19 +28,38 @@ function nouvellePartie() {
   solo.erreurs = 0;
   solo.dernier = null;
   solo.nouveauRecord = false;
+  solo.refus = 0;
   $("#solo-jeu").hidden = false;
   log(tr("Solo : nouvelle partie.", "Solo: new game."));
   suivante();
 }
 
-function suivante() {
+async function suivante() {
   if (!solo.pioche.length) { fin(tr("Plus de cartes dans la pioche.", "No more cards in the draw pile.")); return; }
   solo.courante = solo.pioche.pop();
   solo.phase = "ecoute";
   etat.idCourant = solo.courante.id;
   etat.joue = false; disques(false);
   afficherSolo();
-  if (appareilCible()) lire(); // le clic sur le bouton vaut geste utilisateur
+  if (appareilCible()) await lancerSolo(); // le clic sur le bouton vaut geste utilisateur
+}
+
+// Si Spotify refuse ce titre, on le retire de la partie sans le compter comme erreur.
+// Au-delà de 3 refus d'affilée, le problème vient du lecteur, pas des titres : on s'arrête.
+async function lancerSolo() {
+  const res = await lire();
+  if (res !== "titre") { if (res === true) solo.refus = 0; return; }
+  const c = solo.courante;
+  solo.refus = (solo.refus || 0) + 1;
+  if (solo.refus >= 3) {
+    afficherMessage(tr("Spotify refuse plusieurs titres d'affilée : vérifiez le lecteur dans les Réglages, puis touchez « Lire ».",
+      "Spotify refuses several tracks in a row: check the player in Settings, then tap \"Play\"."));
+    return;
+  }
+  await suivante();
+  // Après suivante() : une lecture réussie efface le message.
+  afficherMessage(tr(`La carte n° ${c.num} ne peut pas être lue sur Spotify : elle est mise de côté, sans pénalité.`,
+    `Card No. ${c.num} cannot be played on Spotify: it is set aside, with no penalty.`));
 }
 
 // Position correcte : toute place où l'année est comprise entre ses voisines (égalités acceptées).
@@ -149,5 +168,8 @@ function soloMajBoutons() {
 
 $("#solo-nouvelle").addEventListener("click", nouvellePartie);
 $("#solo-suivante").addEventListener("click", suivante);
-$("#solo-lecture").addEventListener("click", lecturePause);
+$("#solo-lecture").addEventListener("click", async () => {
+  await synchroniserEtat();
+  if (etat.joue) pause(); else lancerSolo();
+});
 afficherSolo();
