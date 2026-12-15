@@ -143,6 +143,14 @@ def lire_chansons():
     with CSV.open(encoding="utf-8", newline="") as f:
         lignes = list(csv.DictReader(f))
     lignes.sort(key=lambda r: int(r["ligne_source"]))
+    if LANGUE != "fr":
+        # Sans les colonnes traduites, les cartes sortiraient avec les libellés traduits mais les textes en français.
+        traduits = sum(1 for r in lignes if (r.get(f"contexte_{LANGUE}") or "").strip())
+        if not traduits:
+            sys.exit(f"{CSV.name} n'a pas de colonne contexte_{LANGUE} remplie : textes non traduits. "
+                     "Mettre le dépôt à jour (git pull) ; si le CSV a été enregistré avec Excel, "
+                     "les colonnes ajoutées ont pu être perdues.")
+        print(f"{traduits}/{len(lignes)} contextes traduits ({LANGUE}) ; les autres restent en français.")
     histoires = lire_histoires()
     inconnues = set(histoires) - {r["id"] for r in lignes}
     if inconnues:
