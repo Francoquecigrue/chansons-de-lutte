@@ -302,8 +302,12 @@ def typo(texte):
 
 
 def lang_titre(c):
-    """Attribut lang du titre : en grec, la mise en capitales (text-transform) doit retirer les accents."""
-    return ' lang="el"' if re.search("[\u0370-\u03ff\u1f00-\u1fff]", c["titre"]) else ""
+    """Attribut lang du titre : en grec, la mise en capitales (text-transform) doit retirer les accents ;
+    en bengali et en télougou, les signes souscrits demandent plus d'interligne (style-cartes.css)."""
+    for motif, code in (("[\u0370-\u03ff\u1f00-\u1fff]", "el"), ("[\u0980-\u09ff]", "bn"), ("[\u0c00-\u0c7f]", "te")):
+        if re.search(motif, c["titre"]):
+            return f' lang="{code}"'
+    return ""
 
 
 def verso(c):

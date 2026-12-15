@@ -2101,17 +2101,17 @@
  },
  {
   "num": 57,
-  "id": "0ApurVd4mTOSaiYksHC71q",
-  "titre": "పొడుస్తున్న పొద్దు",
-  "titre_traduit": "Le soleil qui se lève",
-  "titre_translit": "Podustunna poddu",
-  "artistes": "Jadala Ramesh",
-  "auteurs": "Jadala Ramesh",
-  "annee": "2023",
+  "id": "48cfDmvuqRAC9cXdYJqNMM",
+  "titre": "పొడుస్తున్న పొద్దు మీద",
+  "titre_traduit": "Sur le soleil qui se lève",
+  "titre_translit": "Podusthunna poddu meeda",
+  "artistes": "Gaddar",
+  "auteurs": "Gaddar (musique : Chakri)",
+  "annee": "2011",
   "annee_source": "composition",
   "annee_incertaine": true,
-  "annee_album": "2023",
-  "annee_version": "2023",
+  "annee_album": "2011",
+  "annee_version": "2011",
   "version_tardive": false,
   "premiere_partie": false,
   "lieu": "Telangana",
@@ -2125,16 +2125,17 @@
   "icones": [
    "flag"
   ],
-  "contexte": "Chant folk en télougou interprété par Jadala Ramesh, paru en 2023. Son titre fait écho à « Podusthunna Poddu Meeda » (« Sur le soleil qui se lève »), chant de Gaddar devenu un hymne du mouvement pour le Telangana. Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana séparé de l'Andhra Pradesh, finalement créé en 2014. Ce répertoire reste chanté dans les fêtes et les rassemblements de la région.",
+  "contexte": "Chant du poète et chanteur révolutionnaire Gaddar pour le film « Jai Bolo Telangana » (2011), au plus fort de l'agitation pour un État du Telangana séparé de l'Andhra Pradesh. Le soleil qui se lève y annonce la marche du peuple du Telangana. Proche du mouvement maoïste, Gaddar a porté pendant des décennies, par ses chants et ses spectacles populaires, la cause des pauvres et des castes opprimées. La chanson devient un hymne du mouvement, qui obtient la création de l'État en 2014.",
   "explicite": false,
   "histoire": [
-   "Chant folk en télougou interprété par Jadala Ramesh, paru en single en 2023. Son titre fait écho à « Podusthunna Poddu Meeda », chant de Gaddar devenu un hymne du mouvement pour le Telangana (film « Jai Bolo Telangana », 2011).",
-   "Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier."
+   "Chant du poète et chanteur révolutionnaire Gaddar, écrit pour le film « Jai Bolo Telangana » (2011), au plus fort de l'agitation pour un État du Telangana séparé de l'Andhra Pradesh. Le soleil qui se lève y annonce la marche du peuple du Telangana. La chanson vaut à Gaddar le prix Nandi du meilleur chanteur.",
+   "Proche du mouvement maoïste, Gaddar (1949-2023) a porté pendant des décennies, par ses chants et ses spectacles populaires, la cause des pauvres et des castes opprimées. Le mouvement obtient la création de l'État du Telangana en 2014."
   ],
   "histoire_statut": "brouillon",
   "sources": [
    "https://en.wikipedia.org/wiki/Jai_Bolo_Telangana",
-   "https://en.wikipedia.org/wiki/Gaddar"
+   "https://en.wikipedia.org/wiki/Gaddar",
+   "https://www.deccanchronicle.com/nation/current-affairs/060823/revolutionary-songs-of-telangana-folk-singer-gaddar.html"
   ],
   "qr_version": 6
  },
@@ -2886,7 +2887,7 @@
   "icones": [
    "languages"
   ],
-  "contexte": "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca. Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Abdul Latif puis par Altaf Mahmud, dont l'air est chanté aujourd'hui. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.",
+  "contexte": "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, jusqu'au Pakistan oriental, bengalophone. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca. Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Abdul Latif, puis par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.",
   "explicite": false,
   "histoire": [
    "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca.",

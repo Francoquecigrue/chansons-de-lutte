@@ -436,14 +436,14 @@ En septembre 2022, la mort en détention de Mahsa Jina Amini, arrêtée par la p
 
 Vue des dizaines de millions de fois en deux jours, la chanson devient l'hymne du mouvement. Hajipour est arrêté, puis condamné. Elle reçoit en 2023 le premier Grammy de la chanson pour le changement social.
 
-## 0ApurVd4mTOSaiYksHC71q · పొడుస్తున్న పొద్దు — Jadala Ramesh
+## 48cfDmvuqRAC9cXdYJqNMM · పొడుస్తున్న పొద్దు మీద (Podusthunna poddu meeda) — Gaddar
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Jai_Bolo_Telangana ; https://en.wikipedia.org/wiki/Gaddar
-note: les titres diffèrent (« Podustunna Poddunadugu » ≠ « Podusthunna Poddu Meeda ») ; Jadala Ramesh est surtout chanteur de dévotion : contenu de la piste non documenté, remplacement par la chanson de Gaddar proposé.
+sources: https://en.wikipedia.org/wiki/Jai_Bolo_Telangana ; https://en.wikipedia.org/wiki/Gaddar ; https://www.deccanchronicle.com/nation/current-affairs/060823/revolutionary-songs-of-telangana-folk-singer-gaddar.html
+note: remplace la piste de Jadala Ramesh (2023), sans lien documenté avec le mouvement (choix d'Arnaud, 15/12/2026).
 
-Chant folk en télougou interprété par Jadala Ramesh, paru en single en 2023. Son titre fait écho à « Podusthunna Poddu Meeda », chant de Gaddar devenu un hymne du mouvement pour le Telangana (film « Jai Bolo Telangana », 2011).
+Chant du poète et chanteur révolutionnaire Gaddar, écrit pour le film « Jai Bolo Telangana » (2011), au plus fort de l'agitation pour un État du Telangana séparé de l'Andhra Pradesh. Le soleil qui se lève y annonce la marche du peuple du Telangana. La chanson vaut à Gaddar le prix Nandi du meilleur chanteur.
 
-Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier.
+Proche du mouvement maoïste, Gaddar (1949-2023) a porté pendant des décennies, par ses chants et ses spectacles populaires, la cause des pauvres et des castes opprimées. Le mouvement obtient la création de l'État du Telangana en 2014.
 
 ## 6dN5MTGByJz4DRQ8SCiWh6 · 一无所有 (Je n'ai rien) — Cui Jian
 statut: brouillon
