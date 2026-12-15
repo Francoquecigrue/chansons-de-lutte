@@ -37,7 +37,7 @@ code { font-size: .85em; overflow-wrap: anywhere; }
 
 /* ---------- En-tête : bandeau incliné comme au recto des cartes ---------- */
 .entete { padding: 1.6rem 1rem .6rem; text-align: center; }
-.entete h1 { display: inline-block; margin: 0; font: 400 clamp(1.9rem, 8vw, 3rem)/1 var(--titre); letter-spacing: .02em; text-transform: uppercase;
+.entete h1 { display: inline-block; margin: 0; font: 400 clamp(1.9rem, 8vw, 3rem)/1 var(--titre); letter-spacing: .06em; text-transform: uppercase;
   background: var(--rouge); color: #fff; padding: .2em .45em .28em; transform: rotate(-3deg); box-shadow: .3rem .3rem 0 var(--noir); }
 .entete h1 a { color: inherit; text-decoration: none; font-weight: inherit; }
 .entete p { margin: 1.1rem auto .6rem; max-width: 40rem; color: var(--gris); }
@@ -68,7 +68,7 @@ button:disabled { opacity: .4; cursor: default; transform: none; }
 .face { flex: 1; display: flex; flex-direction: column; align-items: center; padding: .8rem; text-align: center; min-height: 0; }
 .recto { justify-content: center; gap: .8rem;
   background: #fff radial-gradient(circle, #c8102e55 1.5px, transparent 1.7px) 0 0/9px 9px; }
-.recto .marque { font: 400 1.15rem/1 var(--titre); text-transform: uppercase; background: var(--rouge); color: #fff; padding: .25rem .5rem .3rem; transform: rotate(-3deg); box-shadow: .15rem .15rem 0 var(--noir); }
+.recto .marque { font: 400 1.15rem/1 var(--titre); letter-spacing: .06em; text-transform: uppercase; background: var(--rouge); color: #fff; padding: .25rem .5rem .3rem; transform: rotate(-3deg); box-shadow: .15rem .15rem 0 var(--noir); }
 .recto img { width: 75%; height: auto; background: #fff; padding: .3rem; }
 .recto .tardive { background: var(--noir); color: #fff; font: 400 .75rem var(--titre); text-transform: uppercase; letter-spacing: .05em; padding: .15rem .5rem; }
 .num { font: 400 .85rem var(--titre); background: #fff; padding: 0 .3rem; }

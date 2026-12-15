@@ -24,7 +24,7 @@ function el(tag, attrs = {}, ...enfants) {
 function carte(c) {
   const visible = !$("#f-cacher").checked || etat.revelees.has(c.id);
   const recto = el("div", { class: "face recto" },
-    el("span", { class: "marque" }, "Chansons de lutte"),
+    el("span", { class: "marque" }, "Charivari"),
     el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
     c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Interprétation tardive") : null,
     el("span", { class: "num" }, (c.premiere_partie ? "★ " : "") + `n° ${c.num}`));
