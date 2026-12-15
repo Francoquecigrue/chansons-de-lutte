@@ -7,6 +7,8 @@ const $ = (s) => document.querySelector(s);
 const SCOPES = "streaming user-read-email user-read-private user-read-playback-state user-modify-playback-state";
 const REDIRECT_URI = location.origin + location.pathname;
 const API = "https://api.spotify.com/v1";
+// Origine d'un choix de carte (codes internes) et libellés du journal.
+const ORIGINES = { lien: tr("lien", "link"), hasard: tr("hasard", "random"), saisie: tr("saisie", "typed"), "QR code": "QR code" };
 const CLE = { client: "cdl.client_id", jeton: "cdl.jeton", verif: "cdl.pkce", carte: "cdl.carte_en_attente" };
 
 const etat = { cartes: [], idCourant: null, player: null, deviceSdk: null, flux: null, joue: false, connecte: false };
@@ -24,9 +26,9 @@ const etat = { cartes: [], idCourant: null, player: null, deviceSdk: null, flux:
 })();
 
 function log(msg, niveau = "info") {
-  const t = new Date().toLocaleTimeString("fr-FR");
+  const t = new Date().toLocaleTimeString(tr("fr-FR", "en-GB"));
   const j = $("#journal");
-  j.textContent += `[${t}] ${niveau === "erreur" ? "ERREUR " : ""}${msg}\n`;
+  j.textContent += `[${t}] ${niveau === "erreur" ? tr("ERREUR ", "ERROR ") : ""}${msg}\n`;
   j.scrollTop = j.scrollHeight;
   (niveau === "erreur" ? console.error : console.log)(msg);
   if (niveau === "erreur") afficherMessage(msg);
@@ -48,7 +50,7 @@ const clientId = () => (window.SPOTIFY_CLIENT_ID || localStorage.getItem(CLE.cli
 
 async function connexion() {
   const id = window.SPOTIFY_CLIENT_ID || $("#client-id").value.trim();
-  if (!/^[0-9a-f]{32}$/i.test(id)) { log("Client ID invalide (32 caractères hexadécimaux attendus).", "erreur"); return; }
+  if (!/^[0-9a-f]{32}$/i.test(id)) { log(tr("Client ID invalide (32 caractères hexadécimaux attendus).", "Invalid Client ID (32 hexadecimal characters expected)."), "erreur"); return; }
   localStorage.setItem(CLE.client, id);
   const verif = aleatoire(64);
   const defi = b64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verif)));
@@ -68,7 +70,7 @@ async function demanderJeton(corps) {
     body: new URLSearchParams({ client_id: clientId(), ...corps }),
   });
   const d = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(`jeton refusé (${r.status}) ${d.error || ""} ${d.error_description || ""}`);
+  if (!r.ok) throw new Error(`${tr("jeton refusé", "token refused")} (${r.status}) ${d.error || ""} ${d.error_description || ""}`);
   const ancien = JSON.parse(localStorage.getItem(CLE.jeton) || "{}");
   const j = { acces: d.access_token, rafraichir: d.refresh_token || ancien.rafraichir, expire: Date.now() + (d.expires_in - 60) * 1000 };
   localStorage.setItem(CLE.jeton, JSON.stringify(j));
@@ -80,11 +82,11 @@ async function retourAutorisation() {
   if (!p.has("code") && !p.has("error")) return;
   const attendu = JSON.parse(sessionStorage.getItem(CLE.verif) || "{}");
   history.replaceState(null, "", location.pathname + location.hash);
-  if (p.has("error")) { log(`Autorisation refusée par Spotify : ${p.get("error")}`, "erreur"); return; }
-  if (p.get("state") !== attendu.st) { log("Paramètre state incohérent : connexion ignorée.", "erreur"); return; }
+  if (p.has("error")) { log(tr(`Autorisation refusée par Spotify : ${p.get("error")}`, `Authorisation refused by Spotify: ${p.get("error")}`), "erreur"); return; }
+  if (p.get("state") !== attendu.st) { log(tr("Paramètre state incohérent : connexion ignorée.", "Inconsistent state parameter: login ignored."), "erreur"); return; }
   try {
     await demanderJeton({ grant_type: "authorization_code", code: p.get("code"), redirect_uri: REDIRECT_URI, code_verifier: attendu.verif });
-    log("Connexion réussie (jeton PKCE obtenu).");
+    log(tr("Connexion réussie (jeton PKCE obtenu).", "Login successful (PKCE token obtained)."));
   } catch (e) { log(e.message, "erreur"); }
   sessionStorage.removeItem(CLE.verif);
 }
@@ -100,7 +102,7 @@ async function jeton() {
 
 async function api(methode, chemin, corps) {
   const t = await jeton();
-  if (!t) throw new Error("non connecté");
+  if (!t) throw new Error(tr("non connecté", "not connected"));
   const r = await fetch(API + chemin, {
     method: methode,
     headers: { Authorization: "Bearer " + t, ...(corps ? { "Content-Type": "application/json" } : {}) },
@@ -121,25 +123,27 @@ const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigat
 
 function chargerSdk() {
   if (etat.player || document.getElementById("sdk-spotify")) return;
-  if (mobile) log("Navigateur mobile : Spotify ne prend pas en charge le Web Playback SDK sur mobile. Utiliser le mode « appareil Spotify ».");
+  if (mobile) log(tr("Navigateur mobile : Spotify ne prend pas en charge le Web Playback SDK sur mobile. Utiliser le mode « appareil Spotify ».",
+    "Mobile browser: Spotify does not support the Web Playback SDK on mobile. Use the \"Spotify device\" mode."));
   window.onSpotifyWebPlaybackSDKReady = () => {
-    log("SDK chargé, création du lecteur…");
+    log(tr("SDK chargé, création du lecteur…", "SDK loaded, creating the player…"));
     const player = new Spotify.Player({ name: "Charivari (test)", getOAuthToken: (cb) => jeton().then(cb), volume: 0.8 });
     etat.player = player;
     player.addListener("ready", ({ device_id }) => {
       // Le SDK se reconnecte à chaque renouvellement du jeton (toutes les heures) :
       // on ne journalise que le premier « prêt » ou un changement d'appareil.
-      if (etat.deviceSdk !== device_id) log(`Lecteur prêt (appareil ${device_id.slice(0, 6)}…).`);
+      if (etat.deviceSdk !== device_id) log(tr(`Lecteur prêt (appareil ${device_id.slice(0, 6)}…).`, `Player ready (device ${device_id.slice(0, 6)}…).`));
       etat.deviceSdk = device_id;
-      $("#etat-lecteur").textContent = "Lecteur du navigateur prêt.";
+      $("#etat-lecteur").textContent = tr("Lecteur du navigateur prêt.", "Browser player ready.");
       majBoutons();
     });
-    player.addListener("not_ready", () => { etat.deviceSdk = null; log("Lecteur hors ligne.", "erreur"); majBoutons(); });
-    player.addListener("initialization_error", ({ message }) => log(`initialization_error : ${message} (navigateur non pris en charge ?)`, "erreur"));
-    player.addListener("authentication_error", ({ message }) => log(`authentication_error : ${message} (jeton ou portée « streaming » refusés ; en mode développement, le compte doit être ajouté à la liste des utilisateurs de l'application)`, "erreur"));
-    player.addListener("account_error", ({ message }) => log(`account_error : ${message} (compte non Premium ?)`, "erreur"));
-    player.addListener("playback_error", ({ message }) => log(`playback_error : ${message}`, "erreur"));
-    player.addListener("autoplay_failed", () => log("Lecture automatique bloquée par le navigateur : recliquer sur « Lire ».", "erreur"));
+    player.addListener("not_ready", () => { etat.deviceSdk = null; log(tr("Lecteur hors ligne.", "Player offline."), "erreur"); majBoutons(); });
+    player.addListener("initialization_error", ({ message }) => log(tr(`initialization_error : ${message} (navigateur non pris en charge ?)`, `initialization_error: ${message} (unsupported browser?)`), "erreur"));
+    player.addListener("authentication_error", ({ message }) => log(tr(`authentication_error : ${message} (jeton ou portée « streaming » refusés ; en mode développement, le compte doit être ajouté à la liste des utilisateurs de l'application)`,
+      `authentication_error: ${message} (token or "streaming" scope refused; in development mode, the account must be added to the app's user list)`), "erreur"));
+    player.addListener("account_error", ({ message }) => log(tr(`account_error : ${message} (compte non Premium ?)`, `account_error: ${message} (not a Premium account?)`), "erreur"));
+    player.addListener("playback_error", ({ message }) => log(tr(`playback_error : ${message}`, `playback_error: ${message}`), "erreur"));
+    player.addListener("autoplay_failed", () => log(tr("Lecture automatique bloquée par le navigateur : recliquer sur « Lire ».", "Autoplay blocked by the browser: click \"Play\" again."), "erreur"));
     player.addListener("player_state_changed", (s) => {
       if (!s) return;
       // Volontairement aucune métadonnée du titre ici.
@@ -147,11 +151,11 @@ function chargerSdk() {
       disques(etat.joue);
       masquerMediaSession();
     });
-    player.connect().then((ok) => log(ok ? "Connexion du lecteur demandée." : "player.connect() a échoué.", ok ? "info" : "erreur"));
+    player.connect().then((ok) => log(ok ? tr("Connexion du lecteur demandée.", "Player connection requested.") : tr("player.connect() a échoué.", "player.connect() failed."), ok ? "info" : "erreur"));
   };
   const s = document.createElement("script");
   s.id = "sdk-spotify"; s.src = "https://sdk.scdn.co/spotify-player.js";
-  s.onerror = () => log("Impossible de charger sdk.scdn.co (réseau ou bloqueur).", "erreur");
+  s.onerror = () => log(tr("Impossible de charger sdk.scdn.co (réseau ou bloqueur).", "Could not load sdk.scdn.co (network or blocker)."), "erreur");
   document.head.append(s);
 }
 
@@ -160,16 +164,18 @@ function chargerSdk() {
 function masquerMediaSession() {
   if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
   const m = navigator.mediaSession.metadata;
-  if (m && m.title && m.title !== "Chanson mystère") log("Le navigateur exposait des métadonnées du titre aux contrôles système : remplacées.");
-  if (!m || m.title !== "Chanson mystère") navigator.mediaSession.metadata = new MediaMetadata({ title: "Chanson mystère", artist: "Charivari" });
+  const mystere = tr("Chanson mystère", "Mystery song");
+  if (m && m.title && m.title !== mystere) log(tr("Le navigateur exposait des métadonnées du titre aux contrôles système : remplacées.", "The browser was exposing track metadata to the system controls: replaced."));
+  if (!m || m.title !== mystere) navigator.mediaSession.metadata = new MediaMetadata({ title: mystere, artist: "Charivari" });
 }
 
 async function listerAppareils() {
   try {
     const d = await api("GET", "/me/player/devices");
     const sel = $("#appareils");
-    sel.replaceChildren(...d.devices.map((x) => new Option(`${x.name} (${x.type})${x.is_active ? " — actif" : ""}`, x.id)));
-    log(`${d.devices.length} appareil(s) Spotify trouvé(s).${d.devices.length ? "" : " Ouvrir l'application Spotify sur le téléphone puis Actualiser."}`);
+    sel.replaceChildren(...d.devices.map((x) => new Option(`${x.name} (${x.type})${x.is_active ? tr(" — actif", " — active") : ""}`, x.id)));
+    log(tr(`${d.devices.length} appareil(s) Spotify trouvé(s).${d.devices.length ? "" : " Ouvrir l'application Spotify sur le téléphone puis Actualiser."}`,
+      `${d.devices.length} Spotify device(s) found.${d.devices.length ? "" : " Open the Spotify app on the phone, then Refresh."}`));
   } catch (e) { log(e.message, "erreur"); }
   majBoutons();
 }
@@ -187,21 +193,21 @@ async function lire() {
     await api("PUT", `/me/player/play?device_id=${encodeURIComponent(device)}`, { uris: [uri] });
   } catch (e) {
     if (e.statut === 404) {
-      log("Appareil introuvable : transfert de la lecture puis nouvel essai.");
+      log(tr("Appareil introuvable : transfert de la lecture puis nouvel essai.", "Device not found: transferring playback and retrying."));
       try {
         await api("PUT", "/me/player", { device_ids: [device], play: false });
         await new Promise((r) => setTimeout(r, 800));
         await api("PUT", `/me/player/play?device_id=${encodeURIComponent(device)}`, { uris: [uri] });
       } catch (e2) { log(e2.message, "erreur"); return; }
     } else {
-      log(e.message + (e.statut === 403 ? " (403 : compte non Premium, ou utilisateur absent de la liste du mode développement)" : ""), "erreur");
+      log(e.message + (e.statut === 403 ? tr(" (403 : compte non Premium, ou utilisateur absent de la liste du mode développement)", " (403: not a Premium account, or user missing from the development-mode list)") : ""), "erreur");
       return;
     }
   }
   etat.joue = true;
   disques(true);
   afficherMessage("");
-  log("Lecture lancée.");
+  log(tr("Lecture lancée.", "Playback started."));
   setTimeout(masquerMediaSession, 1500);
 }
 
@@ -215,7 +221,7 @@ async function pause() {
 
 function disques(tourne) {
   document.querySelectorAll(".disque").forEach((d) => d.classList.toggle("tourne", tourne));
-  ["#lecture", "#solo-lecture"].forEach((s) => { $(s).textContent = tourne ? "Pause" : "Lire"; });
+  ["#lecture", "#solo-lecture"].forEach((s) => { $(s).textContent = tourne ? "Pause" : tr("Lire", "Play"); });
 }
 
 // Un seul bouton : lance la carte courante ou la met en pause.
@@ -229,21 +235,22 @@ function extraireId(texte) {
 }
 
 function choisir(id, origine) {
-  if (!id) { log(`Contenu non reconnu (${origine}) : un lien ou une URI de titre Spotify est attendu.`, "erreur"); return; }
+  if (!id) { log(tr(`Contenu non reconnu (${ORIGINES[origine]}) : un lien ou une URI de titre Spotify est attendu.`, `Unrecognised content (${ORIGINES[origine]}): a Spotify track link or URI is expected.`), "erreur"); return; }
   if (etat.joue && id !== etat.idCourant) { etat.joue = false; disques(false); }
   etat.idCourant = id;
   const c = etat.cartes.find((x) => x.id === id);
-  $("#etat-carte").textContent = c ? `Carte n° ${c.num}` : "Titre hors jeu";
+  $("#etat-carte").textContent = c ? tr(`Carte n° ${c.num}`, `Card No. ${c.num}`) : tr("Titre hors jeu", "Track not in the game");
   $("#revelation").classList.add("cache");
   $("#revelation").replaceChildren();
   $("#tardive").hidden = !(c && c.version_tardive);
   history.replaceState(null, "", location.pathname + "#" + id);
-  log(`Carte choisie (${origine})${c ? ` : n° ${c.num}` : ""}.`);
+  log(tr(`Carte choisie (${ORIGINES[origine]})${c ? ` : n° ${c.num}` : ""}.`, `Card chosen (${ORIGINES[origine]})${c ? `: No. ${c.num}` : ""}.`));
   majBoutons();
   // Scan, hasard ou saisie : la lecture démarre tout de suite.
   if (origine !== "lien") {
     if (appareilCible()) lire();
-    else afficherMessage("Carte prête, mais aucun lecteur : ouvrez les Réglages pour vous connecter et choisir où jouer le son.");
+    else afficherMessage(tr("Carte prête, mais aucun lecteur : ouvrez les Réglages pour vous connecter et choisir où jouer le son.",
+      "Card ready, but no player: open Settings to log in and choose where to play the sound."));
   }
 }
 
@@ -252,23 +259,23 @@ function ficheCarte(c) {
   const f = document.createElement("div");
   f.className = "fiche";
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
-  ajout("div", (c.annee || "?") + (c.annee_incertaine ? " ?" : ""), "annee");
-  if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
+  ajout("div", (c.annee || "?") + (c.annee_incertaine ? ANNEE_INCERTAINE : ""), "annee");
+  if (c.annee_source !== "composition") ajout("div", tr("date d'album, à vérifier", "album date, to be checked"), "alerte");
   // lang="el" : en grec, la mise en capitales doit retirer les accents.
   ajout("div", c.titre, "titre").lang = /[\u0370-\u03ff\u1f00-\u1fff]/.test(c.titre || "") ? "el" : "";
-  if (c.titre_translit || c.titre_traduit) ajout("div", [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · "), "traduction");
+  if (c.titre_translit || c.titre_traduit) ajout("div", [c.titre_translit, c.titre_traduit && GUILLEMETS(c.titre_traduit)].filter(Boolean).join(" · "), "traduction");
   f.append(blocPersonnes(c));
   f.append(blocBonus(c));
   if (c.contexte) ajout("p", c.contexte);
   const causes = blocCauses(c);
-  ajout("span", `n° ${c.num}`, "num-carte", causes);
+  ajout("span", tr(`n° ${c.num}`, `No. ${c.num}`), "num-carte", causes);
   f.append(causes);
   if (c.histoire && c.histoire.length) {
     const d = document.createElement("details");
     d.className = "histoire"; d.open = true;
-    ajout("summary", "Pourquoi c'est une chanson de lutte", null, d);
+    ajout("summary", tr("Pourquoi c'est une chanson de lutte", "Why it is a protest song"), null, d);
     c.histoire.forEach((para) => ajout("p", para, null, d));
-    if (c.histoire_statut !== "vérifié") ajout("p", "Texte provisoire, en cours de vérification.", "alerte-texte", d);
+    if (c.histoire_statut !== "vérifié") ajout("p", tr("Texte provisoire, en cours de vérification.", "Provisional text, being checked."), "alerte-texte", d);
     f.append(d);
   }
   return f;
@@ -286,7 +293,7 @@ async function reveler() {
       const t = await api("GET", "/tracks/" + etat.idCourant);
       r.append(ficheCarte({ annee: (t.album?.release_date || "?").slice(0, 4), annee_source: "album", titre: t.name,
         artistes: t.artists.map((a) => a.name).join(", "), num: "—" }));
-    } catch (e) { ajout("div", "Titre absent du jeu et informations Spotify indisponibles."); log(e.message, "erreur"); }
+    } catch (e) { ajout("div", tr("Titre absent du jeu et informations Spotify indisponibles.", "Track not in the game and Spotify information unavailable.")); log(e.message, "erreur"); }
   }
   r.classList.remove("cache");
   r.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -297,9 +304,9 @@ async function scanner() {
   const video = $("#video");
   try {
     etat.flux = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
-  } catch (e) { log(`Caméra indisponible : ${e.message} (HTTPS requis, autoriser la caméra).`, "erreur"); return; }
+  } catch (e) { log(tr(`Caméra indisponible : ${e.message} (HTTPS requis, autoriser la caméra).`, `Camera unavailable: ${e.message} (HTTPS required, allow the camera).`), "erreur"); return; }
   video.srcObject = etat.flux; video.classList.remove("cache"); await video.play();
-  $("#scanner").textContent = "Arrêter le scan";
+  $("#scanner").textContent = tr("Arrêter le scan", "Stop scanning");
   const canvas = document.createElement("canvas");
   const ctx = canvas.getContext("2d", { willReadFrequently: true });
   const detecteur = "BarcodeDetector" in window ? new BarcodeDetector({ formats: ["qr_code"] }) : null;
@@ -327,7 +334,7 @@ function arreterScan() {
   etat.flux?.getTracks().forEach((t) => t.stop());
   etat.flux = null;
   $("#video").classList.add("cache");
-  $("#scanner").textContent = "Scanner une carte";
+  $("#scanner").textContent = tr("Scanner une carte", "Scan a card");
 }
 
 // ---------- Interface ----------
@@ -344,9 +351,9 @@ function majBarre() {
   if (!$("#barre")) return; // ancienne page encore en cache
   const appareil = appareilCible();
   let texte;
-  if (!etat.connecte) texte = "Non connecté à Spotify.";
-  else if (!appareil) texte = mode() === "sdk" ? "Connecté. Préparation du lecteur…" : "Connecté. Choisissez un appareil Spotify.";
-  else texte = "Prêt. Son : " + (mode() === "sdk" ? "ce navigateur" : ($("#appareils").selectedOptions[0]?.textContent || "appareil Spotify"));
+  if (!etat.connecte) texte = tr("Non connecté à Spotify.", "Not connected to Spotify.");
+  else if (!appareil) texte = mode() === "sdk" ? tr("Connecté. Préparation du lecteur…", "Connected. Preparing the player…") : tr("Connecté. Choisissez un appareil Spotify.", "Connected. Choose a Spotify device.");
+  else texte = tr("Prêt. Son : ", "Ready. Sound: ") + (mode() === "sdk" ? tr("ce navigateur", "this browser") : ($("#appareils").selectedOptions[0]?.textContent || tr("appareil Spotify", "Spotify device")));
   $("#resume").textContent = texte;
   $("#barre").classList.toggle("pret", !!appareil && etat.connecte);
   const pret = !!appareil && etat.connecte;
@@ -361,16 +368,16 @@ async function majConnexion() {
   $("#connexion").classList.toggle("cache", !!t);
   $("#deconnexion").classList.toggle("cache", !t);
   $("#ligne-client").classList.toggle("cache", !!window.SPOTIFY_CLIENT_ID || !!t);
-  if (!t) { $("#etat-connexion").textContent = "Non connecté."; return; }
+  if (!t) { $("#etat-connexion").textContent = tr("Non connecté.", "Not connected."); return; }
   try {
     const moi = await api("GET", "/me");
-    const produit = moi.product ? `compte ${moi.product}` : "type de compte non communiqué";
-    $("#etat-connexion").textContent = `Connecté (${produit}).`;
-    log(`Profil lu : ${produit}, pays ${moi.country || "non communiqué"}.`);
-    if (moi.product && moi.product !== "premium") log("Le compte n'est pas Premium : la lecture sera refusée.", "erreur");
+    const produit = moi.product ? tr(`compte ${moi.product}`, `${moi.product} account`) : tr("type de compte non communiqué", "account type not disclosed");
+    $("#etat-connexion").textContent = tr(`Connecté (${produit}).`, `Connected (${produit}).`);
+    log(tr(`Profil lu : ${produit}, pays ${moi.country || "non communiqué"}.`, `Profile read: ${produit}, country ${moi.country || "not disclosed"}.`));
+    if (moi.product && moi.product !== "premium") log(tr("Le compte n'est pas Premium : la lecture sera refusée.", "The account is not Premium: playback will be refused."), "erreur");
   } catch (e) {
-    $("#etat-connexion").textContent = "Connecté, mais profil illisible.";
-    log(e.message + (e.statut === 403 ? " (403 : en mode développement, ajouter ce compte dans « User Management » du tableau de bord)" : ""), "erreur");
+    $("#etat-connexion").textContent = tr("Connecté, mais profil illisible.", "Connected, but the profile could not be read.");
+    log(e.message + (e.statut === 403 ? tr(" (403 : en mode développement, ajouter ce compte dans « User Management » du tableau de bord)", " (403: in development mode, add this account under \"User Management\" in the dashboard)") : ""), "erreur");
   }
   if (mode() === "sdk") chargerSdk(); else listerAppareils();
 }
@@ -378,9 +385,10 @@ async function majConnexion() {
 async function demarrer() {
   $("#uri-redirection").textContent = REDIRECT_URI;
   $("#client-id").value = localStorage.getItem(CLE.client) || "";
-  log(`Page chargée. Navigateur ${mobile ? "mobile" : "de bureau"}, contexte ${isSecureContext ? "sécurisé" : "NON sécurisé (HTTPS ou 127.0.0.1 requis)"}.`);
-  try { etat.cartes = await (await fetch("cartes.json")).json(); log(`${etat.cartes.length} cartes chargées.`); }
-  catch { log("cartes.json introuvable : seuls les liens collés ou scannés fonctionneront.", "erreur"); }
+  log(tr(`Page chargée. Navigateur ${mobile ? "mobile" : "de bureau"}, contexte ${isSecureContext ? "sécurisé" : "NON sécurisé (HTTPS ou 127.0.0.1 requis)"}.`,
+    `Page loaded. ${mobile ? "Mobile" : "Desktop"} browser, ${isSecureContext ? "secure" : "NOT secure (HTTPS or 127.0.0.1 required)"} context.`));
+  try { etat.cartes = await (await fetch(FICHIER_CARTES)).json(); log(tr(`${etat.cartes.length} cartes chargées.`, `${etat.cartes.length} cards loaded.`)); }
+  catch { log(tr(`${FICHIER_CARTES} introuvable : seuls les liens collés ou scannés fonctionneront.`, `${FICHIER_CARTES} not found: only pasted or scanned links will work.`), "erreur"); }
 
   await retourAutorisation();
   const enAttente = sessionStorage.getItem(CLE.carte);
@@ -393,7 +401,7 @@ async function demarrer() {
   $("#connexion").addEventListener("click", connexion);
   $("#deconnexion").addEventListener("click", () => {
     localStorage.removeItem(CLE.jeton); etat.player?.disconnect(); etat.player = null; etat.deviceSdk = null;
-    log("Déconnecté."); majConnexion(); majBoutons();
+    log(tr("Déconnecté.", "Logged out.")); majConnexion(); majBoutons();
   });
   document.querySelectorAll("input[name=mode]").forEach((r) => r.addEventListener("change", async () => {
     $("#ligne-appareils").hidden = mode() !== "connect";
@@ -423,7 +431,7 @@ async function demarrer() {
   });
   $("#fermer-message")?.addEventListener("click", () => afficherMessage(""));
   $("#reveler").addEventListener("click", reveler);
-  $("#copier-journal").addEventListener("click", () => navigator.clipboard.writeText($("#journal").textContent).then(() => log("Journal copié.")));
+  $("#copier-journal").addEventListener("click", () => navigator.clipboard.writeText($("#journal").textContent).then(() => log(tr("Journal copié.", "Log copied."))));
   window.addEventListener("hashchange", () => { const id = extraireId(location.hash); if (id && id !== etat.idCourant) choisir(id, "lien"); });
 
   await majConnexion();

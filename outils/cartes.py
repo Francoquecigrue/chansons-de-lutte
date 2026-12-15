@@ -46,19 +46,22 @@ HISTOIRES = RACINE / "data" / "histoires.md"
 DOSSIER_QR = RACINE / "qr"
 DOSSIER_SORTIE = RACINE / "sortie"
 # Textes fixes des cartes, par langue. Pour une autre langue : ajouter une entrée ici,
-# Le nom du jeu, « Charivari », reste en français dans toutes les langues.
 # puis des colonnes <champ>_<langue> dans chansons.csv (ex. contexte_en) ; à défaut, le français est repris.
+# Le nom du jeu, « Charivari », reste en français dans toutes les langues.
 TEXTES = {
     "fr": {"marque": "Charivari", "tardive": "Interprétation tardive", "num": "n°",
            "album": "date d'album, à vérifier", "ecrite": "Écrite en {a}", "interpretee": "Interprétée en {v}",
            "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue",
-           "premiere": "Première partie"},
-    "en": {"marque": "Charivari", "tardive": "Later performance", "num": "No.",
+           "premiere": "Première partie", "guillemets": ("« ", " »"), "incertaine": " ?"},
+    "en": {"marque": "Charivari", "tardive": "Later recording", "num": "No.",
            "album": "album date, to be checked", "ecrite": "Written in {a}", "interpretee": "Performed in {v}",
            "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language",
-           "premiere": "First game"},
+           "premiere": "First game", "guillemets": ("“", "”"), "incertaine": "?"},
 }
-CHAMPS_TRADUITS = ("titre_carte", "titre_traduit", "lieu", "pays", "langue", "cause", "contexte")
+CHAMPS_TRADUITS = ("titre_carte", "titre_traduit", "auteurs", "lieu", "pays", "langue", "cause", "contexte")
+# Champs sans repli sur le français : une case vide veut dire « rien à afficher »
+# (ex. pas de traduction anglaise du titre d'une chanson en anglais).
+SANS_REPLI = ("titre_traduit",)
 LANGUE = "fr"
 T = TEXTES[LANGUE]
 DOSSIER_DRAPEAUX = RACINE / "vendor" / "drapeaux"
@@ -110,10 +113,12 @@ def lire_histoires():
     (remarque interne, non publiée).
     Le reste forme les paragraphes (séparés par une ligne vide).
     """
-    if not HISTOIRES.exists():
+    # Hors français : data/histoires-<langue>.md ; tant qu'il n'existe pas, le site n'affiche pas d'histoire.
+    chemin = HISTOIRES if LANGUE == "fr" else HISTOIRES.with_name(f"histoires-{LANGUE}.md")
+    if not chemin.exists():
         return {}
     histoires, courant = {}, None
-    for ligne in HISTOIRES.read_text(encoding="utf-8").splitlines():
+    for ligne in chemin.read_text(encoding="utf-8").splitlines():
         if ligne.startswith("## "):
             courant = {"lignes": [], "statut": "brouillon", "sources": []}
             histoires[ligne[3:].split()[0]] = courant
@@ -147,7 +152,7 @@ def lire_chansons():
         fr = dict(r)
         if LANGUE != "fr":
             for k in CHAMPS_TRADUITS:
-                if (r.get(f"{k}_{LANGUE}") or "").strip():
+                if (r.get(f"{k}_{LANGUE}") or "").strip() or (k in SANS_REPLI and f"{k}_{LANGUE}" in r):
                     r[k] = r[f"{k}_{LANGUE}"]
         compo = r["annee_composition"].strip()
         enreg = r.get("annee_enregistrement", "").strip()
@@ -315,8 +320,9 @@ def verso(c):
     e = html.escape
     annee_note = f'<div class="alerte">{T["album"]}</div>' if c["annee_source"] != "composition" else ""
     taille = taille_artistes(c["artistes"])
-    annee = c["annee"] + (" ?" if c["annee_incertaine"] else "")
-    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_traduit"] and f"« {c['titre_traduit']} »") if x)
+    annee = c["annee"] + (T["incertaine"] if c["annee_incertaine"] else "")
+    ouvre, ferme = T["guillemets"]
+    sous_titre = " · ".join(x for x in (c["titre_translit"], c["titre_traduit"] and f"{ouvre}{c['titre_traduit']}{ferme}") if x)
     traduction = f'<div class="traduction">{e(sous_titre)}</div>' if sous_titre else ""
     if deux_dates(c):
         # Chanson écrite bien avant cet enregistrement : écriture (auteurs) puis interprétation (artistes).

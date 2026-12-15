@@ -41,6 +41,8 @@ code { font-size: .85em; overflow-wrap: anywhere; }
   background: var(--rouge); color: #fff; padding: .2em .45em .28em; transform: rotate(-3deg); box-shadow: .3rem .3rem 0 var(--noir); }
 .entete h1 a { color: inherit; text-decoration: none; font-weight: inherit; }
 .entete p { margin: 1.1rem auto .6rem; max-width: 40rem; color: var(--gris); }
+/* Lien vers l'autre langue (langue.js) : discret, à côté du bouton Jouer ou sous le titre. */
+#autre-langue { display: inline-block; margin: .6rem .8rem 0; font: 400 .95rem var(--titre); text-transform: uppercase; letter-spacing: .04em; }
 .regles { max-width: 40rem; margin: 0 auto 1rem; text-align: left; }
 .regles summary { cursor: pointer; color: var(--rouge); font: 400 1.1rem var(--titre); text-transform: uppercase; text-align: center; letter-spacing: .03em; }
 

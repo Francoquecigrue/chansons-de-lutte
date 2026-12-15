@@ -20,8 +20,8 @@ function melanger(liste) {
 function nouvellePartie() {
   // Seules les chansons dont l'année d'écriture est connue sont jouables en solo.
   const jouables = etat.cartes.filter((c) => c.annee_source === "composition" && Number.isFinite(anneeNum(c)));
-  if (jouables.length < OBJECTIF + 1) { log("Pas assez de cartes avec une année d'écriture pour jouer en solo.", "erreur"); return; }
-  log(`Solo : ${jouables.length} chansons jouables (année d'écriture connue).`);
+  if (jouables.length < OBJECTIF + 1) { log(tr("Pas assez de cartes avec une année d'écriture pour jouer en solo.", "Not enough cards with a writing year to play solo."), "erreur"); return; }
+  log(tr(`Solo : ${jouables.length} chansons jouables (année d'écriture connue).`, `Solo: ${jouables.length} playable songs (writing year known).`));
   solo.pioche = melanger(jouables);
   solo.ligne = [solo.pioche.pop()]; // carte de départ, révélée
   solo.places = 0;
@@ -29,12 +29,12 @@ function nouvellePartie() {
   solo.dernier = null;
   solo.nouveauRecord = false;
   $("#solo-jeu").hidden = false;
-  log("Solo : nouvelle partie.");
+  log(tr("Solo : nouvelle partie.", "Solo: new game."));
   suivante();
 }
 
 function suivante() {
-  if (!solo.pioche.length) { fin("Plus de cartes dans la pioche."); return; }
+  if (!solo.pioche.length) { fin(tr("Plus de cartes dans la pioche.", "No more cards in the draw pile.")); return; }
   solo.courante = solo.pioche.pop();
   solo.phase = "ecoute";
   etat.idCourant = solo.courante.id;
@@ -61,7 +61,8 @@ function placer(i) {
   } else {
     solo.erreurs++;
   }
-  log(`Solo : carte n° ${c.num} ${juste ? "bien placée" : "mal placée"} (${solo.places}/${OBJECTIF}, ${solo.erreurs} erreur(s)).`);
+  log(tr(`Solo : carte n° ${c.num} ${juste ? "bien placée" : "mal placée"} (${solo.places}/${OBJECTIF}, ${solo.erreurs} erreur(s)).`,
+    `Solo: card No. ${c.num} ${juste ? "right place" : "wrong place"} (${solo.places}/${OBJECTIF}, ${solo.erreurs} mistake(s)).`));
   solo.phase = "resultat";
   solo.dernier = { juste, carte: c };
   if (solo.places >= OBJECTIF) fin();
@@ -92,17 +93,18 @@ function afficherSolo() {
   const record = localStorage.getItem(CLE_RECORD);
   const case_ = (valeur, nom) => el("div", {}, el("b", {}, String(valeur)), el("span", {}, nom));
   $("#solo-score").replaceChildren(...(solo.phase === "attente"
-    ? (record !== null ? [case_(record, "erreurs (record)")] : [])
-    : [case_(`${solo.places}/${OBJECTIF}`, "placées"), case_(solo.erreurs, solo.erreurs > 1 ? "erreurs" : "erreur"),
+    ? (record !== null ? [case_(record, tr("erreurs (record)", "mistakes (record)"))] : [])
+    : [case_(`${solo.places}/${OBJECTIF}`, tr("placées", "placed")),
+       case_(solo.erreurs, tr(solo.erreurs > 1 ? "erreurs" : "erreur", solo.erreurs === 1 ? "mistake" : "mistakes")),
        ...(record !== null ? [case_(record, "record")] : [])]));
-  $("#solo-nouvelle").textContent = solo.phase === "attente" ? "Nouvelle partie" : "Recommencer";
+  $("#solo-nouvelle").textContent = solo.phase === "attente" ? tr("Nouvelle partie", "New game") : tr("Recommencer", "Start again");
 
   const ecoute = solo.phase === "ecoute";
   $("#solo-mystere").hidden = !ecoute;
   $("#solo-tardive").hidden = !(ecoute && solo.courante?.version_tardive);
   $("#solo-aide").textContent = appareilCible()
-    ? "Touchez « Placer ici » à l'endroit où cette chanson se situe dans le temps."
-    : "Ouvrez les Réglages pour vous connecter et choisir où jouer le son.";
+    ? tr("Touchez « Placer ici » à l'endroit où cette chanson se situe dans le temps.", "Tap \"Place here\" where this song belongs in time.")
+    : tr("Ouvrez les Réglages pour vous connecter et choisir où jouer le son.", "Open Settings to log in and choose where to play the sound.");
 
   // Résultat de la dernière carte, avec son histoire.
   const res = $("#solo-resultat");
@@ -110,15 +112,16 @@ function afficherSolo() {
   if ((solo.phase === "resultat" || solo.phase === "fini") && solo.dernier) {
     const { juste, carte } = solo.dernier;
     res.append(el("div", { class: juste ? "verdict juste" : "verdict faux" },
-      juste ? "Bien placée !" : `Raté : elle date de ${carte.annee}.`));
-    if (!juste) res.append(el("p", { class: "etat" }, "La carte est défaussée."));
+      juste ? tr("Bien placée !", "Right place!") : tr(`Raté : elle date de ${carte.annee}.`, `Missed: it dates from ${carte.annee}.`)));
+    if (!juste) res.append(el("p", { class: "etat" }, tr("La carte est défaussée.", "The card is discarded.")));
     res.append(ficheCarte(carte));
   }
   if (solo.phase === "fini") {
     const gagne = solo.places >= OBJECTIF;
     res.prepend(el("div", { class: "verdict fin" },
-      gagne ? `Partie terminée : 10 chansons classées avec ${solo.erreurs} erreur${solo.erreurs > 1 ? "s" : ""}.` : solo.raison || "Partie terminée.",
-      solo.nouveauRecord ? el("div", {}, "Nouveau record !") : null));
+      gagne ? tr(`Partie terminée : 10 chansons classées avec ${solo.erreurs} erreur${solo.erreurs > 1 ? "s" : ""}.`, `Game over: 10 songs placed with ${solo.erreurs} mistake${solo.erreurs === 1 ? "" : "s"}.`)
+        : solo.raison || tr("Partie terminée.", "Game over."),
+      solo.nouveauRecord ? el("div", {}, tr("Nouveau record !", "New record!")) : null));
   }
   res.hidden = !res.childNodes.length;
   $("#solo-suivante").hidden = solo.phase !== "resultat";
@@ -127,7 +130,7 @@ function afficherSolo() {
   const ol = $("#solo-ligne");
   ol.replaceChildren();
   const fente = (i) => el("li", { class: "fente" },
-    el("button", { type: "button", class: "secondaire", onclick: () => placer(i) }, "Placer ici"));
+    el("button", { type: "button", class: "secondaire", onclick: () => placer(i) }, tr("Placer ici", "Place here")));
   solo.ligne.forEach((c, i) => {
     if (ecoute) ol.append(fente(i));
     const nouveau = solo.dernier?.juste && solo.dernier.carte === c && solo.phase !== "ecoute";

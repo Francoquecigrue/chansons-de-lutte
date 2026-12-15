@@ -10,14 +10,14 @@ function blocBonus(c) {
   };
   const ligne = (cls, code, txt) => { const s = n("span", cls); s.append(drapeau(code), txt); return s; };
   const lieu = n("div", "case-bonus");
-  lieu.append(n("span", "etiquette", "Lieu"));
+  lieu.append(n("span", "etiquette", tr("Lieu", "Place")));
   if (c.lieu && c.pays && c.lieu !== c.pays) {
     lieu.append(ligne("valeur", c.drapeau_lieu, c.lieu), ligne("sous", c.drapeau_pays, c.pays));
   } else {
     lieu.append(ligne("valeur", c.lieu ? c.drapeau_lieu : c.drapeau_pays, c.lieu || c.pays || "—"));
   }
   const langue = n("div", "case-bonus");
-  langue.append(n("span", "etiquette", "Langue"), n("span", "valeur", c.langue || "—"));
+  langue.append(n("span", "etiquette", tr("Langue", "Language")), n("span", "valeur", c.langue || "—"));
   const b = n("div", "bonus");
   b.append(lieu, langue);
   return b;
@@ -28,6 +28,7 @@ const deuxDates = (c) => c.annee_source === "composition" &&
   (c.version_tardive || Boolean(c.annee_version && c.annee_version !== c.annee));
 
 // Interprète ; ou, pour une interprétation tardive, « Écrite en X · auteurs » puis « Interprétée en Y · artistes ».
+// La fonction tr() vient de langue.js.
 function blocPersonnes(c) {
   const d = document.createElement("div");
   if (!deuxDates(c)) { d.className = "artistes"; d.textContent = c.artistes; return d; }
@@ -37,8 +38,8 @@ function blocPersonnes(c) {
     const q = document.createElement("strong"); q.textContent = `${ico} ${quand}`;
     l.append(q, qui ? ` · ${qui}` : ""); d.append(l);
   };
-  ligne("✍", `Écrite en ${c.annee}`, c.auteurs);
-  ligne("🎤", c.annee_version ? `Interprétée en ${c.annee_version}` : "Interprétée plus tard", c.artistes);
+  ligne("✍", tr(`Écrite en ${c.annee}`, `Written in ${c.annee}`), c.auteurs);
+  ligne("🎤", c.annee_version ? tr(`Interprétée en ${c.annee_version}`, `Performed in ${c.annee_version}`) : tr("Interprétée plus tard", "Performed later"), c.artistes);
   return d;
 }
 
