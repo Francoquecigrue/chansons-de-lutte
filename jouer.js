@@ -124,7 +124,7 @@ function chargerSdk() {
   if (mobile) log("Navigateur mobile : Spotify ne prend pas en charge le Web Playback SDK sur mobile. Utiliser le mode « appareil Spotify ».");
   window.onSpotifyWebPlaybackSDKReady = () => {
     log("SDK chargé, création du lecteur…");
-    const player = new Spotify.Player({ name: "Chansons de lutte (test)", getOAuthToken: (cb) => jeton().then(cb), volume: 0.8 });
+    const player = new Spotify.Player({ name: "Charivari (test)", getOAuthToken: (cb) => jeton().then(cb), volume: 0.8 });
     etat.player = player;
     player.addListener("ready", ({ device_id }) => {
       // Le SDK se reconnecte à chaque renouvellement du jeton (toutes les heures) :
@@ -161,7 +161,7 @@ function masquerMediaSession() {
   if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
   const m = navigator.mediaSession.metadata;
   if (m && m.title && m.title !== "Chanson mystère") log("Le navigateur exposait des métadonnées du titre aux contrôles système : remplacées.");
-  if (!m || m.title !== "Chanson mystère") navigator.mediaSession.metadata = new MediaMetadata({ title: "Chanson mystère", artist: "Chansons de lutte" });
+  if (!m || m.title !== "Chanson mystère") navigator.mediaSession.metadata = new MediaMetadata({ title: "Chanson mystère", artist: "Charivari" });
 }
 
 async function listerAppareils() {
