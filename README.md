@@ -112,7 +112,7 @@ Les deux versions coexistent : le français reste la référence, l'anglais est 
 - `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf`.
 - Cartes règles : `data/regles-en.md`, puis `python3 outils/regles.py --langue en` (`sortie/regles-en.pdf`). Le QR code mène à `jouer.html?lang=en`.
 - Site : `langue.js` choisit la langue (`?lang=en`, gardée dans le navigateur ; lien « English / Français » dans l'en-tête) et charge `cartes-en.json`. Textes fixes des pages en attributs `data-en` ; dans le code, `tr("français", "English")`.
-- Restent à traduire : les histoires (`data/histoires.md`). En anglais, le site n'en affiche aucune tant que `data/histoires-en.md` n'existe pas (même format).
+- Histoires : `data/histoires-en.md`, traduction de `data/histoires.md` au même format (114 textes, statut et sources repris ; les notes internes restent dans le fichier français). Toute correction d'une histoire française est à reporter dans le fichier anglais.
 
 ## Générer les cartes
 
