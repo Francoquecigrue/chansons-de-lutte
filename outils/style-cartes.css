@@ -2,7 +2,7 @@
    Polices : Anton et Archivo Narrow (SIL OFL 1.1, vendor/polices), intégrées au HTML par cartes.py. */
 body{font-family:'Archivo Narrow','Noto Sans',sans-serif}
 .recto{color:#111;justify-content:center;gap:3mm}
-.recto .marque{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:8.5mm;letter-spacing:.2mm;line-height:.95;text-align:center;background:#c8102e;color:#fff;padding:1.2mm 3mm 1.6mm;transform:rotate(-3deg);box-shadow:1.2mm 1.2mm 0 #111}
+.recto .marque{font-family:Anton,'Noto Sans','DejaVu Sans',sans-serif;font-weight:400;font-size:12mm;letter-spacing:.9mm;line-height:.95;text-align:center;background:#c8102e;color:#fff;padding:1.4mm 4.5mm 2mm;transform:rotate(-3deg);box-shadow:1.2mm 1.2mm 0 #111}
 .recto .qr{width:50mm;height:50mm}
 .recto .bas{min-height:0}
 .recto .tardive{border:0;border-radius:0;background:#111;color:#fff;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.3mm;text-transform:uppercase}

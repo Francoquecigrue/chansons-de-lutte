@@ -1,4 +1,4 @@
-# Chansons de lutte
+# Charivari
 
 Jeu de cartes musical sur des chansons de lutte du monde entier : chaque carte porte au recto un QR code renvoyant à un titre Spotify. Au verso figurent l'année, le titre, l'interprète, le lieu, la langue et un court contexte. Les joueurs écoutent, devinent l'année et placent la carte sur leur ligne du temps.
 

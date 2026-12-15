@@ -46,13 +46,14 @@ HISTOIRES = RACINE / "data" / "histoires.md"
 DOSSIER_QR = RACINE / "qr"
 DOSSIER_SORTIE = RACINE / "sortie"
 # Textes fixes des cartes, par langue. Pour une autre langue : ajouter une entrée ici,
+# Le nom du jeu, « Charivari », reste en français dans toutes les langues.
 # puis des colonnes <champ>_<langue> dans chansons.csv (ex. contexte_en) ; à défaut, le français est repris.
 TEXTES = {
-    "fr": {"marque": "Chansons de lutte", "tardive": "Interprétation tardive", "num": "n°",
+    "fr": {"marque": "Charivari", "tardive": "Interprétation tardive", "num": "n°",
            "album": "date d'album, à vérifier", "ecrite": "Écrite en {a}", "interpretee": "Interprétée en {v}",
            "interpretee_tard": "Interprétée plus tard", "lieu": "Lieu", "langue": "Langue",
            "premiere": "Première partie"},
-    "en": {"marque": "Protest songs", "tardive": "Later performance", "num": "No.",
+    "en": {"marque": "Charivari", "tardive": "Later performance", "num": "No.",
            "album": "album date, to be checked", "ecrite": "Written in {a}", "interpretee": "Performed in {v}",
            "interpretee_tard": "Performed later", "lieu": "Place", "langue": "Language",
            "premiere": "First game"},
