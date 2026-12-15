@@ -1,3 +1,4 @@
 qrcode>=7.4
 pillow
 pypdf>=4
+fonttools  # seulement pour outils/polices.py et la vérification des caractères

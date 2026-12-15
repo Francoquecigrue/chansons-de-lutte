@@ -64,7 +64,7 @@ La chanson raconte les journées de mai 1937 à Barcelone : pendant la guerre ci
 statut: brouillon
 sources: https://savethemusic.com/?p=19850 ; https://en.wikipedia.org/wiki/Mordechai_Gebirtig
 
-« La marche des chômeurs » est une chanson en yiddish de Mordkhe Gebirtig, charpentier et poète du quartier juif de Cracovie, écrite en 1938 dans la Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain.
+« La marche des chômeurs » est une chanson en yiddish de Mordkhe Gebirtig, menuisier et poète du quartier juif de Cracovie, écrite en 1938 dans la Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain.
 
 Gebirtig a été tué dans le ghetto de Cracovie en 1942. Ses chansons sont devenues un patrimoine de la culture ouvrière yiddish. La chanteuse norvégienne Bente Kahan les a enregistrées dans son album « Farewell Cracow ».
 
@@ -88,10 +88,9 @@ note: à vérifier : le contexte précis de l'écriture.
 statut: brouillon
 sources: https://www.ildeposito.org/canti/2803/pdf/testo
 
-Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.
+Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est signée J. Clozel et dédiée à Pèire Bertas, professeur marseillais révoqué pour ses idées socialistes et fédéralistes.
 
-Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc.
-note: auteur et contenu à confirmer ; ildeposito.org est bloqué par le réseau de la session de recherche.
+Retrouvée par le journaliste Claude Barsotti, mise en musique par le chanteur marseillais Manu Théron, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc.
 
 ## 0A6nzrnr0lUreHRTx3fRru · Hasta siempre — Carlos Puebla
 statut: brouillon
@@ -145,8 +144,9 @@ Billie Holiday la chante à partir de 1939 au Café Society de New York ; sa mai
 
 ## 5R2hZPXRuw06PUltadE4Ub · Le Déserteur — Boris Vian
 statut: brouillon
+sources: https://data.bnf.fr/14720865/boris_vian_le_deserteur/ ; https://indochine.uqam.ca/fr/le-dictionnaire/1541-vian-boris-19201959.html
 
-Écrite par Boris Vian en 1954, au moment de la défaite française à Diên Biên Phu, en Indochine. Le narrateur écrit au président de la République pour refuser de partir à la guerre. Pendant la guerre d'Algérie, la chanson est interdite à la radio.
+Écrite par Boris Vian en février 1954, pendant la bataille de Diên Biên Phu, en Indochine, et créée par Mouloudji au Théâtre de l'Œuvre le 7 mai 1954, jour de la chute du camp retranché. Le narrateur écrit au président de la République pour refuser de partir à la guerre. À la demande de Mouloudji, Vian modifie la fin : le déserteur promet de ne pas être armé. La commission de la radio interdit sa diffusion jusqu'en 1962, pendant toute la guerre d'Algérie.
 
 Devenue un hymne pacifiste, elle est reprise dans le monde entier, notamment par les opposants à la guerre du Viêt Nam aux États-Unis.
 
@@ -212,18 +212,19 @@ La chanson tourne dans les cortèges des grèves et manifestations syndicales qu
 
 ## 2dOMGYKzJpnlFJRSa8dvwL · Grândola, Vila Morena — José Afonso
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Gr%C3%A2ndola,_Vila_Morena ; https://www.rtp.pt/noticias/estorias/grandola-a-cancao-que-a-censura-deixou-passar_n730159
+sources: https://en.wikipedia.org/wiki/Gr%C3%A2ndola,_Vila_Morena ; https://www.rtp.pt/noticias/estorias/grandola-a-cancao-que-a-censura-deixou-passar_n730159 ; https://globalvoices.org/2013/02/27/portugal-2m-grandola-protest/
 
 En mai 1964, José « Zeca » Afonso chante pour la société ouvrière musicale de Grândola, au sud du Portugal, alors sous la dictature de l'Estado Novo. Il lui dédie ensuite ce poème sur la fraternité des ouvriers, « c'est le peuple qui commande », qu'il enregistre en 1971 et que la censure laisse passer.
 
-Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui déclenchent la révolution des Œillets et renversent la dictature. Elle a été rechantée dans les manifestations contre l'austérité en 2012-2013.
+Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui déclenchent la révolution des Œillets et renversent la dictature. Elle a été rechantée dans les manifestations contre l'austérité en 2013, à commencer par le Parlement le 15 février 2013, où des manifestants l'entonnent pour interrompre le Premier ministre Passos Coelho.
 
 ## 25u53mEJMoUkHcBWYavOVT · Asimbonanga (Mandela) — Johnny Clegg, Savuka
 statut: brouillon
+sources: https://www.rollingstone.com/music/music-news/johnny-clegg-dead-at-66-860453/
 
 « Nous ne l'avons pas vu » : en 1987, Nelson Mandela est en prison depuis 1962 et son image est interdite en Afrique du Sud. Johnny Clegg, chanteur blanc qui joue avec des musiciens noirs malgré l'apartheid, lui dédie cette chanson en zoulou et en anglais, qui cite aussi d'autres militants tués.
 
-Interdite par le régime, elle fait le tour du monde. En 1997, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante.
+Interdite par le régime, elle fait le tour du monde. En 1999, lors d'un concert à Francfort, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante.
 
 ## 09laSLQxhzSksqWaYmY53j · The Wearing of the Green — The Wolfe Tones
 statut: brouillon
@@ -312,11 +313,11 @@ Il reste aujourd'hui l'hymne le plus connu du mouvement libertaire dans le monde
 
 ## 6IJIKoKYv71iF16hUiCg8i · Cinturini — Lucilla Galeazzi
 statut: brouillon
-sources: https://www.ildeposito.org/canti/615/pdf/testo
+sources: https://www.ildeposito.org/canti/615/pdf/testo ; https://www.exploring-umbria.com/en/?p=3562
 
-Chanson en dialecte de Terni, écrite par Lucilla Galeazzi et Valentino Paparelli. Elle raconte les ouvrières de la filature de jute ouverte à Terni au début du XXe siècle par l'ingénieur Centurini, dont le nom était déformé en « Cinturini » dans le parler local.
+Chant en dialecte de Terni sur les ouvrières de la filature de jute ouverte à Terni en 1886 par l'industriel Centurini, dont le nom était déformé en « Cinturini » dans le parler local.
 
-Lucilla Galeazzi, née à Terni en 1950, a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville industrielle.
+Il est enregistré par Lucilla Galeazzi et Valentino Paparelli ; son origine exacte (chant d'usine recueilli ou création récente) n'est pas établie. Lucilla Galeazzi, née à Terni en 1950, a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville industrielle.
 note: année d'écriture inconnue.
 
 ## 5IhvrGqi5fRkBKprD3mijC · El payandé — Lucha Reyes
@@ -384,9 +385,9 @@ Le duo chante la colère des quartiers pauvres et se moque du pouvoir de Nasser 
 
 ## 4aDCdCD9rfUoQ6FlWCF6nd · 임을 위한 행진곡 (Marche pour le bien-aimé) — 노래를 찾는 사람들
 statut: brouillon
-sources: https://mobile.newsis.com/view/NISX20200516_0001027045 ; https://www.khan.co.kr/article/201705181603001/amp
+sources: https://mobile.newsis.com/view/NISX20200516_0001027045 ; https://www.khan.co.kr/article/201705181603001/amp ; https://en.wikipedia.org/wiki/March_for_the_Beloved
 
-En mai 1980, l'armée écrase dans le sang le soulèvement démocratique de Gwangju. En 1982, l'écrivain Hwang Sok-yong écrit les paroles à partir d'un poème composé en prison par le militant Baek Ki-wan, et l'étudiant Kim Jong-ryul compose la musique, pour un spectacle célébrant le « mariage posthume » de Yoon Sang-won, tué à Gwangju, et de la militante ouvrière Park Gi-sun.
+En mai 1980, l'armée écrase dans le sang le soulèvement démocratique de Gwangju. En 1981, l'écrivain Hwang Sok-yong écrit les paroles à partir d'un poème composé en prison par le militant Baek Ki-wan, et l'étudiant Kim Jong-ryul compose la musique, pour un spectacle célébrant le « mariage posthume » de Yoon Sang-won, tué à Gwangju, et de la militante ouvrière Park Gi-sun.
 
 Enregistrée officiellement en 1991 par le collectif Noraereul Chatneun Saramdeul, elle devient l'hymne du mouvement démocratique sud-coréen et se chante chaque année à la commémoration de Gwangju. Elle a été reprise dans d'autres luttes en Asie, notamment à Hong Kong.
 
@@ -400,9 +401,12 @@ sources: https://en.wikipedia.org/wiki/Ey_Req%C3%AEb ; https://en.wikipedia.org/
 
 ## 5QOLYYcJHuMBUNHjpshCxV · Bandera — Canta U Populu Corsu
 statut: brouillon
+sources: https://www.chartsinfrance.net/Canta-U-Populo-Corsu/albums-singles.html ; https://www.discogs.com/release/5920528-Canta-U-Populu-Corsu-Rinvivisce
 
-Canta U Populu Corsu, fondé au début des années 1970, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses, liée à la montée du mouvement nationaliste.
-note: sujet de « Bandera » non trouvé par la recherche web.
+Canta U Populu Corsu, fondé au début des années 1970, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses, liée à la montée du mouvement nationaliste. Le groupe remet à l'honneur les polyphonies et chante en corse, alors marginalisé à l'école.
+
+« Bandera » paraît en 2001 sur l'album « Rinvivisce » (la piste de la carte vient de la compilation « Antulugia », 2015). Elle chante le drapeau corse à tête de Maure, adopté par Pascal Paoli en 1755.
+note: date = première parution attestée (Rinvivisce, 2001) ; auteur du texte non trouvé.
 
 ## 4tCmDV359N1JIJ10BP3T9d · Nkosi Sikelel' iAfrika — Dumisani Ma-Afrika!
 statut: brouillon
@@ -434,9 +438,10 @@ Vue des dizaines de millions de fois en deux jours, la chanson devient l'hymne d
 
 ## 0ApurVd4mTOSaiYksHC71q · పొడుస్తున్న పొద్దు — Jadala Ramesh
 statut: brouillon
-note: titre probablement repris de « Podusthunna Poddu Meeda » de Gaddar (2011) : attribution à vérifier
+sources: https://en.wikipedia.org/wiki/Jai_Bolo_Telangana ; https://en.wikipedia.org/wiki/Gaddar
+note: les titres diffèrent (« Podustunna Poddunadugu » ≠ « Podusthunna Poddu Meeda ») ; Jadala Ramesh est surtout chanteur de dévotion : contenu de la piste non documenté, remplacement par la chanson de Gaddar proposé.
 
-Chant folk en télougou interprété par Jadala Ramesh. Le titre reprend celui d'un chant célèbre du mouvement pour le Telangana, attribué au chanteur révolutionnaire Gaddar.
+Chant folk en télougou interprété par Jadala Ramesh, paru en single en 2023. Son titre fait écho à « Podusthunna Poddu Meeda », chant de Gaddar devenu un hymne du mouvement pour le Telangana (film « Jai Bolo Telangana », 2011).
 
 Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier.
 
@@ -465,9 +470,9 @@ Clément devient communard. En 1882, il dédie la chanson à Louise, une ambulan
 
 ## 2cCkoE9Y52cfxXT3PJk7wT · Gloire au 17e — Montéhus
 statut: brouillon
-sources: https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907
+sources: https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907 ; https://www.etudesheraultaises.fr/wp-content/uploads/1973-1-03-a-propos-de-la-revolte-des-vignerons-de-1907.pdf
 
-En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. À Béziers, le 20 juin, les soldats du 17e régiment d'infanterie, recrutés sur place, se mutinent et refusent de tirer sur la foule.
+En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. Après les tirs meurtriers de Narbonne, le 20 juin au soir, les soldats du 17e régiment d'infanterie, recrutés dans la région et cantonnés à Agde, se mutinent et marchent sur Béziers plutôt que de tirer sur la foule.
 
 Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste.
 
@@ -512,11 +517,11 @@ Bragg joue dans des concerts de soutien aux familles de grévistes. La chanson d
 
 ## 2WVge5wMPAEwa17DVP3WA5 · Sonny's Lettah — Linton Kwesi Johnson
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Sonny%27s_Lettah
+sources: https://en.wikipedia.org/wiki/Sonny%27s_Lettah ; https://poetryarchive.org/?p=3669
 
-Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère a été tué en prison après une arrestation au titre de la « sus law ».
+Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère Jim a été battu à mort par des policiers lors d'une arrestation au titre de la « sus law » et, pour l'avoir défendu, Sonny est accusé de meurtre.
 
-Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en 1981, après les émeutes de Brixton.
+Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en août 1981 (Criminal Attempts Act), quelques mois après les émeutes de Brixton.
 
 ## 2ACMWl2uBOK14qhLCVY1n2 · The Freedom Come-All-Ye — Hamish Henderson
 statut: brouillon
@@ -590,11 +595,11 @@ En 1986, la chanteuse Iqbal Bano le chante à Lahore devant une foule immense, v
 
 ## 2wUO0qAbOldULbFt1hXXLL · আমার ভাইয়ের রক্তে রাঙানো — Abdul Gaffar Choudhury
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano
+sources: https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano ; https://en.wikipedia.org/wiki/Abdul_Latif_(musician)
 
 En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca.
 
-Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.
+Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Abdul Latif, puis par Altaf Mahmud, dont l'air est chanté aujourd'hui. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.
 
 ## 4uZrEi9OP8VW1LbBRl61fd · 島嶼天光 — Fire EX.
 statut: brouillon
@@ -624,7 +629,7 @@ Malgré ce sens amer, « Mury » devient en 1980 l'hymne officieux du syndicat S
 statut: brouillon
 sources: https://en.wikipedia.org/wiki/Modlitba_pro_Martu
 
-Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : que le gouvernement de ton peuple te revienne.
+Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : « le gouvernement de tes affaires te reviendra, ô peuple ».
 
 La chanson est interdite et Kubišová, signataire de la Charte 77, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours.
 
@@ -654,9 +659,9 @@ Avec « Bella ciao », c'est le grand chant de la Résistance italienne, plus ma
 
 ## 3JvrelQ6lXF8Z3GnMRSiQF · Contessa — Paolo Pietrangeli
 statut: brouillon
-sources: https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli)
+sources: https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli) ; https://www.rockit.it/news/pietrangeli-racconta-contessa
 
-Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966 après avoir entendu des bourgeois se plaindre d'une grève ouvrière.
+Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966, pendant l'occupation de l'université de Rome, après avoir entendu dans un café des bourgeois se plaindre d'une grève ouvrière.
 
 Le refrain appelle les ouvriers à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années suivantes.
 
@@ -670,9 +675,9 @@ Le 24 avril 1974 à 22 h 55, sa diffusion sur une radio de Lisbonne sert de prem
 
 ## 0vJWiAk6lOEsYEwF4pyZLf · ¡Me gritaron negra! — Victoria Santa Cruz
 statut: brouillon
-note: année à vérifier
+sources: https://en.wikipedia.org/wiki/Victoria_Santa_Cruz
 
-Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à sept ans, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.
+Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à cinq ans à peine, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.
 
 Ce poème scandé, accompagné de percussions et d'un chœur, est devenu un texte de référence contre le racisme en Amérique latine.
 
@@ -716,9 +721,9 @@ Avec « Gula Gula » (1989), elle appelle à écouter la voix des ancêtres et �
 
 ## 1S29RfjpARVjPc3qafRZSL · Đelem, đelem — Jarko Jovanović
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Gelem,_Gelem
+sources: https://en.wikipedia.org/wiki/Gelem,_Gelem ; https://secondhandsongs.com/work/167179/versions
 
-Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1969 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).
+Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1949 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).
 
 En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge.
 
@@ -757,12 +762,12 @@ Il devient l'un des chants les plus repris de la révolution de 1905, puis de ce
 
 ## 277rtLKNLyqm5cx1tvlMBU · قسما — Algeria Allstars
 statut: brouillon
-sources: https://fr.wikipedia.org/wiki/Kassaman
+sources: https://fr.wikipedia.org/wiki/Kassaman ; https://en.wikipedia.org/wiki/Moufdi_Zakaria ; https://en.wikipedia.org/wiki/Kassaman
 note: vérifier que cette version est chantée (sinon choisir une autre piste)
 
-Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » en 1955 dans la prison de Barberousse à Alger, où les Français l'ont enfermé au début de la guerre d'indépendance. Le texte sort clandestinement de la prison.
+Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » dans la prison de Barberousse à Alger, où les autorités françaises l'enferment le 19 avril 1956, pendant la guerre d'indépendance. Certaines sources datent le texte d'avril 1955, ce qui ne concorde pas avec la date de son arrestation. Le texte sort clandestinement de la prison.
 
-Mis en musique par l'Égyptien Mohamed Fawzi, il devient le chant du FLN puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France.
+Mis en musique par l'Égyptien Mohamed Fawzi (1957), il devient le chant du FLN puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France.
 
 ## 3aGU0SQ05rKVm0hX52yYub · À bas l'État policier — Dominique Grange, Accordzéâm
 statut: brouillon
@@ -791,11 +796,12 @@ Le 4 novembre 1995, à la fin d'un grand rassemblement pour la paix à Tel-Aviv,
 
 ## 0nITh1pXAthtYxfl4nwiLK · Kalfou Danjere — Boukman Eksperyans
 statut: brouillon
+sources: https://www.encyclopedia.com/education/dictionaries-thesauruses-pictures-and-press-releases/boukman-esperyans
 note: vérifier que la piste est bien celle de Boukman Eksperyans
 
 Boukman Eksperyans, groupe de « mizik rasin » qui mêle rythmes vodou et rock, porte le nom d'un prêtre vodou de la révolte des esclaves de 1791.
 
-Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio, et le groupe est menacé.
+Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio, et le groupe est menacé. En 1993, à Port-au-Prince, des soldats l'empêchent de la jouer en concert ; quand le public la chante, il est dispersé au gaz lacrymogène.
 
 ## 0uV5k4guT9K6hBRR73Md7P · Bury My Heart at Wounded Knee — Buffy Sainte-Marie
 statut: brouillon
@@ -815,18 +821,18 @@ Le chant parle de la terre riche et du peuple pauvre. Il est chanté dans les ma
 ## 4dovvvSA1ImJfHvbxb1wgE · Clandestino — Manu Chao
 statut: brouillon
 
-Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « Ma vie va derrière moi, à Paris un clandestin, illégal ».
+Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « On m'appelle le clandestin, parce que je n'ai pas de papiers ».
 
 Elle sort au moment de l'occupation de l'église Saint-Bernard (1996) et des mouvements de sans-papiers en France, et devient un hymne altermondialiste.
 
 ## 4LATmdLm6VtLmhIMfsdeRT · Douce France — Carte de Séjour
 statut: brouillon
-sources: https://fr.wikipedia.org/wiki/Douce_France_(chanson)
+sources: https://fr.wikipedia.org/wiki/Douce_France_(chanson) ; https://en.wikipedia.org/wiki/Carte_de_S%C3%A9jour
 note: date principale = texte de Trenet (1943)
 
 Charles Trenet écrit « Douce France » en 1943. En 1986, Carte de Séjour, groupe lyonnais de Rachid Taha, la reprend avec des sonorités arabes : chantée par des enfants d'immigrés algériens, la chanson devient ironique.
 
-Le single sort trois ans après la Marche pour l'égalité et contre le racisme de 1983, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française. Le disque est distribué aux députés de l'Assemblée nationale. La radio en diffuse peu.
+Le single sort trois ans après la Marche pour l'égalité et contre le racisme de 1983, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française. Le groupe l'avait créée le 15 juin 1985 au grand concert antiraciste de la place de la Concorde.
 
 ## 6WgBIPHwkQhCqMNnR5hQCN · Streets of Philadelphia — Bruce Springsteen
 statut: brouillon
@@ -868,9 +874,9 @@ En juillet 2015, des manifestants scandent le refrain à Cleveland après une in
 
 ## 1CtAzw53AIXKjAemxy4b1j · Beds Are Burning — Midnight Oil
 statut: brouillon
-sources: https://en.wikipedia.org/wiki/Beds_Are_Burning
+sources: https://en.wikipedia.org/wiki/Beds_Are_Burning ; https://www.songfacts.com/facts/midnight-oil/beds-are-burning
 
-En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le groupe Warumpi Band. Le chanteur Peter Garrett, militant écologiste, écrit ensuite « Beds Are Burning » sur le retour du peuple Pintupi sur ses terres.
+En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le groupe Warumpi Band. Peter Garrett, Rob Hirst et Jim Moginie écrivent ensuite « Beds Are Burning » sur le retour du peuple Pintupi sur ses terres.
 
 La chanson exige la restitution des terres. Aux Jeux olympiques de Sydney en 2000, le groupe la joue en tenues noires marquées « SORRY », car le gouvernement refuse de présenter des excuses aux générations volées.
 
@@ -885,9 +891,8 @@ En 2026, le chant se répand dans les manifestations en France, porté par des f
 
 ## 2QeXE7VANITGADMRrmnEjc · Ermutigung — Wolf Biermann
 statut: brouillon
-sources: https://de.wikipedia.org/wiki/Wolf_Biermann ; https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns
-note: date d'écriture (1966, dédiée à Peter Huchel) à confirmer
+sources: https://de.wikipedia.org/wiki/Wolf_Biermann ; https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns ; https://www.dla-marbach.de/en/catalogue/find/opac/id/AK01843605/
 
-Wolf Biermann, communiste passé à l'Ouest enfant pour vivre en RDA, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.
+Wolf Biermann, communiste né à Hambourg, installé en RDA à 16 ans, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. En 1966, il écrit « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.
 
 En novembre 1976, autorisé exceptionnellement à chanter à Cologne, il est déchu de sa nationalité est-allemande et ne peut plus rentrer. Une centaine d'artistes de RDA protestent, et beaucoup sont ensuite poussés à l'exil. Cette expulsion marque une rupture entre le régime et une partie des intellectuels.

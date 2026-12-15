@@ -69,6 +69,14 @@ DOSSIER_ICONES = RACINE / "vendor" / "icones"
 DOSSIER_POLICES = RACINE / "vendor" / "polices"
 POLICES = [("Anton", 400, "Anton-Regular.ttf"), ("Archivo Narrow", 400, "ArchivoNarrow-Regular.ttf"),
            ("Archivo Narrow", 700, "ArchivoNarrow-Bold.ttf")]
+# Anton et Archivo Narrow contiennent quelques lettres grecques isolées (Σ, Δ, Ω, π, μ) :
+# on leur retire le grec pour qu'un titre grec soit entièrement composé dans la police grecque.
+PLAGE_LATIN = "U+0000-036F, U+0400-10FFFF"
+# Autres écritures : polices fabriquées par outils/polices.py, déclarées sous les mêmes noms
+# de famille (Anton pour le rôle « titre », Archivo Narrow pour le texte) avec un unicode-range.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from polices import ECRITURES, non_couverts  # noqa: E402
+ROLES_POLICES = [("Anton", 400, "titre"), ("Archivo Narrow", 400, "texte-400"), ("Archivo Narrow", 700, "texte-700")]
 STYLE_CARTES = RACINE / "outils" / "style-cartes.css"
 ICONES_CAUSES = json.loads((RACINE / "outils" / "causes.json").read_text(encoding="utf-8"))
 
@@ -293,6 +301,11 @@ def typo(texte):
     return re.sub(r"« ", "«\u202f", texte)
 
 
+def lang_titre(c):
+    """Attribut lang du titre : en grec, la mise en capitales (text-transform) doit retirer les accents."""
+    return ' lang="el"' if re.search("[\u0370-\u03ff\u1f00-\u1fff]", c["titre"]) else ""
+
+
 def verso(c):
     e = html.escape
     annee_note = f'<div class="alerte">{T["album"]}</div>' if c["annee_source"] != "composition" else ""
@@ -329,7 +342,7 @@ def verso(c):
              f'<span class="valeur">{e(c["langue"]) or "—"}</span></div>')
     return f"""<div class="carte verso">
   <div class="annee">{e(annee)}</div>{annee_note}
-  <div class="titre" style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{traduction}
+  <div class="titre"{lang_titre(c)} style="font-size:{taille_titre(c['titre'])}mm">{e(c['titre'])}{explicite}</div>{traduction}
   {personnes}
   <div class="bonus">{bonus}</div>
   <div class="contexte">{e(typo(c['contexte']))}</div>
@@ -358,10 +371,13 @@ def fond_qr():
 
 def css_affiche():
     """Polices intégrées en base64 (le HTML reste autonome) + style de la direction graphique."""
-    faces = "".join(
-        f"@font-face {{ font-family: '{fam}'; font-weight: {poids}; "
-        f"src: url(data:font/ttf;base64,{base64.b64encode((DOSSIER_POLICES / f).read_bytes()).decode()}) format('truetype'); }}\n"
-        for fam, poids, f in POLICES)
+    def face(fam, poids, chemin, plage):
+        donnees = base64.b64encode(chemin.read_bytes()).decode()
+        return (f"@font-face {{ font-family: '{fam}'; font-weight: {poids}; "
+                f"src: url(data:font/ttf;base64,{donnees}) format('truetype'); unicode-range: {plage}; }}\n")
+    faces = "".join(face(fam, poids, DOSSIER_POLICES / f, PLAGE_LATIN) for fam, poids, f in POLICES)
+    faces += "".join(face(fam, poids, DOSSIER_POLICES / "ecritures" / f"{ecriture}-{role}.ttf", plage)
+                     for ecriture, plage in ECRITURES.items() for fam, poids, role in ROLES_POLICES)
     fond = f".recto {{ background: #fff url({fond_qr()}) 0 0/100% 100% no-repeat; }}\n"
     return "\n" + faces + fond + STYLE_CARTES.read_text(encoding="utf-8")
 
@@ -531,6 +547,10 @@ def main():
     sans_compo = sum(1 for c in cartes if c["annee_source"] != "composition")
     if sans_compo:
         print(f"Attention : {sans_compo} cartes sans année de composition (année d'album affichée, exclues du mode solo).")
+    manquants = non_couverts([json.dumps(cartes, ensure_ascii=False)])
+    if manquants:
+        print(f"Attention : caractères sans police embarquée ({''.join(sorted(manquants))}) : "
+              "relancer outils/polices.py.")
     print(f"{sum(1 for c in cartes if c['premiere_partie'])} cartes marquées « première partie » (étoile).")
     print(f"{sum(1 for c in cartes if c['version_tardive'])} cartes marquées « interprétation tardive » (écart ≥ {ECART_TARDIF} ans).")
 
