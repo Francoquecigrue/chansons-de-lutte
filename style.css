@@ -1,8 +1,31 @@
 /* Direction « affiche » rouge et noir, comme les cartes imprimées (outils/style-cartes.css).
    Polices Anton et Archivo Narrow (SIL OFL 1.1, vendor/polices). */
-@font-face { font-family: Anton; src: url(vendor/polices/Anton-Regular.ttf) format("truetype"); font-display: swap; }
-@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ArchivoNarrow-Regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ArchivoNarrow-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: Anton; src: url(vendor/polices/Anton-Regular.ttf) format("truetype"); font-display: swap; unicode-range: U+0000-036F, U+0400-10FFFF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ArchivoNarrow-Regular.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0000-036F, U+0400-10FFFF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ArchivoNarrow-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0000-036F, U+0400-10FFFF; }
+/* Autres écritures (grec, cyrillique, hébreu, arabe, bengali, télougou, chinois, coréen) : outils/polices.py.
+   Anton et Archivo Narrow ont quelques lettres grecques isolées : on leur retire le grec ci-dessus. */
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/grec-cyrillique-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0370-03FF, U+1F00-1FFF, U+0400-052F, U+1C80-1C8F, U+2DE0-2DFF, U+A640-A69F; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/grec-cyrillique-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0370-03FF, U+1F00-1FFF, U+0400-052F, U+1C80-1C8F, U+2DE0-2DFF, U+A640-A69F; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/grec-cyrillique-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0370-03FF, U+1F00-1FFF, U+0400-052F, U+1C80-1C8F, U+2DE0-2DFF, U+A640-A69F; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/hebreu-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/hebreu-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/hebreu-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/arabe-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/arabe-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/arabe-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/bengali-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0980-09FF, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/bengali-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0980-09FF, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/bengali-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0980-09FF, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/telougou-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0C00-0C7F, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/telougou-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+0C00-0C7F, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/telougou-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+0C00-0C7F, U+0964-0965, U+200C-200D, U+25CC; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/chinois-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+2E80-2FDF, U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/chinois-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+2E80-2FDF, U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/chinois-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+2E80-2FDF, U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: Anton; src: url(vendor/polices/ecritures/coreen-titre.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/coreen-texte-400.ttf) format("truetype"); font-weight: 400; font-display: swap; unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF; }
+@font-face { font-family: "Archivo Narrow"; src: url(vendor/polices/ecritures/coreen-texte-700.ttf) format("truetype"); font-weight: 700; font-display: swap; unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF; }
 
 :root { --rouge: #c8102e; --noir: #111; --fond: #f4f1ec; --gris: #555; --vert: #1b7a34;
   --titre: Anton, "Noto Sans", "DejaVu Sans", sans-serif; }

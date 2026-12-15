@@ -2,3 +2,4 @@ sortie/png/
 sortie/*.html
 __pycache__/
 sortie/*-epreuve.pdf
+outils/.cache-polices/

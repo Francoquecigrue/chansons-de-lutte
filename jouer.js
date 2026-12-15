@@ -254,7 +254,8 @@ function ficheCarte(c) {
   const ajout = (tag, txt, cls, parent = f) => { const n = document.createElement(tag); n.textContent = txt; if (cls) n.className = cls; parent.append(n); return n; };
   ajout("div", (c.annee || "?") + (c.annee_incertaine ? " ?" : ""), "annee");
   if (c.annee_source !== "composition") ajout("div", "date d'album, à vérifier", "alerte");
-  ajout("div", c.titre, "titre");
+  // lang="el" : en grec, la mise en capitales doit retirer les accents.
+  ajout("div", c.titre, "titre").lang = /[\u0370-\u03ff\u1f00-\u1fff]/.test(c.titre || "") ? "el" : "";
   if (c.titre_translit || c.titre_traduit) ajout("div", [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · "), "traduction");
   f.append(blocPersonnes(c));
   f.append(blocBonus(c));

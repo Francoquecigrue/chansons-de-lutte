@@ -47,3 +47,4 @@ body{font-family:'Archivo Narrow','Noto Sans',sans-serif}
 .verso .num{display:inline-flex;align-items:center;gap:.8mm;white-space:nowrap}
 .verso .premiere{display:inline-flex;color:#c8102e}
 .verso .premiere .etoile{width:3.6mm;height:3.6mm}
+.verso .titre:is([lang=bn],[lang=te]){line-height:1.45}

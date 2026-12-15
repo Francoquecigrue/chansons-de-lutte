@@ -283,10 +283,10 @@
   "icones": [
    "factory"
   ],
-  "contexte": "« La marche des chômeurs » : chanson yiddish de Mordkhe Gebirtig, charpentier et poète juif de Cracovie, écrite en 1938 dans une Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain. Gebirtig est tué dans le ghetto de Cracovie en 1942. Ses chansons sont devenues un patrimoine de la culture ouvrière yiddish, enregistré entre autres par Bente Kahan.",
+  "contexte": "« La marche des chômeurs » : chanson yiddish de Mordkhe Gebirtig, menuisier et poète juif de Cracovie, écrite en 1938 dans une Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain. Gebirtig est tué dans le ghetto de Cracovie en 1942. Ses chansons sont devenues un patrimoine de la culture ouvrière yiddish, enregistré entre autres par Bente Kahan.",
   "explicite": false,
   "histoire": [
-   "« La marche des chômeurs » est une chanson en yiddish de Mordkhe Gebirtig, charpentier et poète du quartier juif de Cracovie, écrite en 1938 dans la Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain.",
+   "« La marche des chômeurs » est une chanson en yiddish de Mordkhe Gebirtig, menuisier et poète du quartier juif de Cracovie, écrite en 1938 dans la Pologne frappée par la crise et le chômage de masse. Les chômeurs y comptent leurs pas, « un, deux, trois, quatre », sans travail ni pain.",
    "Gebirtig a été tué dans le ghetto de Cracovie en 1942. Ses chansons sont devenues un patrimoine de la culture ouvrière yiddish. La chanteuse norvégienne Bente Kahan les a enregistrées dans son album « Farewell Cracow »."
   ],
   "histoire_statut": "brouillon",
@@ -380,7 +380,7 @@
   "titre_traduit": "La liberté",
   "titre_translit": "",
   "artistes": "Le Chœur du Lamparo",
-  "auteurs": "J. Clozel (musique : Lo Còr dau Lamparo)",
+  "auteurs": "J. Clozel (musique : Manu Théron)",
   "annee": "1892",
   "annee_source": "composition",
   "annee_incertaine": false,
@@ -401,11 +401,11 @@
    "factory",
    "languages"
   ],
-  "contexte": "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi », et attribuée à J. Clozel. Oubliée pendant un siècle, elle est retrouvée par le journaliste Claude Barsotti. Les chorales occitanes contemporaines, comme Lo Còr dau Lamparo, la remettent en musique et font revivre le répertoire de lutte en langue d'oc.",
+  "contexte": "Chanson occitane de protestation, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi », signée J. Clozel et dédiée à Pèire Bertas, professeur révoqué pour ses idées socialistes et fédéralistes. Oubliée pendant un siècle, elle est retrouvée par le journaliste Claude Barsotti et mise en musique par le Marseillais Manu Théron. Des chorales comme le Chœur du Lamparo font revivre ce répertoire.",
   "explicite": false,
   "histoire": [
-   "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est attribuée à J. Clozel.",
-   "Retrouvée par le journaliste Claude Barsotti, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc."
+   "Chanson occitane de protestation politique et sociale, publiée à Marseille le 6 février 1892 dans le journal provençal « La Sartan » sous le titre « Cançon de nèrvi ». Elle est signée J. Clozel et dédiée à Pèire Bertas, professeur marseillais révoqué pour ses idées socialistes et fédéralistes.",
+   "Retrouvée par le journaliste Claude Barsotti, mise en musique par le chanteur marseillais Manu Théron, elle a été reprise par les chorales occitanes contemporaines, qui font revivre le répertoire de lutte en langue d'oc."
   ],
   "histoire_statut": "brouillon",
   "sources": [
@@ -694,14 +694,17 @@
   "icones": [
    "bird"
   ],
-  "contexte": "Écrite par Boris Vian en 1954, au moment de la défaite française de Diên Biên Phu, en Indochine. Le narrateur écrit au président de la République pour refuser de partir à la guerre. À la demande de Mouloudji, son premier interprète, Vian adoucit la fin. Pendant la guerre d'Algérie, la chanson est interdite à la radio. Devenue un hymne pacifiste, elle est reprise dans le monde entier, notamment contre la guerre du Viêt Nam.",
+  "contexte": "Écrite par Boris Vian en février 1954, pendant la bataille de Diên Biên Phu, et créée par Mouloudji le 7 mai, jour de la chute du camp retranché. Le narrateur écrit au président de la République pour refuser de partir à la guerre. À la demande de Mouloudji, son premier interprète, Vian adoucit la fin : le déserteur n'est plus armé. La chanson est interdite à la radio jusqu'en 1962. Devenue un hymne pacifiste, elle est reprise dans le monde entier, notamment contre la guerre du Viêt Nam.",
   "explicite": false,
   "histoire": [
-   "Écrite par Boris Vian en 1954, au moment de la défaite française à Diên Biên Phu, en Indochine. Le narrateur écrit au président de la République pour refuser de partir à la guerre. Pendant la guerre d'Algérie, la chanson est interdite à la radio.",
+   "Écrite par Boris Vian en février 1954, pendant la bataille de Diên Biên Phu, en Indochine, et créée par Mouloudji au Théâtre de l'Œuvre le 7 mai 1954, jour de la chute du camp retranché. Le narrateur écrit au président de la République pour refuser de partir à la guerre. À la demande de Mouloudji, Vian modifie la fin : le déserteur promet de ne pas être armé. La commission de la radio interdit sa diffusion jusqu'en 1962, pendant toute la guerre d'Algérie.",
    "Devenue un hymne pacifiste, elle est reprise dans le monde entier, notamment par les opposants à la guerre du Viêt Nam aux États-Unis."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://data.bnf.fr/14720865/boris_vian_le_deserteur/",
+   "https://indochine.uqam.ca/fr/le-dictionnaire/1541-vian-boris-19201959.html"
+  ],
   "qr_version": 6
  },
  {
@@ -1028,16 +1031,17 @@
   "icones": [
    "lock"
   ],
-  "contexte": "En 1964, José « Zeca » Afonso chante pour la société ouvrière musicale de Grândola, dans l'Alentejo, sous la dictature de Salazar. Il lui dédie ce poème sur la fraternité des ouvriers, « c'est le peuple qui commande », enregistré en 1971. Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui renversent la dictature : c'est la révolution des Œillets. Elle revient dans les cortèges contre l'austérité en 2012.",
+  "contexte": "En 1964, José « Zeca » Afonso chante pour la société ouvrière musicale de Grândola, dans l'Alentejo, sous la dictature de Salazar. Il lui dédie ce poème sur la fraternité des ouvriers, « c'est le peuple qui commande », enregistré en 1971. Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui renversent la dictature : c'est la révolution des Œillets. Elle revient dans les cortèges contre l'austérité en 2013.",
   "explicite": false,
   "histoire": [
    "En mai 1964, José « Zeca » Afonso chante pour la société ouvrière musicale de Grândola, au sud du Portugal, alors sous la dictature de l'Estado Novo. Il lui dédie ensuite ce poème sur la fraternité des ouvriers, « c'est le peuple qui commande », qu'il enregistre en 1971 et que la censure laisse passer.",
-   "Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui déclenchent la révolution des Œillets et renversent la dictature. Elle a été rechantée dans les manifestations contre l'austérité en 2012-2013."
+   "Le 25 avril 1974 à minuit vingt, sa diffusion à la radio sert de signal aux militaires qui déclenchent la révolution des Œillets et renversent la dictature. Elle a été rechantée dans les manifestations contre l'austérité en 2013, à commencer par le Parlement le 15 février 2013, où des manifestants l'entonnent pour interrompre le Premier ministre Passos Coelho."
   ],
   "histoire_statut": "brouillon",
   "sources": [
    "https://en.wikipedia.org/wiki/Gr%C3%A2ndola,_Vila_Morena",
-   "https://www.rtp.pt/noticias/estorias/grandola-a-cancao-que-a-censura-deixou-passar_n730159"
+   "https://www.rtp.pt/noticias/estorias/grandola-a-cancao-que-a-censura-deixou-passar_n730159",
+   "https://globalvoices.org/2013/02/27/portugal-2m-grandola-protest/"
   ],
   "qr_version": 6
  },
@@ -1067,14 +1071,16 @@
   "icones": [
    "users"
   ],
-  "contexte": "« Nous ne l'avons pas vu » : en 1986, Nelson Mandela est en prison depuis 1962 et même sa photo est interdite en Afrique du Sud. Johnny Clegg, chanteur blanc qui joue avec des musiciens noirs malgré l'apartheid, lui dédie cette chanson en zoulou et en anglais, qui cite aussi d'autres militants tués. Interdite par le régime, elle fait le tour du monde. En 1997, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante.",
+  "contexte": "« Nous ne l'avons pas vu » : en 1986, Nelson Mandela est en prison depuis 1962 et même sa photo est interdite en Afrique du Sud. Johnny Clegg, chanteur blanc qui joue avec des musiciens noirs malgré l'apartheid, lui dédie cette chanson en zoulou et en anglais, qui cite aussi d'autres militants tués. Interdite par le régime, elle fait le tour du monde. En 1999, à Francfort, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante.",
   "explicite": false,
   "histoire": [
    "« Nous ne l'avons pas vu » : en 1987, Nelson Mandela est en prison depuis 1962 et son image est interdite en Afrique du Sud. Johnny Clegg, chanteur blanc qui joue avec des musiciens noirs malgré l'apartheid, lui dédie cette chanson en zoulou et en anglais, qui cite aussi d'autres militants tués.",
-   "Interdite par le régime, elle fait le tour du monde. En 1997, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante."
+   "Interdite par le régime, elle fait le tour du monde. En 1999, lors d'un concert à Francfort, Mandela, devenu président, rejoint Clegg sur scène pendant qu'il la chante."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://www.rollingstone.com/music/music-news/johnny-clegg-dead-at-66-860453/"
+  ],
   "qr_version": 6
  },
  {
@@ -1491,7 +1497,7 @@
   "titre_traduit": "",
   "titre_translit": "",
   "artistes": "Lucilla Galeazzi",
-  "auteurs": "traditionnel",
+  "auteurs": "anonyme",
   "annee": "2001",
   "annee_source": "composition",
   "annee_incertaine": true,
@@ -1510,15 +1516,16 @@
   "icones": [
    "factory"
   ],
-  "contexte": "Chanson en dialecte de Terni, en Ombrie, écrite par Lucilla Galeazzi et Valentino Paparelli. Elle raconte les ouvrières de la filature de jute ouverte à Terni à la fin du XIXe siècle par l'industriel Centurini, dont le nom était déformé en « Cinturini » dans le parler local : journées interminables, poussière, salaires de misère. Galeazzi a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville.",
+  "contexte": "Chant en dialecte de Terni, en Ombrie, sur les ouvrières de la filature de jute ouverte en 1886 par l'industriel Centurini, dont le nom devient « Cinturini » dans le parler local : journées interminables, poussière, salaires de misère. Lucilla Galeazzi, née à Terni, l'enregistre avec Valentino Paparelli ; son origine exacte, chant d'usine ou création récente, n'est pas établie. Galeazzi consacre une grande part de son œuvre à la mémoire ouvrière de sa ville.",
   "explicite": false,
   "histoire": [
-   "Chanson en dialecte de Terni, écrite par Lucilla Galeazzi et Valentino Paparelli. Elle raconte les ouvrières de la filature de jute ouverte à Terni au début du XXe siècle par l'ingénieur Centurini, dont le nom était déformé en « Cinturini » dans le parler local.",
-   "Lucilla Galeazzi, née à Terni en 1950, a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville industrielle."
+   "Chant en dialecte de Terni sur les ouvrières de la filature de jute ouverte à Terni en 1886 par l'industriel Centurini, dont le nom était déformé en « Cinturini » dans le parler local.",
+   "Il est enregistré par Lucilla Galeazzi et Valentino Paparelli ; son origine exacte (chant d'usine recueilli ou création récente) n'est pas établie. Lucilla Galeazzi, née à Terni en 1950, a consacré une grande part de son œuvre à la mémoire ouvrière de sa ville industrielle."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://www.ildeposito.org/canti/615/pdf/testo"
+   "https://www.ildeposito.org/canti/615/pdf/testo",
+   "https://www.exploring-umbria.com/en/?p=3562"
   ],
   "qr_version": 6
  },
@@ -1852,16 +1859,17 @@
   "icones": [
    "lock"
   ],
-  "contexte": "En mai 1980, l'armée sud-coréenne écrase dans le sang le soulèvement démocratique de Gwangju. En 1982, Hwang Sok-yong écrit les paroles d'après un poème du militant Baek Ki-wan, et Kim Jong-ryul la musique, pour le « mariage posthume » de deux militants morts, dont Yoon Sang-won, tué à Gwangju. Hymne du mouvement démocratique, elle est reprise ailleurs en Asie, notamment à Hong Kong.",
+  "contexte": "En mai 1980, l'armée sud-coréenne écrase dans le sang le soulèvement démocratique de Gwangju. En 1981, Hwang Sok-yong écrit les paroles d'après un poème du militant Baek Ki-wan, et Kim Jong-ryul la musique, pour le « mariage posthume » de deux militants morts, dont Yoon Sang-won, tué à Gwangju. Hymne du mouvement démocratique, elle est reprise ailleurs en Asie, notamment à Hong Kong.",
   "explicite": false,
   "histoire": [
-   "En mai 1980, l'armée écrase dans le sang le soulèvement démocratique de Gwangju. En 1982, l'écrivain Hwang Sok-yong écrit les paroles à partir d'un poème composé en prison par le militant Baek Ki-wan, et l'étudiant Kim Jong-ryul compose la musique, pour un spectacle célébrant le « mariage posthume » de Yoon Sang-won, tué à Gwangju, et de la militante ouvrière Park Gi-sun.",
+   "En mai 1980, l'armée écrase dans le sang le soulèvement démocratique de Gwangju. En 1981, l'écrivain Hwang Sok-yong écrit les paroles à partir d'un poème composé en prison par le militant Baek Ki-wan, et l'étudiant Kim Jong-ryul compose la musique, pour un spectacle célébrant le « mariage posthume » de Yoon Sang-won, tué à Gwangju, et de la militante ouvrière Park Gi-sun.",
    "Enregistrée officiellement en 1991 par le collectif Noraereul Chatneun Saramdeul, elle devient l'hymne du mouvement démocratique sud-coréen et se chante chaque année à la commémoration de Gwangju. Elle a été reprise dans d'autres luttes en Asie, notamment à Hong Kong."
   ],
   "histoire_statut": "brouillon",
   "sources": [
    "https://mobile.newsis.com/view/NISX20200516_0001027045",
-   "https://www.khan.co.kr/article/201705181603001/amp"
+   "https://www.khan.co.kr/article/201705181603001/amp",
+   "https://en.wikipedia.org/wiki/March_for_the_Beloved"
   ],
   "qr_version": 6
  },
@@ -1912,11 +1920,11 @@
   "titre_translit": "",
   "artistes": "Canta U Populu Corsu",
   "auteurs": "Canta u Populu Corsu",
-  "annee": "2015",
+  "annee": "2001",
   "annee_source": "composition",
   "annee_incertaine": true,
   "annee_album": "2015",
-  "annee_version": "2015",
+  "annee_version": "2001",
   "version_tardive": false,
   "premiere_partie": false,
   "lieu": "Corse",
@@ -1930,13 +1938,17 @@
   "icones": [
    "languages"
   ],
-  "contexte": "Canta U Populu Corsu, fondé en 1973, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses dans les années 1970, liée à la montée du mouvement nationaliste. Le groupe remet à l'honneur les polyphonies et chante en corse, à une époque où la langue est marginalisée à l'école. Sa « Bandera » évoque le drapeau corse à tête de Maure, symbole de l'île depuis Pascal Paoli.",
+  "contexte": "Canta U Populu Corsu, fondé en 1973, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses dans les années 1970, liée à la montée du mouvement nationaliste. Le groupe remet à l'honneur les polyphonies et chante en corse, alors marginalisé à l'école. « Bandera » paraît en 2001 sur l'album « Rinvivisce » : elle chante le drapeau corse à tête de Maure, adopté par Pascal Paoli en 1755.",
   "explicite": false,
   "histoire": [
-   "Canta U Populu Corsu, fondé au début des années 1970, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses, liée à la montée du mouvement nationaliste."
+   "Canta U Populu Corsu, fondé au début des années 1970, est le groupe emblématique du « riacquistu », la réappropriation de la langue et de la culture corses, liée à la montée du mouvement nationaliste. Le groupe remet à l'honneur les polyphonies et chante en corse, alors marginalisé à l'école.",
+   "« Bandera » paraît en 2001 sur l'album « Rinvivisce » (la piste de la carte vient de la compilation « Antulugia », 2015). Elle chante le drapeau corse à tête de Maure, adopté par Pascal Paoli en 1755."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://www.chartsinfrance.net/Canta-U-Populo-Corsu/albums-singles.html",
+   "https://www.discogs.com/release/5920528-Canta-U-Populu-Corsu-Rinvivisce"
+  ],
   "qr_version": 6
  },
  {
@@ -2089,17 +2101,17 @@
  },
  {
   "num": 57,
-  "id": "0ApurVd4mTOSaiYksHC71q",
-  "titre": "పొడుస్తున్న పొద్దు",
-  "titre_traduit": "Le soleil qui se lève",
-  "titre_translit": "Podustunna poddu",
-  "artistes": "Jadala Ramesh",
-  "auteurs": "Jadala Ramesh",
-  "annee": "2023",
+  "id": "48cfDmvuqRAC9cXdYJqNMM",
+  "titre": "పొడుస్తున్న పొద్దు మీద",
+  "titre_traduit": "Sur le soleil qui se lève",
+  "titre_translit": "Podusthunna poddu meeda",
+  "artistes": "Gaddar",
+  "auteurs": "Gaddar (musique : Chakri)",
+  "annee": "2011",
   "annee_source": "composition",
   "annee_incertaine": true,
-  "annee_album": "2023",
-  "annee_version": "2023",
+  "annee_album": "2011",
+  "annee_version": "2011",
   "version_tardive": false,
   "premiere_partie": false,
   "lieu": "Telangana",
@@ -2113,14 +2125,18 @@
   "icones": [
    "flag"
   ],
-  "contexte": "Chant folk en télougou interprété par Jadala Ramesh. Son titre, « Le soleil qui se lève », reprend celui d'un chant célèbre du mouvement pour le Telangana, attribué au chanteur révolutionnaire Gaddar. Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana séparé de l'Andhra Pradesh, finalement créé en 2014. Ce répertoire reste chanté dans les fêtes et les rassemblements de la région.",
+  "contexte": "Chant du poète et chanteur révolutionnaire Gaddar pour le film « Jai Bolo Telangana » (2011), au plus fort de l'agitation pour un État du Telangana séparé de l'Andhra Pradesh. Le soleil qui se lève y annonce la marche du peuple du Telangana. Proche du mouvement maoïste, Gaddar a porté pendant des décennies, par ses chants et ses spectacles populaires, la cause des pauvres et des castes opprimées. La chanson devient un hymne du mouvement, qui obtient la création de l'État en 2014.",
   "explicite": false,
   "histoire": [
-   "Chant folk en télougou interprété par Jadala Ramesh. Le titre reprend celui d'un chant célèbre du mouvement pour le Telangana, attribué au chanteur révolutionnaire Gaddar.",
-   "Pendant des décennies, chants et spectacles populaires ont porté la revendication d'un État du Telangana, séparé de l'Andhra Pradesh. Il est créé en 2014. L'attribution et la date du texte restent à vérifier."
+   "Chant du poète et chanteur révolutionnaire Gaddar, écrit pour le film « Jai Bolo Telangana » (2011), au plus fort de l'agitation pour un État du Telangana séparé de l'Andhra Pradesh. Le soleil qui se lève y annonce la marche du peuple du Telangana. La chanson vaut à Gaddar le prix Nandi du meilleur chanteur.",
+   "Proche du mouvement maoïste, Gaddar (1949-2023) a porté pendant des décennies, par ses chants et ses spectacles populaires, la cause des pauvres et des castes opprimées. Le mouvement obtient la création de l'État du Telangana en 2014."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jai_Bolo_Telangana",
+   "https://en.wikipedia.org/wiki/Gaddar",
+   "https://www.deccanchronicle.com/nation/current-affairs/060823/revolutionary-songs-of-telangana-folk-singer-gaddar.html"
+  ],
   "qr_version": 6
  },
  {
@@ -2265,15 +2281,16 @@
    "bird",
    "wheat"
   ],
-  "contexte": "En 1907, la crise du vin ruine les vignerons du Languedoc : des manifestations rassemblent des centaines de milliers de personnes et Clemenceau envoie l'armée. À Béziers, le 20 juin, les soldats du 17e régiment d'infanterie, recrutés sur place, se mutinent et refusent de tirer sur la foule. Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste, chanté jusque dans les années 1970.",
+  "contexte": "En 1907, la crise du vin ruine les vignerons du Languedoc : des manifestations rassemblent des centaines de milliers de personnes et Clemenceau envoie l'armée. Le 20 juin, à Agde, les soldats du 17e régiment d'infanterie, recrutés dans la région, se mutinent et marchent sur Béziers plutôt que de tirer sur la foule. Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste, chanté jusque dans les années 1970.",
   "explicite": false,
   "histoire": [
-   "En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. À Béziers, le 20 juin, les soldats du 17e régiment d'infanterie, recrutés sur place, se mutinent et refusent de tirer sur la foule.",
+   "En 1907, la crise du vin ruine les vignerons du Languedoc. Des manifestations rassemblent des centaines de milliers de personnes. Clemenceau envoie l'armée. Après les tirs meurtriers de Narbonne, le 20 juin au soir, les soldats du 17e régiment d'infanterie, recrutés dans la région et cantonnés à Agde, se mutinent et marchent sur Béziers plutôt que de tirer sur la foule.",
    "Le chansonnier Montéhus en fait aussitôt « Gloire au 17e », qui devient un classique du répertoire antimilitariste."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907"
+   "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_du_Languedoc_en_1907",
+   "https://www.etudesheraultaises.fr/wp-content/uploads/1973-1-03-a-propos-de-la-revolte-des-vignerons-de-1907.pdf"
   ],
   "qr_version": 6
  },
@@ -2303,7 +2320,7 @@
   "icones": [
    "flag"
   ],
-  "contexte": "Félix Leclerc, écrit « L'Alouette en colère » en 1972, deux ans après la crise d'Octobre 1970 : enlèvements par le FLQ, Loi sur les mesures de guerre, armée dans les rues et centaines d'arrestations sans mandat. La chanson parle d'un fils emprisonné et d'un peuple qui se sent étranger chez lui. Elle accompagne la montée du mouvement indépendantiste, qui arrive au pouvoir avec le Parti québécois en 1976.",
+  "contexte": "Félix Leclerc écrit « L'Alouette en colère » en 1972, deux ans après la crise d'Octobre 1970 : enlèvements par le FLQ, Loi sur les mesures de guerre, armée dans les rues et centaines d'arrestations sans mandat. La chanson parle d'un fils emprisonné et d'un peuple qui se sent étranger chez lui. Elle accompagne la montée du mouvement indépendantiste, qui arrive au pouvoir avec le Parti québécois en 1976.",
   "explicite": false,
   "histoire": [
    "Félix Leclerc, pionnier de la chanson québécoise, écrit « L'Alouette en colère » en 1972, deux ans après la crise d'Octobre 1970 : enlèvements par le FLQ, Loi sur les mesures de guerre, armée dans les rues et centaines d'arrestations sans mandat.",
@@ -2477,7 +2494,7 @@
   "annee_source": "composition",
   "annee_incertaine": false,
   "annee_album": "1996",
-  "annee_version": "1979",
+  "annee_version": "1996",
   "version_tardive": false,
   "premiere_partie": false,
   "lieu": "Londres (Brixton)",
@@ -2491,15 +2508,16 @@
   "icones": [
    "users"
   ],
-  "contexte": "Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère a été roué de coups par des policiers lors d'une arrestation au titre de la « sus law » et, pour l'avoir défendu, il est accusé de meurtre. Cette loi permettait d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en 1981, après les émeutes de Brixton, à Londres.",
+  "contexte": "Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère Jim a été battu à mort par des policiers lors d'une arrestation au titre de la « sus law » et, pour l'avoir défendu, il est accusé de meurtre. Cette loi permettait d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en août 1981, après les émeutes de Brixton.",
   "explicite": false,
   "histoire": [
-   "Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère a été tué en prison après une arrestation au titre de la « sus law ».",
-   "Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en 1981, après les émeutes de Brixton."
+   "Poème de Linton Kwesi Johnson, enregistré en 1979 sur l'album « Forces of Victory ». Un jeune détenu écrit à sa mère : son petit frère Jim a été battu à mort par des policiers lors d'une arrestation au titre de la « sus law » et, pour l'avoir défendu, Sonny est accusé de meurtre.",
+   "Cette loi permettait à la police d'arrêter quiconque sur simple soupçon et visait surtout les jeunes Noirs. Elle est abrogée en août 1981 (Criminal Attempts Act), quelques mois après les émeutes de Brixton."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://en.wikipedia.org/wiki/Sonny%27s_Lettah"
+   "https://en.wikipedia.org/wiki/Sonny%27s_Lettah",
+   "https://poetryarchive.org/?p=3669"
   ],
   "qr_version": 6
  },
@@ -2869,15 +2887,16 @@
   "icones": [
    "languages"
   ],
-  "contexte": "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca. Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.",
+  "contexte": "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, jusqu'au Pakistan oriental, bengalophone. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca. Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Abdul Latif, puis par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle.",
   "explicite": false,
   "histoire": [
    "En 1952, le Pakistan veut imposer l'ourdou comme seule langue officielle, y compris au Pakistan oriental, où l'on parle bengali. Le 21 février, la police tire sur des étudiants qui manifestent à Dacca.",
-   "Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Altaf Mahmud. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle."
+   "Le journaliste Abdul Gaffar Choudhury écrit aussitôt ce poème, mis en musique par Abdul Latif, puis par Altaf Mahmud, dont l'air est chanté aujourd'hui. Il est chanté chaque 21 février au Bangladesh, et l'UNESCO a fait de cette date la Journée internationale de la langue maternelle."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano"
+   "https://en.wikipedia.org/wiki/Amar_Bhaier_Rokte_Rangano",
+   "https://en.wikipedia.org/wiki/Abdul_Latif_(musician)"
   ],
   "qr_version": 6
  },
@@ -3021,10 +3040,10 @@
   "icones": [
    "lock"
   ],
-  "contexte": "Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : que le gouvernement de ton peuple te revienne. Kubišová, interdite, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours.",
+  "contexte": "Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : « le gouvernement de tes affaires te reviendra, ô peuple ». Kubišová, interdite, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours.",
   "explicite": false,
   "histoire": [
-   "Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : que le gouvernement de ton peuple te revienne.",
+   "Marta Kubišová enregistre cette « Prière pour Marta » en 1968, après l'invasion de la Tchécoslovaquie par les armées du pacte de Varsovie. Le texte reprend une phrase du pédagogue Comenius : « le gouvernement de tes affaires te reviendra, ô peuple ».",
    "La chanson est interdite et Kubišová, signataire de la Charte 77, est privée de scène pendant vingt ans. En novembre 1989, elle la chante au balcon de la place Venceslas devant la foule de la révolution de Velours."
   ],
   "histoire_statut": "brouillon",
@@ -3175,15 +3194,16 @@
   "icones": [
    "factory"
   ],
-  "contexte": "Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966 après avoir entendu des bourgeois se plaindre, dans un salon, d'une grève ouvrière. Il met leurs propos méprisants en couplets, puis le refrain répond : si le paradis est fait pour les patrons, les ouvriers n'ont qu'à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années de lutte qui suivent.",
+  "contexte": "Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966, pendant l'occupation de l'université de Rome, après avoir entendu dans un café des bourgeois se plaindre d'une grève ouvrière. Il met leurs propos méprisants en couplets, puis le refrain répond : si le paradis est fait pour les patrons, les ouvriers n'ont qu'à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années de lutte qui suivent.",
   "explicite": false,
   "histoire": [
-   "Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966 après avoir entendu des bourgeois se plaindre d'une grève ouvrière.",
+   "Paolo Pietrangeli, étudiant romain, écrit « Contessa » en 1966, pendant l'occupation de l'université de Rome, après avoir entendu dans un café des bourgeois se plaindre d'une grève ouvrière.",
    "Le refrain appelle les ouvriers à prendre ce qui leur revient. La chanson devient l'hymne du mouvement étudiant et ouvrier italien de 1968 et des années suivantes."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli)"
+   "https://it.wikipedia.org/wiki/Contessa_(Paolo_Pietrangeli)",
+   "https://www.rockit.it/news/pietrangeli-racconta-contessa"
   ],
   "qr_version": 6
  },
@@ -3251,14 +3271,16 @@
   "icones": [
    "users"
   ],
-  "contexte": "Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à sept ans, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de blanchir sa peau, puis finit par revendiquer sa couleur. Ce poème scandé, accompagné de percussions et d'un chœur, est filmé en 1978. Diffusée en ligne des décennies plus tard, la vidéo devient un texte de référence contre le racisme en Amérique latine.",
+  "contexte": "Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à cinq ans à peine, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de blanchir sa peau, puis finit par revendiquer sa couleur. Ce poème scandé, accompagné de percussions et d'un chœur, est filmé en 1978. Diffusée en ligne des décennies plus tard, la vidéo devient un texte de référence contre le racisme en Amérique latine.",
   "explicite": false,
   "histoire": [
-   "Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à sept ans, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.",
+   "Victoria Santa Cruz, chorégraphe et poète afro-péruvienne, raconte un souvenir d'enfance : à cinq ans à peine, des enfants lui crient « Negra ! ». Elle essaie de se défriser les cheveux et de se blanchir, puis finit par revendiquer sa couleur.",
    "Ce poème scandé, accompagné de percussions et d'un chœur, est devenu un texte de référence contre le racisme en Amérique latine."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victoria_Santa_Cruz"
+  ],
   "qr_version": 6
  },
  {
@@ -3461,7 +3483,7 @@
   "titre_translit": "",
   "artistes": "Jarko Jovanović",
   "auteurs": "Jarko Jovanović",
-  "annee": "1969",
+  "annee": "1949",
   "annee_source": "composition",
   "annee_incertaine": false,
   "annee_album": "1977",
@@ -3481,15 +3503,16 @@
    "languages",
    "users"
   ],
-  "contexte": "Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1969 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale, la « légion noire » qui a tué sa famille. En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge.",
+  "contexte": "Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1949 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale, la « légion noire » qui a tué sa famille. En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge.",
   "explicite": false,
   "histoire": [
-   "Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1969 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).",
+   "Jarko Jovanović, musicien rom de Yougoslavie, écrit le texte en 1949 sur une mélodie traditionnelle. Il évoque l'errance et l'extermination des Roms par les nazis pendant la Seconde Guerre mondiale (la « légion noire »).",
    "En 1971, le premier Congrès mondial rom, réuni près de Londres, l'adopte comme hymne du peuple rom, en même temps que le drapeau bleu et vert à roue rouge."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://en.wikipedia.org/wiki/Gelem,_Gelem"
+   "https://en.wikipedia.org/wiki/Gelem,_Gelem",
+   "https://secondhandsongs.com/work/167179/versions"
   ],
   "qr_version": 6
  },
@@ -3657,9 +3680,9 @@
   "titre_translit": "Qassaman",
   "artistes": "Algeria Allstars",
   "auteurs": "Moufdi Zakaria (musique : Mohamed Fawzi)",
-  "annee": "1955",
+  "annee": "1956",
   "annee_source": "composition",
-  "annee_incertaine": false,
+  "annee_incertaine": true,
   "annee_album": "2014",
   "annee_version": "",
   "version_tardive": false,
@@ -3677,15 +3700,17 @@
    "unlink",
    "flag"
   ],
-  "contexte": "Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » (« Nous jurons ») en 1955 dans la prison de Barberousse à Alger, où les autorités françaises l'ont enfermé pendant la guerre d'indépendance. Le texte sort clandestinement de la prison. Mis en musique par l'Égyptien Mohamed Fawzi, il devient le chant du FLN, puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France.",
+  "contexte": "Le poète nationaliste Moufdi Zakaria écrit « Qassaman » (« Nous jurons ») dans la prison de Barberousse à Alger, où les autorités françaises l'enferment en avril 1956, pendant la guerre d'indépendance ; certaines sources datent le texte de 1955. Le texte sort clandestinement. Mis en musique par l'Égyptien Mohamed Fawzi, il devient le chant du FLN, puis l'hymne national de l'Algérie indépendante. Un couplet s'adresse directement à la France.",
   "explicite": false,
   "histoire": [
-   "Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » en 1955 dans la prison de Barberousse à Alger, où les Français l'ont enfermé au début de la guerre d'indépendance. Le texte sort clandestinement de la prison.",
-   "Mis en musique par l'Égyptien Mohamed Fawzi, il devient le chant du FLN puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France."
+   "Le poète Moufdi Zakaria, militant nationaliste, écrit « Qassaman » dans la prison de Barberousse à Alger, où les autorités françaises l'enferment le 19 avril 1956, pendant la guerre d'indépendance. Certaines sources datent le texte d'avril 1955, ce qui ne concorde pas avec la date de son arrestation. Le texte sort clandestinement de la prison.",
+   "Mis en musique par l'Égyptien Mohamed Fawzi (1957), il devient le chant du FLN puis l'hymne national de l'Algérie indépendante en 1962. Un couplet s'adresse directement à la France."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://fr.wikipedia.org/wiki/Kassaman"
+   "https://fr.wikipedia.org/wiki/Kassaman",
+   "https://en.wikipedia.org/wiki/Moufdi_Zakaria",
+   "https://en.wikipedia.org/wiki/Kassaman"
   ],
   "qr_version": 6
  },
@@ -3753,7 +3778,7 @@
   "icones": [
    "bird"
   ],
-  "contexte": "Trịnh Công Sơn, écrit pendant la guerre du Vietnam des chansons pacifistes réunies dans les « Chants de la peau jaune ». « L'héritage de la mère » parle de mille ans de domination étrangère, de vingt ans de guerre civile et des frères qui s'entretuent. Chantées par Khánh Ly, ses chansons circulent sur cassette des deux côtés de la ligne de front. Le régime de Saïgon en interdit plusieurs.",
+  "contexte": "Trịnh Công Sơn écrit pendant la guerre du Vietnam des chansons pacifistes réunies dans les « Chants de la peau jaune ». « L'héritage de la mère » parle de mille ans de domination étrangère, de vingt ans de guerre civile et des frères qui s'entretuent. Chantées par Khánh Ly, ses chansons circulent sur cassette des deux côtés de la ligne de front. Le régime de Saïgon en interdit plusieurs.",
   "explicite": false,
   "histoire": [
    "Trịnh Công Sơn, surnommé le « Bob Dylan vietnamien », écrit pendant la guerre du Vietnam des chansons pacifistes rassemblées dans les « Chants de la peau jaune ». « Gia tài của mẹ » parle de mille ans de domination étrangère, de vingt ans de guerre civile et des enfants qui s'entretuent.",
@@ -3829,14 +3854,16 @@
   "icones": [
    "lock"
   ],
-  "contexte": "Boukman Eksperyans, qui mêle rythmes vodou et rock, porte le nom d'un prêtre vodou de la révolte des esclaves de 1791. Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio. L'album du même nom est nommé aux Grammy Awards.",
+  "contexte": "Boukman Eksperyans, qui mêle rythmes vodou et rock, porte le nom d'un prêtre vodou de la révolte des esclaves de 1791. Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte l'interdit à la radio. En 1993, à Port-au-Prince, des soldats empêchent le groupe de la jouer ; le public la chante et est dispersé au gaz lacrymogène.",
   "explicite": false,
   "histoire": [
    "Boukman Eksperyans, groupe de « mizik rasin » qui mêle rythmes vodou et rock, porte le nom d'un prêtre vodou de la révolte des esclaves de 1791.",
-   "Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio, et le groupe est menacé."
+   "Après le coup d'État militaire de septembre 1991 qui renverse le président Jean-Bertrand Aristide, le groupe publie « Kalfou Danjere » : au carrefour, ceux qui mentent et tuent auront des comptes à rendre. La junte interdit la chanson à la radio, et le groupe est menacé. En 1993, à Port-au-Prince, des soldats l'empêchent de la jouer en concert ; quand le public la chante, il est dispersé au gaz lacrymogène."
   ],
   "histoire_statut": "brouillon",
-  "sources": [],
+  "sources": [
+   "https://www.encyclopedia.com/education/dictionaries-thesauruses-pictures-and-press-releases/boukman-esperyans"
+  ],
   "qr_version": 6
  },
  {
@@ -3939,10 +3966,10 @@
    "footprints",
    "users"
   ],
-  "contexte": "Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « Ma vie va derrière moi, à Paris un clandestin, illégal ». Elle arrive deux ans après l'occupation de l'église Saint-Bernard par des sans-papiers à Paris, dans l'Europe des frontières de Schengen. Le disque devient un hymne altermondialiste.",
+  "contexte": "Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « On m'appelle le clandestin, parce que je n'ai pas de papiers ». Elle arrive deux ans après l'occupation de l'église Saint-Bernard par des sans-papiers à Paris, dans l'Europe des frontières de Schengen. Le disque devient un hymne altermondialiste.",
   "explicite": false,
   "histoire": [
-   "Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « Ma vie va derrière moi, à Paris un clandestin, illégal ».",
+   "Après la fin de la Mano Negra, Manu Chao enregistre « Clandestino » (1998) avec un magnétophone, au fil de ses voyages. La chanson-titre donne la parole aux migrants sans papiers : « On m'appelle le clandestin, parce que je n'ai pas de papiers ».",
    "Elle sort au moment de l'occupation de l'église Saint-Bernard (1996) et des mouvements de sans-papiers en France, et devient un hymne altermondialiste."
   ],
   "histoire_statut": "brouillon",
@@ -3977,15 +4004,16 @@
    "users",
    "footprints"
   ],
-  "contexte": "Charles Trenet écrit « Douce France » en 1943. En 1986, Carte de Séjour, groupe lyonnais de Rachid Taha, la reprend avec des sonorités arabes : chantée par des enfants d'immigrés algériens, la chanson devient ironique. Le disque sort trois ans après la Marche pour l'égalité et contre le racisme, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française : il est distribué aux députés. La radio, elle, le diffuse peu.",
+  "contexte": "Charles Trenet écrit « Douce France » en 1943. En 1986, Carte de Séjour, groupe lyonnais de Rachid Taha, la reprend avec des sonorités arabes : chantée par des enfants d'immigrés algériens, la chanson devient ironique. Créée en 1985 au grand concert antiraciste de la place de la Concorde, elle sort deux ans après la Marche pour l'égalité et contre le racisme, quand le gouvernement Chirac veut restreindre l'accès à la nationalité française.",
   "explicite": false,
   "histoire": [
    "Charles Trenet écrit « Douce France » en 1943. En 1986, Carte de Séjour, groupe lyonnais de Rachid Taha, la reprend avec des sonorités arabes : chantée par des enfants d'immigrés algériens, la chanson devient ironique.",
-   "Le single sort trois ans après la Marche pour l'égalité et contre le racisme de 1983, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française. Le disque est distribué aux députés de l'Assemblée nationale. La radio en diffuse peu."
+   "Le single sort trois ans après la Marche pour l'égalité et contre le racisme de 1983, alors que le gouvernement Chirac veut restreindre l'accès à la nationalité française. Le groupe l'avait créée le 15 juin 1985 au grand concert antiraciste de la place de la Concorde."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://fr.wikipedia.org/wiki/Douce_France_(chanson)"
+   "https://fr.wikipedia.org/wiki/Douce_France_(chanson)",
+   "https://en.wikipedia.org/wiki/Carte_de_S%C3%A9jour"
   ],
   "qr_version": 6
  },
@@ -4051,7 +4079,7 @@
   "icones": [
    "rainbow"
   ],
-  "contexte": "Le rappeur de Seattle Macklemore publie « Same Love » en 2012 pour soutenir le référendum 74, qui doit confirmer le mariage entre personnes de même sexe dans l'État de Washington. Mary Lambert, chanteuse lesbienne, écrit et chante le refrain. Le référendum est approuvé en novembre 2012. La chanson, devient un succès mondial, trois ans avant la légalisation dans tout le pays.",
+  "contexte": "Le rappeur de Seattle Macklemore publie « Same Love » en 2012 pour soutenir le référendum 74, qui doit confirmer le mariage entre personnes de même sexe dans l'État de Washington. Mary Lambert, chanteuse lesbienne, écrit et chante le refrain. Le référendum est approuvé en novembre 2012. La chanson devient un succès mondial, trois ans avant la légalisation dans tout le pays.",
   "explicite": false,
   "histoire": [
    "Le rappeur de Seattle Macklemore publie « Same Love » en 2012 pour soutenir le référendum 74, qui doit confirmer le mariage entre personnes de même sexe dans l'État de Washington. Mary Lambert, chanteuse lesbienne, écrit et chante le refrain.",
@@ -4182,7 +4210,7 @@
   "titre_traduit": "",
   "titre_translit": "",
   "artistes": "Midnight Oil",
-  "auteurs": "Midnight Oil",
+  "auteurs": "Peter Garrett, Rob Hirst, Jim Moginie",
   "annee": "1987",
   "annee_source": "composition",
   "annee_incertaine": false,
@@ -4203,15 +4231,16 @@
    "feather",
    "leaf"
   ],
-  "contexte": "En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le Warumpi Band. Le chanteur Peter Garrett, écrit ensuite « Beds Are Burning » sur le retour du peuple pintupi sur ses terres : « il est temps de payer le loyer, de rendre la terre ». Aux Jeux olympiques de Sydney en 2000, le groupe la joue en tenues noires marquées « SORRY », car le gouvernement refuse de s'excuser pour les générations volées.",
+  "contexte": "En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le Warumpi Band. Peter Garrett, Rob Hirst et Jim Moginie écrivent ensuite « Beds Are Burning » sur le retour du peuple pintupi sur ses terres : « il est temps de payer le loyer, de rendre la terre ». Aux Jeux olympiques de Sydney en 2000, le groupe la joue en tenues noires marquées « SORRY », car le gouvernement refuse de s'excuser pour les générations volées.",
   "explicite": false,
   "histoire": [
-   "En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le groupe Warumpi Band. Le chanteur Peter Garrett, militant écologiste, écrit ensuite « Beds Are Burning » sur le retour du peuple Pintupi sur ses terres.",
+   "En 1986, Midnight Oil tourne dans les communautés aborigènes du désert australien avec le groupe Warumpi Band. Peter Garrett, Rob Hirst et Jim Moginie écrivent ensuite « Beds Are Burning » sur le retour du peuple Pintupi sur ses terres.",
    "La chanson exige la restitution des terres. Aux Jeux olympiques de Sydney en 2000, le groupe la joue en tenues noires marquées « SORRY », car le gouvernement refuse de présenter des excuses aux générations volées."
   ],
   "histoire_statut": "brouillon",
   "sources": [
-   "https://en.wikipedia.org/wiki/Beds_Are_Burning"
+   "https://en.wikipedia.org/wiki/Beds_Are_Burning",
+   "https://www.songfacts.com/facts/midnight-oil/beds-are-burning"
   ],
   "qr_version": 6
  },
@@ -4263,7 +4292,7 @@
   "auteurs": "Wolf Biermann",
   "annee": "1966",
   "annee_source": "composition",
-  "annee_incertaine": true,
+  "annee_incertaine": false,
   "annee_album": "2024",
   "annee_version": "",
   "version_tardive": false,
@@ -4279,16 +4308,17 @@
   "icones": [
    "lock"
   ],
-  "contexte": "Wolf Biermann, communiste né à Hambourg et installé en RDA à 16 ans, devient le chanteur dissident le plus connu du pays. Fin 1965, le parti lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement ») : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur cassettes. En 1976, autorisé à chanter à Cologne, il est déchu de sa nationalité ; des dizaines d'artistes protestent.",
+  "contexte": "Wolf Biermann, communiste né à Hambourg et installé en RDA à 16 ans, devient le chanteur dissident le plus connu du pays. Fin 1965, le parti lui interdit de se produire et de publier. En 1966, il écrit « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur cassettes. En 1976, autorisé à chanter à Cologne, il est déchu de sa nationalité ; des dizaines d'artistes protestent.",
   "explicite": false,
   "histoire": [
-   "Wolf Biermann, communiste passé à l'Ouest enfant pour vivre en RDA, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. Il écrit alors « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.",
+   "Wolf Biermann, communiste né à Hambourg, installé en RDA à 16 ans, devient le chanteur dissident le plus connu d'Allemagne de l'Est. Fin 1965, le parti au pouvoir lui interdit de se produire et de publier. En 1966, il écrit « Ermutigung » (« Encouragement »), dédiée au poète Peter Huchel, lui aussi mis à l'écart : « Ne te laisse pas durcir en ces temps durs ». Ses chansons circulent sur des cassettes enregistrées chez lui.",
    "En novembre 1976, autorisé exceptionnellement à chanter à Cologne, il est déchu de sa nationalité est-allemande et ne peut plus rentrer. Une centaine d'artistes de RDA protestent, et beaucoup sont ensuite poussés à l'exil. Cette expulsion marque une rupture entre le régime et une partie des intellectuels."
   ],
   "histoire_statut": "brouillon",
   "sources": [
    "https://de.wikipedia.org/wiki/Wolf_Biermann",
-   "https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns"
+   "https://de.wikipedia.org/wiki/Ausbürgerung_Wolf_Biermanns",
+   "https://www.dla-marbach.de/en/catalogue/find/opac/id/AK01843605/"
   ],
   "qr_version": 6
  }

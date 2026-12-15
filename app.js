@@ -31,7 +31,7 @@ function carte(c) {
   const verso = el("div", { class: "face verso" },
     el("div", { class: "annee" }, (c.annee || "?") + (c.annee_incertaine ? " ?" : "")),
     c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
-    el("div", { class: "titre" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
+    el("div", { class: "titre", lang: /[\u0370-\u03ff\u1f00-\u1fff]/.test(c.titre) ? "el" : "" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
     c.titre_translit || c.titre_traduit ? el("div", { class: "traduction" }, [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · ")) : null,
     blocPersonnes(c),
     blocBonus(c),
