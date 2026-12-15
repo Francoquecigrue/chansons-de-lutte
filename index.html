@@ -3,40 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charivari — les cartes</title>
-<link rel="stylesheet" href="style.css?v=4">
+<title data-en="Charivari — the cards">Charivari — les cartes</title>
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="entete">
   <h1>Charivari</h1>
-  <p>Un jeu de cartes musical : écoutez, devinez l'année, placez la carte sur votre ligne du temps.</p>
+  <p data-en="A musical card game: listen, guess the year, place the card on your timeline.">Un jeu de cartes musical : écoutez, devinez l'année, placez la carte sur votre ligne du temps.</p>
   <details class="regles">
-    <summary>Règles du jeu</summary>
+    <summary data-en="How to play">Règles du jeu</summary>
     <ul>
-      <li>À son tour, le joueur écoute une chanson sans voir la carte, puis la place sur sa ligne du temps, avant, entre ou après ses cartes. Seule compte l'année d'écriture.</li>
-      <li>Si la carte est bien placée, il la garde ; sinon, elle est défaussée.</li>
-      <li><strong>Point bonus</strong> : il trouve à la fois la <strong>langue</strong> et le <strong>lieu</strong> de la chanson. Pour le lieu, on accepte l'unité territoriale indiquée (Catalogne, Congo belge…) ou le pays actuel écrit en dessous (Espagne, RD Congo…).</li>
+      <li data-en="On their turn, a player listens to a song without seeing the card, then places it on their timeline: before, between or after their cards. Only the year the song was written counts.">À son tour, le joueur écoute une chanson sans voir la carte, puis la place sur sa ligne du temps, avant, entre ou après ses cartes. Seule compte l'année d'écriture.</li>
+      <li data-en="If the card is in the right place, they keep it; otherwise, it is discarded.">Si la carte est bien placée, il la garde ; sinon, elle est défaussée.</li>
+      <li data-en-html="<strong>Bonus point</strong>: they name both the <strong>language</strong> and the <strong>place</strong> of the song. For the place, the territory shown (Catalonia, Belgian Congo…) or the present-day country written below it (Spain, DR Congo…) are both accepted."><strong>Point bonus</strong> : il trouve à la fois la <strong>langue</strong> et le <strong>lieu</strong> de la chanson. Pour le lieu, on accepte l'unité territoriale indiquée (Catalogne, Congo belge…) ou le pays actuel écrit en dessous (Espagne, RD Congo…).</li>
     </ul>
   </details>
-  <nav><a href="jouer.html" class="bouton">Jouer</a></nav>
+  <nav><a href="jouer.html" class="bouton" data-en="Play">Jouer</a> <a id="autre-langue" href="?lang=en">English</a></nav>
 </header>
 
-<section class="filtres" aria-label="Filtres">
-  <label>Pays <select id="f-pays"><option value="">Tous</option></select></label>
-  <label>Cause <select id="f-cause"><option value="">Toutes</option></select></label>
-  <label>Langue <select id="f-langue"><option value="">Toutes</option></select></label>
-  <label class="case"><input type="checkbox" id="f-premiere"> ★ Première partie</label>
-  <label class="case"><input type="checkbox" id="f-cacher" checked> Cacher les titres</label>
-  <button type="button" id="tout-reveler">Tout révéler</button>
+<section class="filtres" aria-label="Filtres" data-en-aria="Filters">
+  <label><span data-en="Country">Pays</span> <select id="f-pays"><option value="" data-en="All">Tous</option></select></label>
+  <label><span data-en="Cause">Cause</span> <select id="f-cause"><option value="" data-en="All">Toutes</option></select></label>
+  <label><span data-en="Language">Langue</span> <select id="f-langue"><option value="" data-en="All">Toutes</option></select></label>
+  <label class="case"><input type="checkbox" id="f-premiere"> <span data-en="★ First game">★ Première partie</span></label>
+  <label class="case"><input type="checkbox" id="f-cacher" checked> <span data-en="Hide titles">Cacher les titres</span></label>
+  <button type="button" id="tout-reveler" data-en="Reveal all">Tout révéler</button>
   <span id="compte" aria-live="polite"></span>
 </section>
 
 <main id="grille" class="grille"></main>
 
-<footer class="pied">
+<footer class="pied" data-en="Non-commercial project. Tracks are played through Spotify; no audio is hosted here.">
   Projet non commercial. Les titres sont lus via Spotify ; aucun extrait audio n'est hébergé ici.
 </footer>
-<script src="bonus.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="langue.js?v=5"></script>
+<script src="bonus.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

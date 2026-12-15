@@ -6,7 +6,7 @@ const etat = { cartes: [], revelees: new Set() };
 const langues = (l) => (l || "").split(",").map((x) => x.trim()).filter(Boolean);
 
 function remplir(select, valeurs) {
-  [...new Set(valeurs)].filter(Boolean).sort((a, b) => a.localeCompare(b, "fr"))
+  [...new Set(valeurs)].filter(Boolean).sort((a, b) => a.localeCompare(b, LANGUE))
     .forEach((v) => select.add(new Option(v, v)));
 }
 
@@ -25,27 +25,27 @@ function carte(c) {
   const visible = !$("#f-cacher").checked || etat.revelees.has(c.id);
   const recto = el("div", { class: "face recto" },
     el("span", { class: "marque" }, "Charivari"),
-    el("img", { src: `qr/${c.id}.svg`, alt: `QR code de la carte ${c.num}`, loading: "lazy", width: "160", height: "160" }),
-    c.version_tardive ? el("span", { class: "tardive", title: "Chanson écrite au moins 20 ans avant cet enregistrement" }, "⌛ Interprétation tardive") : null,
-    el("span", { class: "num" }, (c.premiere_partie ? "★ " : "") + `n° ${c.num}`));
+    el("img", { src: `qr/${c.id}.svg`, alt: tr(`QR code de la carte ${c.num}`, `QR code for card ${c.num}`), loading: "lazy", width: "160", height: "160" }),
+    c.version_tardive ? el("span", { class: "tardive", title: tr("Chanson écrite au moins 20 ans avant cet enregistrement", "Song written at least 20 years before this recording") }, tr("⌛ Interprétation tardive", "⌛ Later recording")) : null,
+    el("span", { class: "num" }, (c.premiere_partie ? "★ " : "") + tr(`n° ${c.num}`, `No. ${c.num}`)));
   const verso = el("div", { class: "face verso" },
-    el("div", { class: "annee" }, (c.annee || "?") + (c.annee_incertaine ? " ?" : "")),
-    c.annee_source === "composition" ? null : el("div", { class: "alerte" }, "date d'album, à vérifier"),
-    el("div", { class: "titre", lang: /[\u0370-\u03ff\u1f00-\u1fff]/.test(c.titre) ? "el" : "" }, c.titre, c.explicite ? el("span", { class: "explicite", title: "Paroles explicites" }, "E") : null),
-    c.titre_translit || c.titre_traduit ? el("div", { class: "traduction" }, [c.titre_translit, c.titre_traduit && `« ${c.titre_traduit} »`].filter(Boolean).join(" · ")) : null,
+    el("div", { class: "annee" }, (c.annee || "?") + (c.annee_incertaine ? ANNEE_INCERTAINE : "")),
+    c.annee_source === "composition" ? null : el("div", { class: "alerte" }, tr("date d'album, à vérifier", "album date, to be checked")),
+    el("div", { class: "titre", lang: /[\u0370-\u03ff\u1f00-\u1fff]/.test(c.titre) ? "el" : "" }, c.titre, c.explicite ? el("span", { class: "explicite", title: tr("Paroles explicites", "Explicit lyrics") }, "E") : null),
+    c.titre_translit || c.titre_traduit ? el("div", { class: "traduction" }, [c.titre_translit, c.titre_traduit && GUILLEMETS(c.titre_traduit)].filter(Boolean).join(" · ")) : null,
     blocPersonnes(c),
     blocBonus(c),
     c.contexte ? el("p", { class: "contexte" }, c.contexte) : null,
     c.histoire && c.histoire.length ? el("details", { class: "histoire" },
-      el("summary", {}, "Pourquoi c'est une chanson de lutte"),
+      el("summary", {}, tr("Pourquoi c'est une chanson de lutte", "Why it is a protest song")),
       c.histoire.map((t) => el("p", {}, t)),
-      c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, "Texte provisoire, en cours de vérification.") : null) : null,
-    (() => { const b = blocCauses(c); b.append(el("span", { class: "num-carte" }, (c.premiere_partie ? "★ " : "") + `n° ${c.num}`)); return b; })());
+      c.histoire_statut !== "vérifié" ? el("p", { class: "alerte-texte" }, tr("Texte provisoire, en cours de vérification.", "Provisional text, being checked.")) : null) : null,
+    (() => { const b = blocCauses(c); b.append(el("span", { class: "num-carte" }, (c.premiere_partie ? "★ " : "") + tr(`n° ${c.num}`, `No. ${c.num}`))); return b; })());
   return el("article", { class: "carte" + (visible ? " revelee" : ""), "data-id": c.id },
     visible ? verso : recto,
     el("div", { class: "actions" },
-      el("a", { href: `jouer.html#${c.id}`, class: "lien" }, "Écouter"),
-      el("button", { type: "button", onclick: () => basculer(c.id) }, visible ? "Masquer" : "Révéler")));
+      el("a", { href: `jouer.html#${c.id}`, class: "lien" }, tr("Écouter", "Listen")),
+      el("button", { type: "button", onclick: () => basculer(c.id) }, visible ? tr("Masquer", "Hide") : tr("Révéler", "Reveal"))));
 }
 
 function basculer(id) {
@@ -60,16 +60,18 @@ function afficher() {
   const liste = etat.cartes.filter((c) => (!premiere || c.premiere_partie) &&
     (!p || c.pays === p) && (!ca || c.causes.includes(ca)) && (!la || langues(c.langue).includes(la)));
   $("#grille").replaceChildren(...liste.map(carte));
-  $("#compte").textContent = `${liste.length} carte${liste.length > 1 ? "s" : ""} sur ${etat.cartes.length}`;
+  $("#compte").textContent = tr(`${liste.length} carte${liste.length > 1 ? "s" : ""} sur ${etat.cartes.length}`,
+    `${liste.length} card${liste.length === 1 ? "" : "s"} of ${etat.cartes.length}`);
 }
 
 async function demarrer() {
   try {
-    const r = await fetch("cartes.json");
+    const r = await fetch(FICHIER_CARTES);
     if (!r.ok) throw new Error(r.status);
     etat.cartes = await r.json();
   } catch (e) {
-    $("#grille").textContent = "Impossible de charger cartes.json. Ouvrez le site via un serveur web (voir README), pas en file://.";
+    $("#grille").textContent = tr(`Impossible de charger ${FICHIER_CARTES}. Ouvrez le site via un serveur web (voir README), pas en file://.`,
+      `Could not load ${FICHIER_CARTES}. Open the site through a web server (see README), not via file://.`);
     return;
   }
   remplir($("#f-pays"), etat.cartes.map((c) => c.pays));

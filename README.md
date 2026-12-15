@@ -33,6 +33,8 @@ La dernière face porte un QR code vers la page Jouer du site (`{qr}` dans `data
 | `outils/cartes.py` | Génère `qr/*.svg`, `sortie/png/*.png` (300 dpi), `cartes.json` et `sortie/cartes.pdf`. |
 | `index.html`, `app.js` | Site : liste des cartes, révélation, filtres par pays, cause et langue. |
 | `jouer.html`, `jouer.js`, `config.js` | Lecture à l'aveugle (Web Playback SDK ou appareil Spotify Connect). |
+| `langue.js` | Langue du site (français ou anglais, `?lang=en`). |
+| `data/regles.md`, `data/regles-en.md` | Texte des cartes règles (français, anglais). |
 | `solo.js` | Mode solo de `jouer.html` : classer 10 chansons sur sa ligne du temps. |
 | `data/histoires.md` | Histoire de chaque chanson (pourquoi c'est une chanson de lutte), **à éditer à la main**. |
 | `vendor/jsQR.js` | Lecture des QR codes par la caméra (licence Apache 2.0, `vendor/jsQR-LICENSE.txt`). |
@@ -104,13 +106,13 @@ Seules les chansons dont l'année d'écriture est connue sont jouées (58 pour l
 
 ## Traduction (anglais)
 
-Les contenus sont rédigés en français d'abord. Pour préparer une autre langue :
+Les deux versions coexistent : le français reste la référence, l'anglais est produit à part sans toucher aux fichiers français. Le nom du jeu, « Charivari », reste en français.
 
-- les textes fixes des cartes (« Lieu », « Langue », « Interprétation tardive »…) sont dans `TEXTES` en tête de `outils/cartes.py` (l'anglais y est déjà) ;
-- ajouter dans `data/chansons.csv` les colonnes `titre_carte_en`, `titre_traduit_en` (traduction anglaise du titre), `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` ; une case vide reprend le français ;
-- `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf` sans toucher aux fichiers français.
-
-Restent à traduire plus tard : les histoires (`data/histoires.md`) et les pages du site.
+- Cartes : colonnes `titre_traduit_en`, `auteurs_en`, `lieu_en`, `pays_en`, `langue_en`, `cause_en`, `contexte_en` de `data/chansons.csv` (remplies pour les 114 cartes ; `titre_carte_en` possible aussi). Une case vide reprend le français, sauf `titre_traduit_en` : vide = pas de traduction affichée (chansons en anglais). Textes fixes (« Place », « Later recording »…) dans `TEXTES` en tête de `outils/cartes.py`. Les contextes anglais tiennent en 6 lignes au plus : à revérifier après modification.
+- `python3 outils/cartes.py --langue en` produit `cartes-en.json` et `sortie/cartes-en.pdf`.
+- Cartes règles : `data/regles-en.md`, puis `python3 outils/regles.py --langue en` (`sortie/regles-en.pdf`). Le QR code mène à `jouer.html?lang=en`.
+- Site : `langue.js` choisit la langue (`?lang=en`, gardée dans le navigateur ; lien « English / Français » dans l'en-tête) et charge `cartes-en.json`. Textes fixes des pages en attributs `data-en` ; dans le code, `tr("français", "English")`.
+- Histoires : `data/histoires-en.md`, traduction de `data/histoires.md` au même format (114 textes, statut et sources repris ; les notes internes restent dans le fichier français). Toute correction d'une histoire française est à reporter dans le fichier anglais.
 
 ## Générer les cartes
 

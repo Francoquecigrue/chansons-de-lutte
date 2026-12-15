@@ -83,8 +83,9 @@ def en_ligne(texte):
     return t.replace("{sablier}", C.SABLIER).replace("{etoile}", C.ETOILE)
 
 
-def bloc_qr(site, T):
-    url = site.rstrip("/") + "/jouer.html"
+def bloc_qr(site, T, langue="fr"):
+    # Hors français, le QR code ouvre la page Jouer dans la langue des règles (?lang=en).
+    url = site.rstrip("/") + "/jouer.html" + ("" if langue == "fr" else f"?lang={langue}")
     qr = C.faire_qr(url)
     svg = qr.make_image(image_factory=C.qrcode.image.svg.SvgPathImage).to_string(encoding="unicode")
     svg = svg[svg.find("<svg"):]
@@ -107,7 +108,7 @@ def corps(lignes, T, site):
         if ligne.startswith("? "):
             morceaux.append(f'<div class="decider"><b>{T["decider"]}</b>{en_ligne(ligne[2:])}</div>')
         elif ligne == "{qr}":
-            morceaux.append(bloc_qr(site, T))
+            morceaux.append(bloc_qr(site, T, C.LANGUE))
         elif ligne:
             morceaux.append(f"<p>{en_ligne(ligne)}</p>")
     vider()
