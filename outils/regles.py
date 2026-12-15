@@ -9,7 +9,7 @@ Sorties :
 Format : 90 x 90 mm après coupe, fond perdu 2 mm, tout le texte dans la zone utile de 84 x 84 mm.
 Seul l'aplat rouge du bandeau déborde jusqu'au bord du fond perdu.
 
-Usage : python3 outils/regles.py [--reperes] [--sans-miroir] [--sans-pdf] [--chrome CHEMIN] [--langue en]
+Usage : python3 outils/regles.py [--site URL] [--reperes] [--sans-miroir] [--sans-pdf] [--chrome CHEMIN] [--langue en]
 Pour une autre langue : data/regles-<langue>.md (à défaut, le français est repris).
 """
 import argparse
@@ -22,9 +22,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cartes as C  # noqa: E402
 
 TEXTES = {
-    "fr": {"regles": "Règles", "decider": "À décider"},
-    "en": {"regles": "Rules", "decider": "To be decided"},
+    "fr": {"regles": "Règles", "decider": "À décider", "jouer": "Page Jouer"},
+    "en": {"regles": "Rules", "decider": "To be decided", "jouer": "Play page"},
 }
+# Adresse du site publié (GitHub Pages) : le QR code {qr} des règles mène à sa page Jouer.
+SITE = "https://francoquecigrue.github.io/chansons-de-lutte/"
 
 CSS_REGLES = """
 .regle { display: flex; flex-direction: column; color: #111; }
@@ -46,14 +48,19 @@ CSS_REGLES = """
   font-size: 2.4mm; letter-spacing: .3mm; text-transform: uppercase; padding: .2mm 1.2mm; margin-right: 1.2mm; }
 .regle .sablier, .regle .etoile { width: 3.6mm; height: 3.6mm; vertical-align: -.6mm; color: #c8102e; margin-right: .6mm; }
 .regle .etoile { color: #c8102e; }
+.regle .lien { display: flex; align-items: center; gap: 2.4mm; margin-top: .6mm; }
+.regle .lien svg { width: 22mm; height: 22mm; flex: none; background: #fff; }
+.regle .lien span { font-size: 3mm; line-height: 1.2; overflow-wrap: anywhere; }
+.regle .lien b { display: block; font-family: Anton, sans-serif; font-weight: 400; font-size: 4mm; letter-spacing: .3mm;
+  text-transform: uppercase; color: #c8102e; }
 .regle .tampon { align-self: flex-end; font-family: Anton, sans-serif; font-size: 4.2mm; letter-spacing: .4mm; line-height: 1;
   background: #c8102e; color: #fff; padding: .6mm 2mm .9mm; transform: rotate(-3deg); box-shadow: .7mm .7mm 0 #111; }
 """
 
 
 def fond():
-    """Trame de points et flamme du côté QR, resserrées dans le coin bas droit pour laisser le texte au blanc."""
-    return f".regle {{ background: #fff url({C.fond_qr(portee=42, coin=False)}) 0 0/100% 100% no-repeat; }}\n"
+    """Trame de points du côté QR, resserrée dans le coin bas droit, sans flamme : le texte peut descendre jusque-là."""
+    return f".regle {{ background: #fff url({C.fond_qr(portee=42, coin=False, avec_flamme=False)}) 0 0/100% 100% no-repeat; }}\n"
 
 
 def lire_regles(langue):
@@ -76,7 +83,15 @@ def en_ligne(texte):
     return t.replace("{sablier}", C.SABLIER).replace("{etoile}", C.ETOILE)
 
 
-def corps(lignes, T):
+def bloc_qr(site, T):
+    url = site.rstrip("/") + "/jouer.html"
+    qr = C.faire_qr(url)
+    svg = qr.make_image(image_factory=C.qrcode.image.svg.SvgPathImage).to_string(encoding="unicode")
+    svg = svg[svg.find("<svg"):]
+    return f'<div class="lien">{svg}<span><b>{T["jouer"]}</b>{html.escape(url.split("://", 1)[1])}</span></div>'
+
+
+def corps(lignes, T, site):
     morceaux, puces = [], []
 
     def vider():
@@ -91,17 +106,19 @@ def corps(lignes, T):
         vider()
         if ligne.startswith("? "):
             morceaux.append(f'<div class="decider"><b>{T["decider"]}</b>{en_ligne(ligne[2:])}</div>')
+        elif ligne == "{qr}":
+            morceaux.append(bloc_qr(site, T))
         elif ligne:
             morceaux.append(f"<p>{en_ligne(ligne)}</p>")
     vider()
     return "".join(morceaux)
 
 
-def face(f, n, total, T):
+def face(f, n, total, T, site):
     return f"""<div class="carte regle">
   <div class="bandeau"><span>{T['regles']}</span><span class="page">{n}/{total}</span></div>
   <h2>{en_ligne(f['titre'])}</h2>
-  <div class="corps">{corps(f['lignes'], T)}</div>
+  <div class="corps">{corps(f['lignes'], T, site)}</div>
   <div class="tampon">{C.T['marque']}</div>
 </div>"""
 
@@ -113,6 +130,7 @@ def main():
     ap.add_argument("--sans-miroir", action="store_true")
     ap.add_argument("--reperes", action="store_true", help="épreuve : coupe en vert, zone utile en bleu")
     ap.add_argument("--langue", choices=sorted(TEXTES), default="fr")
+    ap.add_argument("--site", default=SITE, help=f"adresse du site pour le QR code des règles (défaut {SITE})")
     args = ap.parse_args()
     C.LANGUE, C.T = args.langue, C.TEXTES[args.langue]
     T = TEXTES[args.langue]
@@ -123,7 +141,7 @@ def main():
     # Chaque carte règle = deux faces ; imposition identique aux cartes (versos en miroir par colonne).
     cartes = [{"recto": faces[i], "verso": faces[i + 1], "n": i + 1} for i in range(0, len(faces), 2)]
     places = C.ordre_impression(cartes, miroir=not args.sans_miroir)
-    morceaux = [face(c[f], c["n"] + (f == "verso"), len(faces), T) for c, f, *_ in places]
+    morceaux = [face(c[f], c["n"] + (f == "verso"), len(faces), T, args.site) for c, f, *_ in places]
     doc = (f'<!DOCTYPE html><html lang="{args.langue}"><head><meta charset="utf-8">'
            f'<title>{C.T["marque"]} : {T["regles"]}</title><style>{C.CSS}{C.css_affiche()}{CSS_REGLES}{fond()}</style></head>'
            f'<body>{"".join(morceaux)}</body></html>')

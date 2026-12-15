@@ -9,22 +9,31 @@ Syntaxe :
   - puce
   ? règle à décider          (encadré pointillé « À DÉCIDER » : ne pas imprimer tant qu'il en reste)
   {sablier} {etoile}         pictogrammes des cartes
+  {qr}                       QR code vers la page Jouer du site (adresse : --site de outils/regles.py)
 
 Générer : python3 outils/regles.py (produit sortie/regles.pdf, planche SRA3 recto verso).
 -->
 
+## Le but
+
+Deux **équipes** s'affrontent. Chacune construit sa **ligne du temps** : ses cartes rangées de la plus ancienne à la plus récente.
+
+La première équipe qui aligne **10 cartes** gagne.
+
+**Mise en place** : chaque équipe tire une carte au hasard et la pose face année visible. C'est le début de sa ligne du temps. Elle reçoit aussi **2 jetons**.
+
 ## Un tour de jeu
 
-? Mise en place : nombre de joueurs, carte(s) de départ posée(s) face année visible.
+L'équipe dont c'est le tour **écoute une chanson** sans voir la carte.
 
-À son tour, un joueur **écoute une chanson** sans voir la carte.
+Elle la place sur **sa ligne du temps** : avant, entre ou après ses cartes. Puis on retourne la carte.
 
-Il la place sur **sa ligne du temps** : avant, entre ou après ses cartes.
-
-- **Bien placée** : il la garde.
+- **Bien placée** : l'équipe la garde, face année visible.
 - **Mal placée** : elle est défaussée.
 
-? Fin de partie : nombre de cartes ou de points pour gagner.
+Deux cartes de la **même année** peuvent se poser l'une à côté de l'autre, dans un ordre ou dans l'autre.
+
+Puis c'est au tour de l'autre équipe.
 
 ## Quelle année ?
 
@@ -34,25 +43,27 @@ On classe l'**année d'écriture** : la grande année rouge au dos. Pas celle de
 
 **1975 ?** : l'année est incertaine, c'est la plus probable. Ces doutes font partie du jeu.
 
-Deux chansons de la même année : les deux côtés sont justes.
-
 ## Point bonus
 
-Trouver à la fois la **langue** et le **lieu** de la chanson. On ne demande ni le titre ni l'interprète : beaucoup de ces chansons sont peu connues.
+Avant de retourner la carte, l'équipe peut annoncer la **langue** et le **lieu** de la chanson. Si les deux sont justes, elle gagne **un jeton**.
 
-Le lieu est celui de la lutte, pas de l'interprète. Deux réponses sont acceptées :
+Pas de titre ni d'interprète à trouver : beaucoup de ces chansons sont peu connues.
+
+Le lieu est celui de la lutte. Deux réponses sont acceptées :
 
 - l'**unité territoriale** écrite en grand (Catalogne, Congo belge, Empire russe…) ;
 - le **pays actuel** écrit en dessous (Espagne, RD Congo…).
 
-? Ce que rapporte le point bonus et comment on le compte.
+## Les jetons
+
+- **1 jeton : passer.** La chanson ne vous inspire pas ? Défaussez-la sans la placer et écoutez-en une autre.
+- **1 jeton : contester.** L'autre équipe vient de placer sa carte et vous pensez qu'elle se trompe ? Posez un jeton à l'endroit de sa ligne où la carte devrait aller. Si vous avez raison, vous prenez la carte et la posez à sa place dans votre ligne. Sinon, le jeton est perdu.
+- **3 jetons : acheter.** Tirez une carte et posez-la directement à sa place dans votre ligne, sans l'écouter.
 
 ## Pour commencer
 
 {etoile} **Première partie** : ne gardez que les **50 cartes étoilées**. Elles vont de 1790 à 2025, en 27 langues.
 
-**Écouter sans tricher** : scannez le QR code depuis la page Jouer du site. Avec l'appareil photo, Spotify affiche le titre.
+**Écouter sans tricher** : scannez les cartes depuis la page Jouer du site. Avec l'appareil photo, Spotify affiche le titre. La lecture demande un compte **Spotify Premium**.
 
-La lecture demande un compte **Spotify Premium**.
-
-? Adresse du site à imprimer (et QR code vers la page Jouer ?).
+{qr}

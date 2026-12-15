@@ -355,10 +355,10 @@ def verso(c):
 </div>"""
 
 
-def fond_qr(portee=72, coin=True):
+def fond_qr(portee=72, coin=True, avec_flamme=True):
     """Fond du côté QR : trame de points rouges (taille décroissante depuis le coin bas droit),
     flamme et coin noirs. Tout en vectoriel : un masque ou un dégradé serait rastérisé dans le PDF.
-    portee : rayon de la trame en mm ; coin : triangle noir en haut à gauche (cartes règles : sans)."""
+    portee : rayon de la trame en mm ; coin : triangle noir en haut à gauche ; avec_flamme : flamme noire en bas à droite (cartes règles : ni l'un ni l'autre)."""
     pas, rmax = 2.2, 0.62
     points = []
     for i in range(int(CARTE / pas) + 1):
@@ -370,7 +370,7 @@ def fond_qr(portee=72, coin=True):
     flamme = "M12 1c1 4 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 0-7 2-10z"
     svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {CARTE} {CARTE}'>"
            f"<path fill='#c8102e' d='{''.join(points)}'/>"
-           f"<path fill='#111' transform='translate(69 63) scale(1.15) rotate(8 12 12)' d='{flamme}'/>"
+           + (f"<path fill='#111' transform='translate(69 63) scale(1.15) rotate(8 12 12)' d='{flamme}'/>" if avec_flamme else "")
            + ("<path fill='#111' d='M0 0h30L0 22z'/>" if coin else "") + "</svg>")
     return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
 
