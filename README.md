@@ -12,6 +12,17 @@ Projet indépendant, sans lien avec aucun jeu commercial existant.
 - Le lieu est souple : la carte indique l'unité territoriale la plus pertinente (Catalogne, Pays basque, Congo belge, Empire russe…) et, en dessous, le pays actuel (Espagne, RD Congo…). Les deux réponses sont acceptées.
 - **Première partie** : pour une première partie ou une découverte, ne garder que les 50 cartes marquées d'une étoile (coin noir côté QR, et à côté du numéro au verso). Elles couvrent 1790 à 2025 et 27 langues.
 
+## Cartes règles
+
+Trois cartes règles recto verso (6 faces : le but, un tour, l'année, le point bonus, les jetons, pour commencer), au format des cartes du jeu (90 × 90 mm, fond perdu 2 mm, texte dans la zone utile de 84 × 84 mm). Le texte est dans `data/regles.md`, à éditer à la main : une section `##` par face, les faces vont par deux (recto puis verso). Une ligne commençant par `? ` est une règle **à décider**, imprimée dans un encadré pointillé : ne pas envoyer à l'impression tant qu'il en reste.
+
+```bash
+python3 outils/regles.py            # sortie/regles.html et sortie/regles.pdf (planche SRA3, même gabarit que les cartes)
+python3 outils/regles.py --reperes  # épreuve avec coupe et zone utile
+```
+
+La dernière face porte un QR code vers la page Jouer du site (`{qr}` dans `data/regles.md`). Adresse par défaut : `https://francoquecigrue.github.io/chansons-de-lutte/jouer.html` (GitHub Pages) ; autre adresse : `--site https://…/`.
+
 ## Contenu
 
 | Fichier | Rôle |
