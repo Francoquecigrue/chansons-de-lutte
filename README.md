@@ -139,6 +139,8 @@ Les versos sont **inversés par colonne** (colonne 1 du recto ↔ colonne 3 du v
 
 Précision : Chrome arrondit sa mise en page au pixel. Les cartes sont donc rendues à l'échelle 4 puis réduites et placées par pypdf aux coordonnées exactes. Les positions sont exactes au centième de millimètre, le fond perdu mesure 1,97 mm au lieu de 2.
 
+Cartes étoilées seules (sélection « première partie », 50 cartes, 5 planches) : `python3 outils/cartes.py --etoilees` produit `sortie/cartes-etoilees.pdf`, et avec `--langue en`, `sortie/cartes-en-etoilees.pdf`. Même gabarit et même imposition que le jeu complet ; `cartes.json` garde toutes les cartes.
+
 Épreuve de contrôle : `python3 outils/cartes.py --reperes` produit `sortie/cartes-epreuve.pdf`, avec le trait de coupe en vert et la zone utile en pointillés bleus. Ce fichier ne doit pas être envoyé à l'impression.
 
 Couleurs : le PDF est en RVB. Si l'imprimeur exige du CMJN ou du PDF/X, la conversion se fait chez lui ou dans un outil de PAO.
