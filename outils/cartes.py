@@ -546,23 +546,29 @@ def main():
                     help="épreuve de contrôle : trait de coupe (vert) et zone utile (bleu) dessinés, NE PAS envoyer à l'impression")
     ap.add_argument("--langue", choices=sorted(TEXTES), default="fr",
                     help="langue des cartes ; hors français, produit cartes-<langue>.json et sortie/cartes-<langue>.pdf")
+    ap.add_argument("--etoilees", action="store_true",
+                    help="n'imprimer que les cartes « première partie » (étoile) : sortie/cartes[-<langue>]-etoilees.pdf ; "
+                         "le JSON du site garde toutes les cartes")
     args = ap.parse_args()
     global LANGUE, T
     LANGUE, T = args.langue, TEXTES[args.langue]
     suffixe = "" if LANGUE == "fr" else f"-{LANGUE}"
+    suffixe_pdf = suffixe + ("-etoilees" if args.etoilees else "")
 
     cartes = lire_chansons()
     svgs = ecrire_qr(cartes, args.base_url)
     (RACINE / f"cartes{suffixe}.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=1), encoding="utf-8")
 
     DOSSIER_SORTIE.mkdir(exist_ok=True)
-    html_path = DOSSIER_SORTIE / f"cartes{suffixe}.html"
-    places = ordre_impression(cartes, miroir=not args.sans_miroir)
+    a_imprimer = [c for c in cartes if c["premiere_partie"]] if args.etoilees else cartes
+    html_path = DOSSIER_SORTIE / f"cartes{suffixe_pdf}.html"
+    places = ordre_impression(a_imprimer, miroir=not args.sans_miroir)
     doc = html_cartes(places, svgs, reperes=args.reperes)
     html_path.write_text(doc, encoding="utf-8")
-    rendu_path = DOSSIER_SORTIE / f"cartes{suffixe}-rendu.html"
+    rendu_path = DOSSIER_SORTIE / f"cartes{suffixe_pdf}-rendu.html"
     rendu_path.write_text(agrandir(doc, RENDU), encoding="utf-8")
-    print(f"{len(cartes)} cartes, {len(svgs)} QR codes (niveau H), {html_path.relative_to(RACINE)}")
+    print(f"{len(cartes)} cartes, {len(svgs)} QR codes (niveau H), {html_path.relative_to(RACINE)}"
+          + (f" ({len(a_imprimer)} cartes étoilées à imprimer)" if args.etoilees else ""))
 
     sans_compo = sum(1 for c in cartes if c["annee_source"] != "composition")
     if sans_compo:
@@ -579,7 +585,7 @@ def main():
     chrome = trouver_chrome(args.chrome)
     if not chrome:
         sys.exit("Chrome/Chromium introuvable : passer --chrome CHEMIN.")
-    pdf = DOSSIER_SORTIE / (f"cartes{suffixe}-epreuve.pdf" if args.reperes else f"cartes{suffixe}.pdf")
+    pdf = DOSSIER_SORTIE / (f"cartes{suffixe_pdf}-epreuve.pdf" if args.reperes else f"cartes{suffixe_pdf}.pdf")
     brut = DOSSIER_SORTIE / "cartes-unitaires.pdf"
     faire_pdf(rendu_path, brut, chrome)
     rendu_path.unlink()
