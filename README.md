@@ -114,7 +114,15 @@ Les deux versions coexistent : le français reste la référence, l'anglais est 
 - Site : `langue.js` choisit la langue (`?lang=en`, gardée dans le navigateur ; lien « English / Français » dans l'en-tête) et charge `cartes-en.json`. Textes fixes des pages en attributs `data-en` ; dans le code, `tr("français", "English")`.
 - Histoires : `data/histoires-en.md`, traduction de `data/histoires.md` au même format (114 textes, statut et sources repris ; les notes internes restent dans le fichier français). Toute correction d'une histoire française est à reporter dans le fichier anglais.
 
-## Générer les cartes
+## PDF d'impression automatiques
+
+Rien à lancer : à chaque modification de `data/`, `outils/` ou `vendor/` sur `main`, le workflow `.github/workflows/pdf.yml` (GitHub Actions) génère les six PDF (cartes FR et EN, cartes étoilées FR et EN, cartes règles FR et EN) et les publie dans la release **pdf** : <https://github.com/Francoquecigrue/chansons-de-lutte/releases/tag/pdf>. Adresses fixes, par exemple <https://github.com/Francoquecigrue/chansons-de-lutte/releases/download/pdf/cartes.pdf>. Compter une dizaine de minutes après la fusion. Relance manuelle : onglet Actions, « PDF d'impression », « Run workflow ».
+
+Le workflow complète aussi les métadonnées Spotify des nouveaux titres (si les secrets `SPOTIFY_CLIENT_ID` et `SPOTIFY_CLIENT_SECRET` sont définis dans Settings › Secrets and variables › Actions) et enregistre sur `main` les `cartes.json`, `cartes-en.json`, `data/chansons.csv` et QR codes mis à jour, pour le site.
+
+Les PDF ne sont plus suivis par git (`sortie/*.pdf` est ignoré) : ils alourdissaient l'historique de 100 Mo à chaque version.
+
+## Générer les cartes à la main
 
 ```bash
 pip install -r outils/requirements.txt

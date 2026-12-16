@@ -1,0 +1,91 @@
+# Génère tous les PDF d'impression à chaque modification sur main (ou à la demande,
+# onglet Actions > « PDF d'impression » > Run workflow) et les publie dans la
+# release « pdf » : https://github.com/Francoquecigrue/chansons-de-lutte/releases/tag/pdf
+#
+# Secrets du dépôt (Settings > Secrets and variables > Actions), facultatifs :
+#   SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET
+# Sans eux, les nouveaux titres dont l'isrc est vide ne sont pas complétés.
+name: PDF d'impression
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "outils/**"
+      - "vendor/**"
+      - ".github/workflows/pdf.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf
+  cancel-in-progress: true
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: outils/requirements.txt
+
+      - run: pip install -r outils/requirements.txt
+
+      - name: Métadonnées Spotify des nouveaux titres
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: |
+          if [ -n "$SPOTIFY_CLIENT_ID" ] && [ -n "$SPOTIFY_CLIENT_SECRET" ]; then
+            python3 outils/spotify.py
+          else
+            echo "::warning::Secrets SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET absents : métadonnées non complétées."
+          fi
+
+      - name: Cartes (FR, EN, étoilées) et cartes règles
+        run: |
+          python3 outils/cartes.py
+          python3 outils/cartes.py --etoilees
+          python3 outils/cartes.py --langue en
+          python3 outils/cartes.py --langue en --etoilees
+          python3 outils/regles.py
+          python3 outils/regles.py --langue en
+          ls -la sortie/*.pdf
+
+      - name: Publier dans la release « pdf »
+        run: |
+          if ! gh release view pdf >/dev/null 2>&1; then
+            gh release create pdf --target "$GITHUB_SHA" --latest=false \
+              --title "PDF d'impression (dernière version)" --notes "En cours de génération."
+          fi
+          gh release upload pdf sortie/*.pdf --clobber
+          gh release edit pdf --notes "Générés automatiquement le $(date -u '+%d/%m/%Y à %H:%M') UTC depuis le commit ${GITHUB_SHA::7}.
+
+          - cartes.pdf / cartes-en.pdf : toutes les cartes (FR / EN)
+          - cartes-etoilees.pdf / cartes-en-etoilees.pdf : les 50 cartes « première partie »
+          - regles.pdf / regles-en.pdf : les 3 cartes règles"
+
+      - name: Enregistrer les données du site mises à jour
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/chansons.csv cartes.json cartes-en.json
+          # QR codes : seulement ceux des nouveaux titres (les autres ne diffèrent que par la version de qrcode)
+          git ls-files --others --exclude-standard qr | xargs -r git add
+          if git diff --cached --quiet; then
+            echo "Rien à enregistrer."
+          else
+            git commit -m "Mise à jour automatique des données du site"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
