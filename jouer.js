@@ -112,7 +112,7 @@ async function api(methode, chemin, corps) {
   const d = await r.json().catch(() => null);
   if (!r.ok) {
     const e = new Error(`${methode} ${chemin.split("?")[0]} → ${r.status} ${d?.error?.message || ""} ${d?.error?.reason || ""}`.trim());
-    e.statut = r.status; throw e;
+    e.statut = r.status; e.raison = d?.error?.reason || ""; e.detail = d?.error?.message || ""; throw e;
   }
   return d;
 }
@@ -184,9 +184,14 @@ function appareilCible() {
   return mode() === "sdk" ? etat.deviceSdk : $("#appareils").value || null;
 }
 
+// 403 « Restriction violated » : Spotify refuse ce titre précis (indisponible dans le pays,
+// retiré, etc.) ou une commande sans effet (pause d'un lecteur déjà arrêté).
+const restriction = (e) => e.statut === 403 && /restriction/i.test(e.detail + " " + e.raison);
+
+// Renvoie true si la lecture a démarré, "titre" si Spotify refuse ce titre, false sinon.
 async function lire() {
   const device = appareilCible();
-  if (!device || !etat.idCourant) return;
+  if (!device || !etat.idCourant) return false;
   if (etat.player && mode() === "sdk") await etat.player.activateElement(); // geste utilisateur requis
   const uri = "spotify:track:" + etat.idCourant;
   try {
@@ -198,10 +203,15 @@ async function lire() {
         await api("PUT", "/me/player", { device_ids: [device], play: false });
         await new Promise((r) => setTimeout(r, 800));
         await api("PUT", `/me/player/play?device_id=${encodeURIComponent(device)}`, { uris: [uri] });
-      } catch (e2) { log(e2.message, "erreur"); return; }
+      } catch (e2) { log(e2.message, "erreur"); return false; }
+    } else if (restriction(e)) {
+      const c = etat.cartes.find((x) => x.id === etat.idCourant);
+      log(e.message + tr(` (titre ${etat.idCourant}${c ? `, carte n° ${c.num}` : ""} refusé par Spotify : indisponible dans ce pays ou retiré)`,
+        ` (track ${etat.idCourant}${c ? `, card No. ${c.num}` : ""} refused by Spotify: unavailable in this country or removed)`), "erreur");
+      return "titre";
     } else {
       log(e.message + (e.statut === 403 ? tr(" (403 : compte non Premium, ou utilisateur absent de la liste du mode développement)", " (403: not a Premium account, or user missing from the development-mode list)") : ""), "erreur");
-      return;
+      return false;
     }
   }
   etat.joue = true;
@@ -209,6 +219,7 @@ async function lire() {
   afficherMessage("");
   log(tr("Lecture lancée.", "Playback started."));
   setTimeout(masquerMediaSession, 1500);
+  return true;
 }
 
 async function pause() {
@@ -216,7 +227,21 @@ async function pause() {
     if (etat.player && mode() === "sdk") await etat.player.pause();
     else await api("PUT", `/me/player/pause?device_id=${encodeURIComponent(appareilCible() || "")}`);
     etat.joue = false; disques(false);
-  } catch (e) { log(e.message, "erreur"); }
+  } catch (e) {
+    // Lecteur déjà arrêté (chanson terminée sur l'appareil Spotify) : Spotify répond 403.
+    if (restriction(e)) { log(tr("Pause ignorée : le lecteur était déjà arrêté.", "Pause ignored: the player was already stopped.")); etat.joue = false; disques(false); }
+    else log(e.message, "erreur");
+  }
+}
+
+// En mode appareil Spotify, aucun événement ne signale la fin d'une chanson :
+// on relit l'état réel avant de choisir entre lecture et pause.
+async function synchroniserEtat() {
+  if (mode() === "sdk" || !etat.joue) return;
+  try {
+    const p = await api("GET", "/me/player");
+    if (!p || !p.is_playing) { etat.joue = false; disques(false); }
+  } catch { /* on garde l'état connu */ }
 }
 
 function disques(tourne) {
@@ -225,7 +250,7 @@ function disques(tourne) {
 }
 
 // Un seul bouton : lance la carte courante ou la met en pause.
-function lecturePause() { return etat.joue ? pause() : lire(); }
+async function lecturePause() { await synchroniserEtat(); return etat.joue ? pause() : lire(); }
 
 // ---------- Choix de la carte ----------
 function extraireId(texte) {
